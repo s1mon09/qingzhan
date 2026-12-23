@@ -104,3 +104,41 @@
     apply(initial);
   }
 })();
+
+/* ---------- 4. 顶部导航滚动阴影 ---------- */
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 6); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
+/* ---------- 5. 卡片滚动出现（减弱动效时跳过） ---------- */
+(function () {
+  if (!('IntersectionObserver' in window) || !window.matchMedia) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var targets = document.querySelectorAll('.card, .cat, .principle, .band');
+  if (!targets.length) return;
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var el = en.target;
+      el.classList.add('in');
+      io.unobserve(el);
+      /* 动画结束就摘掉类，避免影响 :hover 的 transform */
+      setTimeout(function () {
+        el.classList.remove('reveal', 'in');
+        el.style.transitionDelay = '';
+      }, 700);
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.04 });
+
+  Array.prototype.forEach.call(targets, function (el, i) {
+    el.classList.add('reveal');
+    el.style.transitionDelay = (i % 3) * 70 + 'ms';
+    io.observe(el);
+  });
+})();

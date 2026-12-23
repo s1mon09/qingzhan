@@ -30,6 +30,7 @@
       <a href="news/">资讯</a>
       <a href="guide/">搭站指南</a>
     </nav>
+    <a class="rss-btn" href="feed.xml" title="RSS 订阅">RSS</a>
     <button class="theme-btn" type="button" data-theme-toggle aria-label="切换深色模式">
       <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.1 4.1l1.6 1.6M18.3 18.3l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.1 19.9l1.6-1.6M18.3 5.7l1.6-1.6"/></svg>
       <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.4A8.7 8.7 0 1 1 9.6 3.4a6.8 6.8 0 0 0 11 11z"/></svg>
@@ -48,6 +49,8 @@
 <main>
   <section class="hero">
     <div class="wrap">
+      <div class="hero-grid">
+      <div class="hero-copy">
       <p class="eyebrow">独立建站 · 工具清单</p>
       <h1>自己搭站，<br><em>钱花在刀刃上。</em></h1>
       <p class="lede">免费够用的会直说，值得付费的讲清为什么；有推广链接的明确标出来。排序只看适合谁，不看佣金高低。</p>
@@ -62,6 +65,31 @@
         <span class="ticker-time" data-ticker-time></span>
       </a>
       <p class="hero-note">17 个工具 · 3 个分类 · 最近核对：2026 年 12 月</p>
+      </div>
+
+      <aside class="hero-panel" aria-label="快速入口">
+        <p class="panel-kicker">先看哪个 <span>3 个入口</span></p>
+        <a class="panel-row" href="hosting/">
+          <span class="pr-num">01</span>
+          <span class="pr-main"><b>建站托管</b><i>6 个方案 · 有免费档</i></span>
+          <span class="pr-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="panel-row" href="tools/">
+          <span class="pr-num">02</span>
+          <span class="pr-main"><b>域名与工具</b><i>5 个工具 · 免费版够用</i></span>
+          <span class="pr-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="panel-row" href="news/">
+          <span class="pr-num">03</span>
+          <span class="pr-main"><b>资讯</b><i>每 6 小时更新 · 可订阅</i></span>
+          <span class="pr-arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="panel-foot">
+          <span>不想自己挑</span>
+          <a href="guide/">读 5 分钟指南 →</a>
+        </div>
+      </aside>
+      </div>
     </div>
   </section>
 
@@ -100,19 +128,19 @@
           <span class="num">01 — 6 个工具</span>
           <h3>建站托管</h3>
           <p>从免费静态托管到 VPS。谁适合纯静态、谁适合带后台的应用，一次分清。</p>
-          <span class="arrow">进入清单 →</span>
+          <span class="arrow">进入清单 <i aria-hidden="true">→</i></span>
         </a>
         <a class="cat" href="tools/">
           <span class="num">02 — 5 个工具</span>
           <h3>域名与工具</h3>
           <p>域名在哪买不亏、设计协作用什么。都是装机必备，但不用全买。</p>
-          <span class="arrow">进入清单 →</span>
+          <span class="arrow">进入清单 <i aria-hidden="true">→</i></span>
         </a>
         <a class="cat" href="ai/">
           <span class="num">03 — 6 个工具</span>
           <h3>AI 工具</h3>
           <p>写文案、改代码、查资料。这一页基本没有推广链接，纯粹是选型参考。</p>
-          <span class="arrow">进入清单 →</span>
+          <span class="arrow">进入清单 <i aria-hidden="true">→</i></span>
         </a>
       </div>
     </div>
@@ -128,7 +156,7 @@
 
       <div class="grid grid-3">
 
-        <article class="card" data-key="cloudflare" data-free="1">
+        <article class="card b-orange" data-key="cloudflare" data-free="1">
           <div class="card-head">
             <div class="logo" aria-hidden="true">CF</div>
             <div class="card-title"><h3>Cloudflare</h3><span class="cat-label">DNS · CDN</span></div>
@@ -146,7 +174,7 @@
           </div>
         </article>
 
-        <article class="card" data-key="hostinger" data-paid="1">
+        <article class="card b-purple" data-key="hostinger" data-paid="1">
           <div class="card-head">
             <div class="logo" aria-hidden="true">H</div>
             <div class="card-title"><h3>Hostinger</h3><span class="cat-label">虚拟主机 · VPS</span></div>
@@ -164,7 +192,7 @@
           </div>
         </article>
 
-        <article class="card" data-key="vercel" data-free="1">
+        <article class="card b-black" data-key="vercel" data-free="1">
           <div class="card-head">
             <div class="logo" aria-hidden="true">V</div>
             <div class="card-title"><h3>Vercel</h3><span class="cat-label">前端托管</span></div>
@@ -182,7 +210,7 @@
           </div>
         </article>
 
-        <article class="card" data-key="digitalocean" data-paid="1">
+        <article class="card b-blue" data-key="digitalocean" data-paid="1">
           <div class="card-head">
             <div class="logo" aria-hidden="true">DO</div>
             <div class="card-title"><h3>DigitalOcean</h3><span class="cat-label">云服务器</span></div>
@@ -200,7 +228,7 @@
           </div>
         </article>
 
-        <article class="card" data-key="canva" data-free="1" data-paid="1">
+        <article class="card b-cyan" data-key="canva" data-free="1" data-paid="1">
           <div class="card-head">
             <div class="logo" aria-hidden="true">C</div>
             <div class="card-title"><h3>Canva</h3><span class="cat-label">平面设计</span></div>
@@ -218,7 +246,7 @@
           </div>
         </article>
 
-        <article class="card" data-key="chatgpt" data-free="1" data-paid="1">
+        <article class="card b-green" data-key="chatgpt" data-free="1" data-paid="1">
           <div class="card-head">
             <div class="logo" aria-hidden="true">GPT</div>
             <div class="card-title"><h3>ChatGPT</h3><span class="cat-label">通用 AI</span></div>
