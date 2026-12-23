@@ -48,7 +48,7 @@ window.SITE_LINKS = {
     affiliate: "",
     program: true,
     perk: "新客轻量应用服务器 2核2G 约 68 元/年，限时秒杀可更低",
-    note: "2026-12 口径（第三方整理），活动价、限新客首单，以官网为准。佣金/联盟入口待确认。"
+    note: "2026-12 核对：云大使入口 https://dashi.aliyun.com/ （200 OK）；佣金/结算以页面为准。价格口径来自第三方整理，活动价、限新客首单，以官网为准。"
   },
   tencent: {
     name: "腾讯云",
@@ -56,7 +56,7 @@ window.SITE_LINKS = {
     affiliate: "",
     program: true,
     perk: "轻量新客首年 38–109 元/年，部分机型支持同价续费",
-    note: "2026-12 口径（第三方整理），38 元为限时秒杀，以官网为准。佣金/联盟入口待确认。"
+    note: "2026-12 核对：CPS 入口 https://cloud.tencent.com/act/partner/cps ，限个人实名认证用户；国内站首购返佣 20%–35%，月佣金上限 8 万；国际站 30%。价格口径来自第三方整理，38 元为限时秒杀，以官网为准。"
   },
 
   /* ---------- 域名与工具 ---------- */
@@ -96,9 +96,9 @@ window.SITE_LINKS = {
     name: "Obsidian",
     url: "https://obsidian.md/",
     affiliate: "",
-    program: true,
+    program: false,
     perk: "个人使用免费，笔记就是本地 Markdown 文件",
-    note: "有联盟计划（约 20%），当前条款待确认"
+    note: "2026-12 核对：/affiliates /affiliate /partners 均 404，未找到公开联盟入口，先按无处理"
   },
 
   /* ---------- AI 工具 ---------- */
