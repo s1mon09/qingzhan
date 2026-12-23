@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">跳到正文</a>
 
 <header class="site-header">
   <div class="wrap header-in">
@@ -42,7 +43,7 @@
   </div>
 </div>
 
-<main>
+<main id="main">
   <section class="hero compact">
     <div class="wrap">
       <span class="ghost" aria-hidden="true">03</span>
@@ -71,9 +72,10 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="chatgpt" hidden></span></div>
           </div>
           <p class="who">只开一个 AI 的话，多数人会选它。</p>
+          <p class="perk" data-perk="chatgpt" hidden></p>
           <ul class="ticks">
             <li>免费档有额度限制，高峰时段会排队或降速</li>
-            <li>Plus 约 20 美元/月，额度与模型更多</li>
+            <li>支持文件、图片和联网搜索，长对话不容易忘</li>
             <li>写文案、翻译、读文件、改代码都能接</li>
           </ul>
           <div class="card-foot">
@@ -89,8 +91,9 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="claude" hidden></span></div>
           </div>
           <p class="who">要它读整篇文档、写长文、改大段代码。</p>
+          <p class="perk" data-perk="claude" hidden></p>
           <ul class="ticks">
-            <li>免费档每天有次数限制，长文表现稳定</li>
+            <li>上下文能装下整本书，长文档问答不易丢</li>
             <li>Pro 约 20 美元/月，适合把整份资料丢进去</li>
             <li>行文比多数模型自然，改稿不容易跑味</li>
           </ul>
@@ -107,10 +110,11 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="gemini" hidden></span></div>
           </div>
           <p class="who">日常在用 Google 文档、表格、邮箱的人。</p>
+          <p class="perk" data-perk="gemini" hidden></p>
           <ul class="ticks">
-            <li>有免费档，长上下文是强项</li>
+            <li>长上下文是强项，长文档和代码库更顺手</li>
             <li>和 Google 全家桶串起来最顺</li>
-            <li>高级功能绑在 Google 订阅里，价格以官网为准</li>
+            <li>支持图片、音频等多模态输入</li>
           </ul>
           <div class="card-foot">
             <span class="price">免费可用 · 高级版订阅制</span>
@@ -125,10 +129,11 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="deepseek" hidden></span></div>
           </div>
           <p class="who">中文推理、写代码，或想把模型接进自己的程序。</p>
+          <p class="perk" data-perk="deepseek" hidden></p>
           <ul class="ticks">
-            <li>网页版和 App 免费，中文表达自然</li>
+            <li>中文表达自然，推理过程能看到</li>
             <li>推理和代码题上表现扎实</li>
-            <li>API 按 token 计费，单价低，适合接自建工具</li>
+            <li>权重开源，可以自己部署或接第三方</li>
           </ul>
           <div class="card-foot">
             <span class="price">网页免费 · API 按量计费</span>
@@ -143,9 +148,10 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="perplexity" hidden></span></div>
           </div>
           <p class="who">查资料要出处，不想一条条点搜索结果。</p>
+          <p class="perk" data-perk="perplexity" hidden></p>
           <ul class="ticks">
             <li>回答带引用链接，方便核对原文</li>
-            <li>免费档够日常查资料</li>
+            <li>提问会自动拆成几步搜索再汇总</li>
             <li>Pro 约 20 美元/月，搜索次数和模型更多</li>
           </ul>
           <div class="card-foot">
@@ -161,10 +167,11 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="kimi" hidden></span></div>
           </div>
           <p class="who">要读几十页 PDF、长网页、会议纪要。</p>
+          <p class="perk" data-perk="kimi" hidden></p>
           <ul class="ticks">
             <li>长文本阅读是主打，直接丢文件进去</li>
             <li>中文界面，免费为主</li>
-            <li>会员有更高额度，价格以官网为准</li>
+            <li>可以一次丢多个文件比较</li>
           </ul>
           <div class="card-foot">
             <span class="price">免费为主 · 会员另计</span>
@@ -212,6 +219,7 @@
         <div class="footer-col">
           <h4>说明</h4>
           <a href="../guide/">搭站指南</a>
+          <a href="../#perks">4 项福利</a>
           <a href="../news/">资讯</a>
           <a href="../feed.xml">RSS 订阅</a>
           <a href="../disclosure/">推广披露</a>

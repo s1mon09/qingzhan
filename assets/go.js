@@ -14,6 +14,7 @@
   var noteEl = document.getElementById('aff-note');
   var errEl = document.getElementById('err-note');
   var contEl = document.getElementById('continue');
+  var perkEl = document.getElementById('perk-note');
   var progress = document.querySelector('.progress');
 
   if (!item || !item.url) {
@@ -50,6 +51,11 @@
   }
 
   var finalUrl = target.toString();
+  if (perkEl) {
+    if (item.perk) { perkEl.textContent = item.perk; perkEl.hidden = false; }
+    else { perkEl.hidden = true; }
+  }
+
   if (titleEl) titleEl.textContent = '正在前往 ' + item.name;
   if (hostEl) hostEl.textContent = target.hostname;
   if (destEl) destEl.textContent = target.hostname;

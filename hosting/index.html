@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">跳到正文</a>
 
 <header class="site-header">
   <div class="wrap header-in">
@@ -43,7 +44,7 @@
   </div>
 </div>
 
-<main>
+<main id="main">
   <section class="hero compact">
     <div class="wrap">
       <span class="ghost" aria-hidden="true">01</span>
@@ -72,8 +73,9 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="cloudflare" hidden></span></div>
           </div>
           <p class="who">所有站点，先把 DNS 和证书交给它。</p>
+          <p class="perk" data-perk="cloudflare" hidden></p>
           <ul class="ticks">
-            <li>免费套餐含 DNS、CDN、SSL 证书</li>
+            <li>免费档不用绑卡，注册就能开 DNS</li>
             <li>Registrar 按注册局成本价卖域名，不加价</li>
             <li>Workers、Pages 有免费额度，能跑小项目</li>
           </ul>
@@ -90,8 +92,9 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="vercel" hidden></span></div>
           </div>
           <p class="who">静态站、文档站、Next.js 前端项目。</p>
+          <p class="perk" data-perk="vercel" hidden></p>
           <ul class="ticks">
-            <li>Hobby 免费档，个人项目基本够</li>
+            <li>超出免费额度按用量计费，可以设预算上限</li>
             <li>推送代码就部署，每次改动有独立预览地址</li>
             <li>函数调用、带宽超出免费额度后按用量计费</li>
           </ul>
@@ -108,10 +111,11 @@
             <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="hostinger" hidden></span></div>
           </div>
           <p class="who">第一次买主机，想要现成面板和上手成本低的方案。</p>
+          <p class="perk" data-perk="hostinger" hidden></p>
           <ul class="ticks">
             <li>共享主机、VPS、AI 建站工具都在一个后台</li>
             <li>面板友好，装 WordPress、配邮箱不用碰命令行</li>
-            <li>首期促销价和续费价差得多，按两年算总账</li>
+            <li>促销价通常绑定 24 个月以上，先算要不要用这么久</li>
           </ul>
           <div class="card-foot">
             <span class="price">首期常有折扣 · 续费按原价</span>
@@ -126,6 +130,7 @@
             <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="digitalocean" hidden></span></div>
           </div>
           <p class="who">开发者要一台自己完全控制、又不折腾的 VPS。</p>
+          <p class="perk" data-perk="digitalocean" hidden></p>
           <ul class="ticks">
             <li>按小时计费，试错成本低，不用了随时销毁</li>
             <li>文档和 API 清楚，新手照着一键部署也能成</li>
@@ -144,10 +149,11 @@
             <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="aliyun" hidden></span></div>
           </div>
           <p class="who">主要访客在中国大陆，且愿意走备案流程。</p>
+          <p class="perk" data-perk="aliyun" hidden></p>
           <ul class="ticks">
             <li>国内节点延迟低，适合面向境内的站</li>
             <li>大陆服务器需 ICP 备案，通常要一到三周</li>
-            <li>新用户活动价低，续费和带宽另算，别只看首年</li>
+            <li>续费和带宽另算，别只看首年价格</li>
           </ul>
           <div class="card-foot">
             <span class="price">活动价变动快 · 以官网为准</span>
@@ -162,6 +168,7 @@
             <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="tencent" hidden></span></div>
           </div>
           <p class="who">国内业务，或者想用轻量应用服务器跑小站。</p>
+          <p class="perk" data-perk="tencent" hidden></p>
           <ul class="ticks">
             <li>轻量应用服务器套餐简单，适合单站起步</li>
             <li>大陆节点同样要备案，流程与阿里云相近</li>
@@ -212,6 +219,7 @@
         <div class="footer-col">
           <h4>说明</h4>
           <a href="../guide/">搭站指南</a>
+          <a href="../#perks">4 项福利</a>
           <a href="../news/">资讯</a>
           <a href="../feed.xml">RSS 订阅</a>
           <a href="../disclosure/">推广披露</a>

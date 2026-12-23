@@ -142,3 +142,35 @@
     io.observe(el);
   });
 })();
+
+/* ---------- 6. 福利行：文案来自 data/links.js 的 perk ---------- */
+(function () {
+  var links = window.SITE_LINKS || {};
+  document.querySelectorAll('[data-perk]').forEach(function (el) {
+    var item = links[el.getAttribute('data-perk')];
+    if (!item || !item.perk) { el.hidden = true; return; }
+    el.textContent = item.perk;
+    el.hidden = false;
+  });
+})();
+
+/* ---------- 7. 回到顶部 ---------- */
+(function () {
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'to-top';
+  btn.setAttribute('aria-label', '回到顶部');
+  btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg>';
+  document.body.appendChild(btn);
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function toggle() { btn.classList.toggle('show', window.scrollY > 480); }
+  window.addEventListener('scroll', toggle, { passive: true });
+  toggle();
+
+  btn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    var brand = document.querySelector('.brand');
+    if (brand) brand.focus({ preventScroll: true });
+  });
+})();

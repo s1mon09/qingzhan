@@ -17,7 +17,7 @@ go/index.html         出站中转页（noindex）：提示"接下来是推广�
 assets/style.css      全站样式（浅色 / 深色自适配）
 assets/app.js         主题切换、推广角标、筛选
 assets/go.js          中转页逻辑（读配置、拼 utm、跳转）
-data/links.js         ★ 唯一要手工改的文件：官方链接与你的推广链接
+data/links.js         ★ 唯一要手工改的文件：官方链接、推广链接、每个工具的「福利」一句话
 data/news.js          资讯数据（脚本生成，勿手改）
 data/news.json        同一份资讯的 JSON（脚本生成）
 feed.xml              RSS 订阅源（脚本生成）
@@ -85,6 +85,14 @@ GitHub Pages 自动重新发布
 - 配比：每个来源最多 10 条（InfoQ 6 条）、每个标签最多 13 条、最多 40 条、只留 21 天内，避免被某一家刷屏。
 - Actions 里的 `SITE_URL` 用 `owner.github.io/repo` 拼；如果你部署在 `用户名.github.io` 根路径，把 workflow 里那行改成 `https://${{ github.repository_owner }}.github.io`。
 - 仓库 Settings → Actions → General 保持默认即可；workflow 已声明 `permissions: contents: write`，否则自动提交会被拒。
+
+## 福利区怎么维护
+
+- 每个工具的「福利」写在 `data/links.js` 的 `perk` 字段，一处改，三处生效：卡片里的福利行、`/go/` 中转页的福利提示、首页票券区（票券文案是手写的，在 `index.html` 的 `#perks`，不自动取 `perk`）。
+- 带数字的福利必须写清条件，例如「新账号 200 美元额度，限 60 天，需绑支付方式」「新客 2核2G 约 68 元/年」，并保留「以官网为准 / 限新客首单」的意思。`note` 里记下出处和核对日期，下次改文案前先看一眼。
+- 不想展示某个福利：把 `perk` 留空，卡片那一行会自动隐藏（`data-perk` 元素 `hidden`），不会留空框。
+- 首页四张票券：0 元免费档 / 新客额度 / 成本价域名 / 续费避坑。链接分别指到 `hosting/?f=free`、`hosting/?f=paid`（筛选参数，`app.js` 支持 `?f=`）、`go/?to=cloudflare`、`guide/`。改活动时记得同时改票券文案和下方「口径核对」那行日期。
+- 别加抽奖、拉人头、登记手机号那类内容；`disclosure/` 里写明「本站不发券、也不替你垫钱」，文案要和它一致。
 
 ## 收益从哪来
 

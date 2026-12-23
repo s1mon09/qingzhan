@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">跳到正文</a>
 
 <header class="site-header">
   <div class="wrap header-in">
@@ -46,7 +47,7 @@
   </div>
 </div>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <div class="hero-grid">
@@ -85,11 +86,48 @@
           <span class="pr-arrow" aria-hidden="true">→</span>
         </a>
         <div class="panel-foot">
-          <span>不想自己挑</span>
-          <a href="guide/">读 5 分钟指南 →</a>
+          <span>第一次来</span>
+          <a href="#perks">先看 4 项福利 ↓</a>
         </div>
       </aside>
       </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="perks">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">福利</p>
+        <h2>先领这 4 项，再决定花不花钱</h2>
+        <p>都是各家公开的免费额度或新客政策，不带抽奖、不用登记。数字会变，点进去核对一遍再下单——本站不发券，也不替你垫钱。</p>
+      </div>
+      <div class="coupons">
+        <article class="coupon">
+          <div class="coupon-top"><span class="coupon-no">01</span><span class="badge badge-free">0 元</span></div>
+          <h3>免费档先把站跑起来</h3>
+          <p>Cloudflare 免费套餐给 DNS、证书和 CDN；Vercel Hobby 免费部署静态站。个人站不花钱也能上线。</p>
+          <a class="coupon-link" href="hosting/?f=free">看 2 个免费方案 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="coupon">
+          <div class="coupon-top"><span class="coupon-no">02</span><span class="badge badge-aff">新客</span></div>
+          <h3>新客额度别浪费</h3>
+          <p>DigitalOcean 新号送 200 美元额度（限 60 天）；阿里云轻量约 68 元/年、腾讯云 38 元起。都是首单价，续费另算。</p>
+          <a class="coupon-link" href="hosting/?f=paid">看哪些有新客价 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="coupon">
+          <div class="coupon-top"><span class="coupon-no">03</span><span class="badge badge-free">不加价</span></div>
+          <h3>域名按成本价买</h3>
+          <p>Cloudflare Registrar 按注册局价格卖，不搞“首年 1 块、续费 200”。买之前先比续费价。</p>
+          <a class="coupon-link" href="go/?to=cloudflare&amp;src=perks">去 Cloudflare 看 <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="coupon">
+          <div class="coupon-top"><span class="coupon-no">04</span><span class="badge badge-paid">避坑</span></div>
+          <h3>续费价先看清</h3>
+          <p>每个清单都写了首期与续费口径；拿不准要不要花钱，先读 5 分钟指南再决定。</p>
+          <a class="coupon-link" href="guide/">读搭站指南 <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <p class="section-foot">口径核对于 2026 年 12 月：DigitalOcean 取自官网首页；阿里云、腾讯云取自公开活动页整理。活动随时调整，以结账页为准。</p>
     </div>
   </section>
 
@@ -163,8 +201,9 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="cloudflare" hidden></span></div>
           </div>
           <p class="who">所有网站，先套一层再谈别的。</p>
+          <p class="perk" data-perk="cloudflare" hidden></p>
           <ul class="ticks">
-            <li>免费套餐含 DNS、CDN、SSL 证书</li>
+            <li>免费档不用绑卡，注册就能开 DNS</li>
             <li>Registrar 按成本价卖域名，不加价</li>
             <li>R2 对象存储不收出站流量费</li>
           </ul>
@@ -181,10 +220,11 @@
             <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="hostinger" hidden></span></div>
           </div>
           <p class="who">第一次买主机，想要便宜和好上手的面板。</p>
+          <p class="perk" data-perk="hostinger" hidden></p>
           <ul class="ticks">
             <li>共享主机、VPS、AI 建站工具都有</li>
             <li>面板友好，适合不想碰命令行的人</li>
-            <li>首期促销价与续费价差得多，先算两年成本</li>
+            <li>促销价通常绑定 24 个月以上，先算要不要用这么久</li>
           </ul>
           <div class="card-foot">
             <span class="price">首期常有折扣 · 续费按原价</span>
@@ -199,8 +239,9 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="vercel" hidden></span></div>
           </div>
           <p class="who">纯前端、静态文档站、Next.js 项目。</p>
+          <p class="perk" data-perk="vercel" hidden></p>
           <ul class="ticks">
-            <li>Hobby 免费档就能部署个人项目</li>
+            <li>超出免费额度按用量计费，可以设预算上限</li>
             <li>推送即部署，每次改动都有预览地址</li>
             <li>自带 HTTPS，不用自己配证书</li>
           </ul>
@@ -217,6 +258,7 @@
             <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="digitalocean" hidden></span></div>
           </div>
           <p class="who">开发者想要一台干净、文档清楚的 VPS。</p>
+          <p class="perk" data-perk="digitalocean" hidden></p>
           <ul class="ticks">
             <li>按小时计费，不用了随时销毁</li>
             <li>文档和 API 是同类里最省心的</li>
@@ -235,8 +277,9 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="canva" hidden></span></div>
           </div>
           <p class="who">做封面、海报、社媒图，不想装设计软件。</p>
+          <p class="perk" data-perk="canva" hidden></p>
           <ul class="ticks">
-            <li>免费版模板够个人和小项目用</li>
+            <li>模板和素材量大，社媒、海报、PPT 都能套</li>
             <li>拖拽编辑，改尺寸一键适配</li>
             <li>Pro 版多出去背景、团队协作</li>
           </ul>
@@ -253,9 +296,10 @@
             <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="chatgpt" hidden></span></div>
           </div>
           <p class="who">写文案、翻译、查资料，日常主力。</p>
+          <p class="perk" data-perk="chatgpt" hidden></p>
           <ul class="ticks">
-            <li>免费档可用，繁忙时段会排队或降速</li>
-            <li>Plus 约 20 美元/月，长上下文和更多额度</li>
+            <li>繁忙时段会排队或降速，急用别卡点</li>
+            <li>支持文件、图片和联网搜索，长对话不容易忘</li>
             <li>可用地区与账号要求以官方为准</li>
           </ul>
           <div class="card-foot">
@@ -344,6 +388,7 @@
         <div class="footer-col">
           <h4>说明</h4>
           <a href="guide/">搭站指南</a>
+          <a href="#perks">4 项福利</a>
           <a href="news/">资讯</a>
           <a href="feed.xml">RSS 订阅</a>
           <a href="disclosure/">推广披露</a>
