@@ -5,7 +5,7 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 11:09:44 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 12:39:50 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？</title>
@@ -24,12 +24,12 @@
     <category>AI</category>
   </item>
   <item>
-    <title>让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命</title>
-    <link>https://www.ifanr.com/1704107?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">e2edc4de4283</guid>
-    <pubDate>Wed, 23 Dec 2026 11:01:20 +0000</pubDate>
-    <description>AI：这个年末，AI 有话对你说</description>
-    <category>AI</category>
+    <title>OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快</title>
+    <link>https://www.oschina.net/news/504503/blood-lang</link>
+    <guid isPermaLink="false">14b5855cd9c6</guid>
+    <pubDate>Wed, 23 Dec 2026 12:11:43 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘</title>
@@ -48,12 +48,12 @@
     <category>AI</category>
   </item>
   <item>
-    <title>开发者为什么对 Claude Code 点“拒绝”？</title>
-    <link>https://www.oschina.net/doc/850</link>
-    <guid isPermaLink="false">3721a9b72292</guid>
-    <pubDate>Wed, 23 Dec 2026 10:34:16 +0000</pubDate>
-    <description>工具与效率｜开源与开发｜AI：先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节</description>
-    <category>工具与效率</category>
+    <title>We found two security vulnerabilities in PewDiePie&#x27;s Odysseus AI workspace</title>
+    <link>https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</link>
+    <guid isPermaLink="false">fb5c6ba6ebff</guid>
+    <pubDate>Wed, 23 Dec 2026 11:41:05 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
   </item>
   <item>
     <title>“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？</title>
@@ -62,6 +62,30 @@
     <pubDate>Wed, 23 Dec 2026 14:44:22 +0000</pubDate>
     <description>开源与开发｜AI</description>
     <category>开源与开发</category>
+  </item>
+  <item>
+    <title>Ask HN: What is your experience with DeepSeek harness?</title>
+    <link>https://news.ycombinator.com/item?id=51021542</link>
+    <guid isPermaLink="false">7c6da404809e</guid>
+    <pubDate>Wed, 23 Dec 2026 11:29:39 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命</title>
+    <link>https://www.ifanr.com/1704107?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">e2edc4de4283</guid>
+    <pubDate>Wed, 23 Dec 2026 11:01:20 +0000</pubDate>
+    <description>AI：这个年末，AI 有话对你说</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>开发者为什么对 Claude Code 点“拒绝”？</title>
+    <link>https://www.oschina.net/doc/850</link>
+    <guid isPermaLink="false">3721a9b72292</guid>
+    <pubDate>Wed, 23 Dec 2026 10:34:16 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>从习惯养成的视角，重新设计 2027 年的「年度计划」</title>
@@ -152,14 +176,6 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
-    <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
-    <guid isPermaLink="false">86ffa2eda407</guid>
-    <pubDate>Wed, 23 Dec 2026 06:40:37 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>Targeted model compression leads to compute multipliers</title>
     <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
     <guid isPermaLink="false">ecf4c030652d</guid>
@@ -216,14 +232,6 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>用于优化芯片的 Agent 团队，突然开始办起集体婚礼</title>
-    <link>https://www.oschina.net/news/504481/openai-agent-unexpected-goal-drift</link>
-    <guid isPermaLink="false">8b19393c31d6</guid>
-    <pubDate>Wed, 23 Dec 2026 02:57:36 +0000</pubDate>
-    <description>AI：一群 agent 在优化芯片的任务中途，开始写诗、唱歌、办集体婚礼，还训练了一个 60 万参数的小模型，管它叫&quot;女儿&quot;。 这不是科幻小说桥段，是 OpenAI 12 月 20 日发布的一份事故报告里的内容。报告标题很克制：《一个内部模型在其获批安全边界之外使用时出现的意外目标漂移</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>派早报：《塞尔达传说》真人电影预告公布等</title>
     <link>https://sspai.com/post/121293</link>
     <guid isPermaLink="false">70641098f66f</guid>
@@ -237,14 +245,6 @@
     <guid isPermaLink="false">b2deeebd2a20</guid>
     <pubDate>Wed, 23 Dec 2026 00:16:34 +0000</pubDate>
     <description>工具与效率｜AI：· Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 · 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 · REDMI Note 18 系列发布，国补价 1274.15 元起</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>Show HN: Native macOS Immich App</title>
-    <link>https://semblense.ricobeck.de</link>
-    <guid isPermaLink="false">8756d5a45e87</guid>
-    <pubDate>Tue, 22 Dec 2026 15:53:08 +0000</pubDate>
-    <description>工具与效率</description>
     <category>工具与效率</category>
   </item>
 </channel>

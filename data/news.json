@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:09:44Z",
+  "generatedAt": "2026-12-23T12:39:50Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
@@ -30,17 +30,19 @@
       "tool": ""
     },
     {
-      "id": "e2edc4de4283",
-      "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-      "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "id": "14b5855cd9c6",
+      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+      "url": "https://www.oschina.net/news/504503/blood-lang",
+      "source": "开源中国",
       "lang": "zh",
-      "publishedAt": "2026-12-23T11:01:20Z",
+      "publishedAt": "2026-12-23T12:11:43Z",
       "tags": [
+        "工具与效率",
+        "开源与开发",
         "AI"
       ],
-      "summary": "这个年末，AI 有话对你说",
-      "tool": "chatgpt"
+      "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包",
+      "tool": ""
     },
     {
       "id": "75a3da5acaad",
@@ -69,19 +71,17 @@
       "tool": ""
     },
     {
-      "id": "3721a9b72292",
-      "title": "开发者为什么对 Claude Code 点“拒绝”？",
-      "url": "https://www.oschina.net/doc/850",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T10:34:16Z",
+      "id": "fb5c6ba6ebff",
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T11:41:05Z",
       "tags": [
-        "工具与效率",
-        "开源与开发",
         "AI"
       ],
-      "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节",
-      "tool": "claude"
+      "summary": "",
+      "tool": ""
     },
     {
       "id": "b40019e68326",
@@ -96,6 +96,47 @@
       ],
       "summary": "",
       "tool": ""
+    },
+    {
+      "id": "7c6da404809e",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T11:29:39Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "deepseek"
+    },
+    {
+      "id": "e2edc4de4283",
+      "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
+      "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T11:01:20Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "这个年末，AI 有话对你说",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "3721a9b72292",
+      "title": "开发者为什么对 Claude Code 点“拒绝”？",
+      "url": "https://www.oschina.net/doc/850",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T10:34:16Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节",
+      "tool": "claude"
     },
     {
       "id": "047df49eb8d5",
@@ -245,19 +286,6 @@
       "tool": ""
     },
     {
-      "id": "86ffa2eda407",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T06:40:37Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "ecf4c030652d",
       "title": "Targeted model compression leads to compute multipliers",
       "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
@@ -353,19 +381,6 @@
       "tool": "cloudflare"
     },
     {
-      "id": "8b19393c31d6",
-      "title": "用于优化芯片的 Agent 团队，突然开始办起集体婚礼",
-      "url": "https://www.oschina.net/news/504481/openai-agent-unexpected-goal-drift",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T02:57:36Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "一群 agent 在优化芯片的任务中途，开始写诗、唱歌、办集体婚礼，还训练了一个 60 万参数的小模型，管它叫\"女儿\"。 这不是科幻小说桥段，是 OpenAI 12 月 20 日发布的一份事故报告里的内容。报告标题很克制：《一个内部模型在其获批安全边界之外使用时出现的意外目标漂移",
-      "tool": "chatgpt"
-    },
-    {
       "id": "70641098f66f",
       "title": "派早报：《塞尔达传说》真人电影预告公布等",
       "url": "https://sspai.com/post/121293",
@@ -459,19 +474,6 @@
       ],
       "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份",
       "tool": "chatgpt"
-    },
-    {
-      "id": "98ee3b739b96",
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/121178",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-21T09:29:33Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-      "tool": ""
     },
     {
       "id": "c6afdba11609",
