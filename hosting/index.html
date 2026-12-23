@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>建站托管推荐 · 轻栈</title>
+<meta name="description" content="建站托管清单：Cloudflare、Vercel、Hostinger、DigitalOcean、阿里云、腾讯云。谁适合纯静态，谁适合带后台，谁适合国内访问。">
+<link rel="canonical" href="https://USERNAME.github.io/qingzhan/hosting/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="../" aria-label="轻栈 首页">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#17352a"/><rect x="14" y="17" width="36" height="7" rx="3.5" fill="#c8f15a"/><rect x="14" y="29" width="25" height="7" rx="3.5" fill="#f2f6ec"/><rect x="14" y="41" width="31" height="7" rx="3.5" fill="#f2f6ec" opacity=".72"/></svg>
+      轻栈<small>QINGZHAN</small>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../hosting/" aria-current="page">建站托管</a>
+      <a href="../tools/">域名与工具</a>
+      <a href="../ai/">AI 工具</a>
+      <a href="../guide/">搭站指南</a>
+    </nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="切换深色模式">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.1 4.1l1.6 1.6M18.3 18.3l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.1 19.9l1.6-1.6M18.3 5.7l1.6-1.6"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.4A8.7 8.7 0 1 1 9.6 3.4a6.8 6.8 0 0 0 11 11z"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="notice">
+  <div class="wrap">
+    <b>推广披露</b>
+    <span>带「含推广」角标的链接会带来佣金，你的价格不变。</span>
+    <a href="../disclosure/">看完整说明</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero compact">
+    <div class="wrap">
+      <p class="eyebrow">清单 01 · 建站托管</p>
+      <h1>先分清<em>免费</em>和<em>付费</em></h1>
+      <p class="lede">静态站和带后台的应用，走的不是一条路。下面 6 个覆盖了大多数人的选择：前两个能白嫖上线，后四个是真正要花钱的地方。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部 6</button>
+        <button class="chip" type="button" data-filter="free" aria-pressed="false">有免费档</button>
+        <button class="chip" type="button" data-filter="paid" aria-pressed="false">付费为主</button>
+        <button class="chip" type="button" data-filter="aff" aria-pressed="false">含推广</button>
+      </div>
+      <p class="filter-note">角标按链接配置实时生成：还没接入推广的项目，不会显示「含推广」，也筛不出来。</p>
+
+      <div class="grid grid-3">
+
+        <article class="card" data-key="cloudflare" data-free="1">
+          <div class="card-head">
+            <div class="logo" aria-hidden="true">CF</div>
+            <div class="card-title"><h3>Cloudflare</h3><span class="cat-label">DNS · CDN · SSL</span></div>
+            <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="cloudflare" hidden></span></div>
+          </div>
+          <p class="who">所有站点，先把 DNS 和证书交给它。</p>
+          <ul class="ticks">
+            <li>免费套餐含 DNS、CDN、SSL 证书</li>
+            <li>Registrar 按注册局成本价卖域名，不加价</li>
+            <li>Workers、Pages 有免费额度，能跑小项目</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">免费档够个人站用</span>
+            <a class="go" href="../go/?to=cloudflare&amp;src=hosting">去 Cloudflare <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-key="vercel" data-free="1">
+          <div class="card-head">
+            <div class="logo" aria-hidden="true">V</div>
+            <div class="card-title"><h3>Vercel</h3><span class="cat-label">前端托管</span></div>
+            <div class="badges"><span class="badge badge-free">免费</span><span class="badge badge-aff" data-aff-badge data-aff-key="vercel" hidden></span></div>
+          </div>
+          <p class="who">静态站、文档站、Next.js 前端项目。</p>
+          <ul class="ticks">
+            <li>Hobby 免费档，个人项目基本够</li>
+            <li>推送代码就部署，每次改动有独立预览地址</li>
+            <li>函数调用、带宽超出免费额度后按用量计费</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">个人项目免费</span>
+            <a class="go" href="../go/?to=vercel&amp;src=hosting">去 Vercel <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-key="hostinger" data-paid="1">
+          <div class="card-head">
+            <div class="logo" aria-hidden="true">H</div>
+            <div class="card-title"><h3>Hostinger</h3><span class="cat-label">虚拟主机 · VPS</span></div>
+            <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="hostinger" hidden></span></div>
+          </div>
+          <p class="who">第一次买主机，想要现成面板和上手成本低的方案。</p>
+          <ul class="ticks">
+            <li>共享主机、VPS、AI 建站工具都在一个后台</li>
+            <li>面板友好，装 WordPress、配邮箱不用碰命令行</li>
+            <li>首期促销价和续费价差得多，按两年算总账</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">首期常有折扣 · 续费按原价</span>
+            <a class="go" href="../go/?to=hostinger&amp;src=hosting">去 Hostinger <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-key="digitalocean" data-paid="1">
+          <div class="card-head">
+            <div class="logo" aria-hidden="true">DO</div>
+            <div class="card-title"><h3>DigitalOcean</h3><span class="cat-label">云服务器</span></div>
+            <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="digitalocean" hidden></span></div>
+          </div>
+          <p class="who">开发者要一台自己完全控制、又不折腾的 VPS。</p>
+          <ul class="ticks">
+            <li>按小时计费，试错成本低，不用了随时销毁</li>
+            <li>文档和 API 清楚，新手照着一键部署也能成</li>
+            <li>托管数据库、Spaces 对象存储可以顺手开</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">按小时计费 · 以官网为准</span>
+            <a class="go" href="../go/?to=digitalocean&amp;src=hosting">去 DigitalOcean <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-key="aliyun" data-paid="1">
+          <div class="card-head">
+            <div class="logo" aria-hidden="true">阿</div>
+            <div class="card-title"><h3>阿里云</h3><span class="cat-label">国内云</span></div>
+            <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="aliyun" hidden></span></div>
+          </div>
+          <p class="who">主要访客在中国大陆，且愿意走备案流程。</p>
+          <ul class="ticks">
+            <li>国内节点延迟低，适合面向境内的站</li>
+            <li>大陆服务器需 ICP 备案，通常要一到三周</li>
+            <li>新用户活动价低，续费和带宽另算，别只看首年</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">活动价变动快 · 以官网为准</span>
+            <a class="go" href="../go/?to=aliyun&amp;src=hosting">去阿里云 <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-key="tencent" data-paid="1">
+          <div class="card-head">
+            <div class="logo" aria-hidden="true">腾</div>
+            <div class="card-title"><h3>腾讯云</h3><span class="cat-label">国内云</span></div>
+            <div class="badges"><span class="badge badge-paid">付费</span><span class="badge badge-aff" data-aff-badge data-aff-key="tencent" hidden></span></div>
+          </div>
+          <p class="who">国内业务，或者想用轻量应用服务器跑小站。</p>
+          <ul class="ticks">
+            <li>轻量应用服务器套餐简单，适合单站起步</li>
+            <li>大陆节点同样要备案，流程与阿里云相近</li>
+            <li>活动机型多，续费价和带宽包要单独看</li>
+          </ul>
+          <div class="card-foot">
+            <span class="price">活动价变动快 · 以官网为准</span>
+            <a class="go" href="../go/?to=tencent&amp;src=hosting">去腾讯云 <span class="ext" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" data-empty>这个筛选下暂时没有项目。等推广链接接上后，这里才会出现结果。</div>
+      <p class="section-foot">价格和促销每周都在变，本页只写口径不写死数字；下单前请看官网结账页的<b>续费价</b>和<b>退款条款</b>。</p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>还是拿不准选哪个？</h2>
+          <p>搭站指南里有一张决策表：按“有没有后台、访客在哪、预算多少”三问，直接给出结论。</p>
+        </div>
+        <a class="btn btn-primary" href="../guide/">看决策表 →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#17352a"/><rect x="14" y="17" width="36" height="7" rx="3.5" fill="#c8f15a"/><rect x="14" y="29" width="25" height="7" rx="3.5" fill="#f2f6ec"/><rect x="14" y="41" width="31" height="7" rx="3.5" fill="#f2f6ec" opacity=".72"/></svg>
+          轻栈
+        </a>
+        <p>一个独立维护的建站工具清单。只放自己会用、或核过官方条款的服务；有推广链接一定标出来。</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>清单</h4>
+          <a href="../hosting/">建站托管</a>
+          <a href="../tools/">域名与工具</a>
+          <a href="../ai/">AI 工具</a>
+        </div>
+        <div class="footer-col">
+          <h4>说明</h4>
+          <a href="../guide/">搭站指南</a>
+          <a href="../disclosure/">推广披露</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻栈 · 价格与条款以各官网为准</span>
+      <span><a href="../disclosure/">含推广链接，点之前可以先看说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../data/links.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

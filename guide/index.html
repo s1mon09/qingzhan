@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从零搭站：5 个决定 · 轻栈</title>
+<meta name="description" content="搭站顺序：先判断纯静态还是带后台，再决定域名、DNS/HTTPS、备案和什么时候升级付费。附一张决策表和年度成本量级。">
+<link rel="canonical" href="https://USERNAME.github.io/qingzhan/guide/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="../" aria-label="轻栈 首页">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#17352a"/><rect x="14" y="17" width="36" height="7" rx="3.5" fill="#c8f15a"/><rect x="14" y="29" width="25" height="7" rx="3.5" fill="#f2f6ec"/><rect x="14" y="41" width="31" height="7" rx="3.5" fill="#f2f6ec" opacity=".72"/></svg>
+      轻栈<small>QINGZHAN</small>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../hosting/">建站托管</a>
+      <a href="../tools/">域名与工具</a>
+      <a href="../ai/">AI 工具</a>
+      <a href="../guide/" aria-current="page">搭站指南</a>
+    </nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="切换深色模式">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.1 4.1l1.6 1.6M18.3 18.3l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.1 19.9l1.6-1.6M18.3 5.7l1.6-1.6"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.4A8.7 8.7 0 1 1 9.6 3.4a6.8 6.8 0 0 0 11 11z"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="notice">
+  <div class="wrap">
+    <b>推广披露</b>
+    <span>文中链接若带「含推广」角标，本站会获得佣金，你的价格不变。</span>
+    <a href="../disclosure/">看完整说明</a>
+  </div>
+</div>
+
+<main>
+  <section class="hero compact">
+    <div class="wrap">
+      <p class="eyebrow">指南 · 阅读约 6 分钟</p>
+      <h1>从零搭站，<br><em>5 个决定</em></h1>
+      <p class="lede">按顺序做这五个决定，能省掉一半冤枉钱。顺序错了的典型后果：先买了三年主机，结果发现站是纯静态的，根本用不上。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <article class="article">
+
+        <h2>1. 你的站是“死的”还是“活的”</h2>
+        <p>这是唯一一个真正影响花钱的决定。纯静态站点（页面内容不随用户变化）不需要服务器，免费托管就能跑；只有需要登录、数据库、后台管理、定时任务时，才需要买主机或 VPS。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>站点类型</th><th>典型例子</th><th>起步方案</th><th>成本量级</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>纯静态</strong></td><td>作品集、文档、在线计算器、导航页</td><td><a class="inline" href="../hosting/">Vercel / Cloudflare 免费档</a></td><td>0</td></tr>
+              <tr><td><strong>带后台</strong></td><td>WordPress、论坛、会员站</td><td>虚拟主机 或 轻量 VPS</td><td>每月几美元起</td></tr>
+              <tr><td><strong>自建服务</strong></td><td>API、机器人、抓取任务</td><td>VPS</td><td>每月几美元起</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>成本列是量级，不是报价：具体价格看各官网，重点看续费价。</p>
+
+        <h2>2. 域名在哪买，和主机分开买</h2>
+        <p>域名和主机是两笔独立生意。把域名买在主机商那里，等于把“续费多少”交给对方定。建议分开：</p>
+        <ul>
+          <li><strong>图长期稳定</strong>：<a class="inline" href="../go/?to=cloudflare&amp;src=guide">Cloudflare Registrar</a> 按注册局成本价卖，不加价、不搞首年促销陷阱。</li>
+          <li><strong>图首年便宜</strong>：<a class="inline" href="../go/?to=namecheap&amp;src=guide">Namecheap</a> 这类注册商首年促销力度大，但要看清楚续费价。</li>
+          <li>不管在哪买，<strong>把续费价写进你现在就要做的预算里</strong>。首年 1 美元、续费 30 美元的域名到处都是。</li>
+        </ul>
+
+        <h2>3. DNS 和 HTTPS 不用花钱买</h2>
+        <p>域名解析（DNS）和 SSL 证书都有免费方案。把域名的 NS 指向 Cloudflare，就能拿到免费的 DNS、CDN 和自动续期的证书——这是几乎所有人都在用的一层。</p>
+        <div class="callout">注意区分：域名在谁家注册，和 DNS 在谁家托管，是两件事。把 NS 改到 Cloudflare 不影响域名的所有权和续费，随时可以改回去。</div>
+
+        <h2>4. 访客在境内，还是要备案</h2>
+        <p>用中国大陆的服务器，域名必须完成 ICP 备案，通常要一到三周，期间网站不能对公众开放。这一条应该在你掏钱之前想清楚：</p>
+        <ul>
+          <li><strong>访客主要在大陆</strong> → 选<a class="inline" href="../hosting/">阿里云或腾讯云</a>，预算里加上备案时间。</li>
+          <li><strong>不想备案</strong> → 香港或海外节点，或者干脆用免费静态托管，但国内访问速度不稳定。</li>
+          <li>纯静态站被墙/速度问题的概率低于自建服务，但也不是没有。</li>
+        </ul>
+
+        <h2>5. 什么时候才升级付费</h2>
+        <p>免费额度不够时会有很明确的信号，看到其中一个再掏钱：</p>
+        <ul>
+          <li>带宽或构建次数超限，页面开始报错；</li>
+          <li>需要自己的域名邮箱（免费的邮件转发不算“收信 + 发信”）；</li>
+          <li>需要数据库、定时任务、后台常驻进程；</li>
+          <li>需要自动备份和更长的日志保留。</li>
+        </ul>
+        <p>升级顺序建议是：<strong>域名 → 主机 → 其他订阅</strong>。设计工具、笔记、AI 会员都可以先用免费档，等它确实卡住你的工作流再续。</p>
+
+        <h2>一年大概花多少</h2>
+        <ul>
+          <li><strong>纯静态站</strong>：域名约 10 美元/年，托管 0，DNS/CDN 0 → 一年十几美元。</li>
+          <li><strong>带后台的站</strong>：再加主机每月几美元到十几美元 → 一年几十到一百多美元。</li>
+        </ul>
+        <p>以上都是按公开口径估的量级。真正要对比的是“两年总价”：首年促销 + 次年续费，除以二。</p>
+
+      </article>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>决定做完了？去挑具体工具</h2>
+          <p>6 个托管方案，按“免费 / 付费 / 国内”分好，直接对照着选。</p>
+        </div>
+        <a class="btn btn-primary" href="../hosting/">看建站托管 →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#17352a"/><rect x="14" y="17" width="36" height="7" rx="3.5" fill="#c8f15a"/><rect x="14" y="29" width="25" height="7" rx="3.5" fill="#f2f6ec"/><rect x="14" y="41" width="31" height="7" rx="3.5" fill="#f2f6ec" opacity=".72"/></svg>
+          轻栈
+        </a>
+        <p>一个独立维护的建站工具清单。只放自己会用、或核过官方条款的服务；有推广链接一定标出来。</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>清单</h4>
+          <a href="../hosting/">建站托管</a>
+          <a href="../tools/">域名与工具</a>
+          <a href="../ai/">AI 工具</a>
+        </div>
+        <div class="footer-col">
+          <h4>说明</h4>
+          <a href="../guide/">搭站指南</a>
+          <a href="../disclosure/">推广披露</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻栈 · 价格与条款以各官网为准</span>
+      <span><a href="../disclosure/">含推广链接，点之前可以先看说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../data/links.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
