@@ -10,13 +10,19 @@ index.html            首页（精选 6 个 + 常见问题）
 hosting/index.html    建站托管：Cloudflare、Vercel、Hostinger、DigitalOcean、阿里云、腾讯云
 tools/index.html      域名与工具：Namecheap、Canva、Notion、Figma、Obsidian
 ai/index.html         AI 工具：ChatGPT、Claude、Gemini、DeepSeek、Perplexity、Kimi（无推广位）
+news/index.html       资讯页：标签筛选 + 搜索，数据由脚本自动生成
 guide/index.html      搭站指南：从零搭站的 5 个决定
 disclosure/index.html 推广披露：佣金口径、选品标准、更正方式
 go/index.html         出站中转页（noindex）：提示"接下来是推广链接"，再跳转
 assets/style.css      全站样式（浅色 / 深色自适配）
 assets/app.js         主题切换、推广角标、筛选
 assets/go.js          中转页逻辑（读配置、拼 utm、跳转）
-data/links.js         ★ 唯一要改的文件：每个工具的官方链接与你的推广链接
+data/links.js         ★ 唯一要手工改的文件：官方链接与你的推广链接
+data/news.js          资讯数据（脚本生成，勿手改）
+data/news.json        同一份资讯的 JSON（脚本生成）
+feed.xml              RSS 订阅源（脚本生成）
+scripts/fetch_news.py 资讯抓取脚本（只用标准库）
+.github/workflows/update-news.yml  每 6 小时自动抓取并提交
 sitemap.xml / robots.txt
 404.html              独立内联样式（GitHub Pages 需要在任意路径下可用）
 ```
@@ -59,6 +65,27 @@ hostinger: {
 
 **已核对的佣金口径**（写进了披露页）：Hostinger 官方联盟协议——主机/VPS 最高 40%、AI Builder 最高 60%，Cookie 30 天，满 100 美元提现，45 天内退款不计佣。其余几家以官网为准，`links.js` 的 `note` 里标了「待确认」，别在没看清前写进页面。
 
+## 资讯是动态的：怎么跑起来的
+
+```
+GitHub Actions（每 6 小时）→ scripts/fetch_news.py
+    ├─ Hacker News：首页 + 10 个关键词（云/托管/域名/自建/框架…）
+    └─ 中文 RSS：少数派、爱范儿、开源中国、InfoQ 中文
+        ↓ 关键词归类（云与托管 / AI / 开源与开发 / 工具与效率）、过滤活动稿、配额均衡
+    ├─ data/news.json / data/news.js  → 首页 6 条 + /news/ 全量筛选、搜索
+    └─ feed.xml                       → RSS 订阅
+        ↓ Actions 自动 commit 回 main
+GitHub Pages 自动重新发布
+```
+
+- 首页 hero 底下那行「最新 …」和「最近在发生什么」六条，都是读 `data/news.js` 渲染的；`/news/` 页有标签筛选和搜索。
+- 首屏不闪：先出骨架屏，数据到了替换；不用 fetch，script 标签直接加载，本地 `file://` 打开也能看。
+- 抓不到内容时脚本返回 1、保留旧文件，Actions 不会把站点搞空。
+- 想加/换来源：改 `scripts/fetch_news.py` 里的 `RSS_FEEDS`（名称, URL）；想收紧关键词：改 `TAG_RULES`，并把 `NOISE` 里多加几个活动词。
+- 配比：每个来源最多 10 条（InfoQ 6 条）、每个标签最多 13 条、最多 40 条、只留 21 天内，避免被某一家刷屏。
+- Actions 里的 `SITE_URL` 用 `owner.github.io/repo` 拼；如果你部署在 `用户名.github.io` 根路径，把 workflow 里那行改成 `https://${{ github.repository_owner }}.github.io`。
+- 仓库 Settings → Actions → General 保持默认即可；workflow 已声明 `permissions: contents: write`，否则自动提交会被拒。
+
 ## 收益从哪来
 
 | 页面 | 角色 | 变现方式 |
@@ -67,6 +94,7 @@ hostinger: {
 | 域名与工具 | 次收入页 | 域名、设计、笔记类联盟，客单价低但决策快 |
 | AI 工具 | 拉流量 | 暂无联盟，用来吃“XX 怎么选”的长尾搜索，再把流量导到托管页 |
 | 搭站指南 | 转化页 | 全是内链，往下游清单送人，提高每访客的出站率 |
+| 资讯页 | 拉新 + 唤醒 | 外部媒体标题直接出站不赚钱；靠每条命中的「相关：工具」链接把人带回清单页，RSS 让老访客反复回来 |
 
 公式：`收入 = 出站点击 × 注册率 × 首单金额 × 佣金比例`。所以真正要盯的是**出站点击**，不是访问量——中转页 `/go/` 的浏览量就是出站点击量（`src` 参数区分来自哪个位置）。
 

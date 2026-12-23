@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资讯 · 轻栈</title>
+<meta name="description" content="建站、云服务、AI 与开发工具相关的资讯汇总：自动抓取 Hacker News 与中文科技媒体，按标签筛选，支持 RSS 订阅。">
+<link rel="canonical" href="https://USERNAME.github.io/qingzhan/news/">
+<link rel="alternate" type="application/rss+xml" title="轻栈 · 建站与 AI 资讯" href="../feed.xml">
+<meta property="og:title" content="资讯 · 轻栈">
+<meta property="og:description" content="建站、云服务、AI 与开发工具资讯，每 6 小时自动更新。">
+<meta property="og:image" content="../assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="../" aria-label="轻栈 首页">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#17352a"/><rect x="14" y="17" width="36" height="7" rx="3.5" fill="#c8f15a"/><rect x="14" y="29" width="25" height="7" rx="3.5" fill="#f2f6ec"/><rect x="14" y="41" width="31" height="7" rx="3.5" fill="#f2f6ec" opacity=".72"/></svg>
+      轻栈<small>QINGZHAN</small>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="../hosting/">建站托管</a>
+      <a href="../tools/">域名与工具</a>
+      <a href="../ai/">AI 工具</a>
+      <a href="../news/" aria-current="page">资讯</a>
+      <a href="../guide/">搭站指南</a>
+    </nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="切换深色模式">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.1 4.1l1.6 1.6M18.3 18.3l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.1 19.9l1.6-1.6M18.3 5.7l1.6-1.6"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.4A8.7 8.7 0 1 1 9.6 3.4a6.8 6.8 0 0 0 11 11z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero compact">
+    <div class="wrap">
+      <p class="eyebrow">资讯 · 每 6 小时更新</p>
+      <h1>一行一行，<em>替你筛过</em></h1>
+      <p class="lede">从 Hacker News 首页和四家中文科技媒体里，只留下与建站、云服务、AI、开发工具有关的条目。点标题直接去原文，不经过本站中转。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="../feed.xml">RSS 订阅</a>
+        <a class="btn btn-ghost" href="../hosting/">看建站托管清单</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" data-news-scope>
+      <div class="news-tools">
+        <div class="filters" data-news-chips role="group" aria-label="按标签筛选"></div>
+        <div class="news-search">
+          <label class="sr" for="news-q">搜索资讯</label>
+          <input id="news-q" type="search" placeholder="搜索标题或来源，如 Cloudflare" autocomplete="off" data-news-search>
+        </div>
+      </div>
+      <p class="news-count" data-news-count aria-live="polite">正在加载…</p>
+
+      <div class="news-list" data-news data-view="full" data-count="40" data-go="../go/" data-rss="../feed.xml">
+        <noscript>
+          <p>资讯列表需要 JavaScript 才能加载。可以直接订阅 <a href="../feed.xml">RSS</a>。</p>
+        </noscript>
+      </div>
+
+      <p class="section-foot">来源：Hacker News（Algolia API）、少数派、爱范儿、开源中国、InfoQ 中文。标题与摘要版权归原作者，本站只做筛选和链接；「相关：…」是站内工具链接，可能带推广。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../">
+          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#17352a"/><rect x="14" y="17" width="36" height="7" rx="3.5" fill="#c8f15a"/><rect x="14" y="29" width="25" height="7" rx="3.5" fill="#f2f6ec"/><rect x="14" y="41" width="31" height="7" rx="3.5" fill="#f2f6ec" opacity=".72"/></svg>
+          轻栈
+        </a>
+        <p>一个独立维护的建站工具清单。只放自己会用、或核过官方条款的服务；有推广链接一定标出来。</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>清单</h4>
+          <a href="../hosting/">建站托管</a>
+          <a href="../tools/">域名与工具</a>
+          <a href="../ai/">AI 工具</a>
+        </div>
+        <div class="footer-col">
+          <h4>说明</h4>
+          <a href="../guide/">搭站指南</a>
+          <a href="../news/">资讯</a>
+          <a href="../feed.xml">RSS 订阅</a>
+          <a href="../disclosure/">推广披露</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 轻栈 · 价格与条款以各官网为准</span>
+      <span><a href="../disclosure/">含推广链接，点之前可以先看说明</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../data/links.js"></script>
+<script src="../data/news.js"></script>
+<script src="../assets/app.js"></script>
+<script src="../assets/news.js"></script>
+</body>
+</html>

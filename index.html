@@ -9,7 +9,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="轻栈 · 自己搭站，钱花在刀刃上">
 <meta property="og:description" content="独立维护的建站工具清单，推广链接明确标出，排序不看佣金。">
+<meta property="og:image" content="https://USERNAME.github.io/qingzhan/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="轻栈 · 建站与 AI 资讯" href="feed.xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -24,6 +27,7 @@
       <a href="hosting/">建站托管</a>
       <a href="tools/">域名与工具</a>
       <a href="ai/">AI 工具</a>
+      <a href="news/">资讯</a>
       <a href="guide/">搭站指南</a>
     </nav>
     <button class="theme-btn" type="button" data-theme-toggle aria-label="切换深色模式">
@@ -51,6 +55,12 @@
         <a class="btn btn-primary" href="hosting/">看建站托管 →</a>
         <a class="btn btn-ghost" href="guide/">先读搭站指南</a>
       </div>
+      <a class="ticker" data-news-ticker href="news/" hidden>
+        <span class="ticker-dot" aria-hidden="true"></span>
+        <span class="ticker-label">最新</span>
+        <span class="ticker-title" data-ticker-title></span>
+        <span class="ticker-time" data-ticker-time></span>
+      </a>
       <p class="hero-note">17 个工具 · 3 个分类 · 最近核对：2026 年 12 月</p>
     </div>
   </section>
@@ -230,6 +240,18 @@
     </div>
   </section>
 
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">资讯</p>
+        <h2>最近在发生什么</h2>
+        <p>每 6 小时自动抓一轮：Hacker News 首页加四家中文科技媒体，只留建站、云服务、AI 和开发工具相关的条目。</p>
+      </div>
+      <div class="news-compact" data-news data-view="compact" data-count="6" data-go="go/" data-rss="feed.xml"></div>
+      <p class="section-foot foot-links"><a href="news/">看全部资讯 →</a><a href="feed.xml">RSS 订阅</a></p>
+    </div>
+  </section>
+
   <section class="section tight">
     <div class="wrap">
       <div class="band">
@@ -294,6 +316,8 @@
         <div class="footer-col">
           <h4>说明</h4>
           <a href="guide/">搭站指南</a>
+          <a href="news/">资讯</a>
+          <a href="feed.xml">RSS 订阅</a>
           <a href="disclosure/">推广披露</a>
         </div>
       </div>
@@ -306,6 +330,8 @@
 </footer>
 
 <script src="data/links.js"></script>
+<script src="data/news.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/news.js"></script>
 </body>
 </html>
