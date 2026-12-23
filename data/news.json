@@ -1,8 +1,34 @@
 {
-  "generatedAt": "2026-12-23T12:39:50Z",
+  "generatedAt": "2026-12-23T22:55:22Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
+    {
+      "id": "1c3b0f047656",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "617ee0370bec",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T19:56:25Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
     {
       "id": "bfbf917c0f90",
       "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
@@ -10,6 +36,32 @@
       "source": "InfoQ 中文",
       "lang": "zh",
       "publishedAt": "2026-12-23T17:54:26Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "adb590903310",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T19:26:21Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "1687bec8b935",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T17:46:50Z",
       "tags": [
         "AI"
       ],
@@ -30,18 +82,29 @@
       "tool": ""
     },
     {
-      "id": "14b5855cd9c6",
-      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
-      "url": "https://www.oschina.net/news/504503/blood-lang",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T12:11:43Z",
+      "id": "12db2b14a2c5",
+      "title": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T17:15:15Z",
       "tags": [
-        "工具与效率",
-        "开源与开发",
         "AI"
       ],
-      "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包",
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "d7b2a8416ffc",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T16:29:20Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
       "tool": ""
     },
     {
@@ -71,14 +134,14 @@
       "tool": ""
     },
     {
-      "id": "fb5c6ba6ebff",
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "id": "883d8217b3f1",
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-23T11:41:05Z",
+      "publishedAt": "2026-12-23T14:52:28Z",
       "tags": [
-        "AI"
+        "工具与效率"
       ],
       "summary": "",
       "tool": ""
@@ -98,17 +161,33 @@
       "tool": ""
     },
     {
-      "id": "7c6da404809e",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "url": "https://news.ycombinator.com/item?id=51021542",
+      "id": "9864b7bb0c22",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-23T11:29:39Z",
+      "publishedAt": "2026-12-23T13:43:24Z",
       "tags": [
+        "开源与开发",
         "AI"
       ],
       "summary": "",
-      "tool": "deepseek"
+      "tool": ""
+    },
+    {
+      "id": "14b5855cd9c6",
+      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+      "url": "https://www.oschina.net/news/504503/blood-lang",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T12:11:43Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包",
+      "tool": ""
     },
     {
       "id": "e2edc4de4283",
@@ -166,19 +245,6 @@
       "tool": ""
     },
     {
-      "id": "5e9fc312fda6",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:57:45Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "aa16deb786eb",
       "title": "Hidden Positives：代码检索基准低估了模型表现",
       "url": "https://www.oschina.net/doc/851",
@@ -190,6 +256,19 @@
         "AI"
       ],
       "summary": "用 Python 把字符串转成日期，输入可能是连续的八位数字，也可能是带连字符的年月日。两段代码都能解决搜索者的问题，代码检索基准却可能只给其中一段记分。Maria Ivanova 等人在论文第 4 页列出了这组来自 CoSQA 的例子，并从六个基准中抽查了 11,861 对查询",
+      "tool": ""
+    },
+    {
+      "id": "9a08e45e51ea",
+      "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+      "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T08:00:48Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "专为 AI 造的车，绝对不能是一台「速成车」。",
       "tool": ""
     },
     {
@@ -206,32 +285,6 @@
       "tool": ""
     },
     {
-      "id": "fd53467828ea",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T08:07:08Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "claude"
-    },
-    {
-      "id": "9a08e45e51ea",
-      "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
-      "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T08:00:48Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "专为 AI 造的车，绝对不能是一台「速成车」。",
-      "tool": ""
-    },
-    {
       "id": "4718e3ab35c9",
       "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
       "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -242,19 +295,6 @@
         "AI"
       ],
       "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。",
-      "tool": ""
-    },
-    {
-      "id": "d2bc9f58a485",
-      "title": "Using GitHub from IPv6-only hosts",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T07:02:00Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -283,19 +323,6 @@
         "工具与效率"
       ],
       "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "ecf4c030652d",
-      "title": "Targeted model compression leads to compute multipliers",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T06:36:28Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -408,6 +435,19 @@
       "tool": ""
     },
     {
+      "id": "6b2cc429e513",
+      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+      "url": "https://github.com/manurueda/dardo",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-22T18:44:32Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
       "id": "8756d5a45e87",
       "title": "Show HN: Native macOS Immich App",
       "url": "https://semblense.ricobeck.de",
@@ -434,17 +474,16 @@
       "tool": ""
     },
     {
-      "id": "207a12be2f7b",
-      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-      "url": "https://sspai.com/post/120416",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T06:31:23Z",
+      "id": "0ed9dee75256",
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-22T05:37:13Z",
       "tags": [
-        "工具与效率",
-        "AI"
+        "开源与开发"
       ],
-      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+      "summary": "",
       "tool": ""
     },
     {
@@ -497,45 +536,6 @@
       "publishedAt": "2026-12-19T15:58:33Z",
       "tags": [
         "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "f45ca0ebe08a",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-19T08:04:59Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "ea2500f0fc18",
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-13T14:28:14Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "1e36e9ea020b",
-      "title": "RScode: A VSCode Clone in Rust",
-      "url": "https://github.com/rokartur/rscode",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-13T04:45:00Z",
-      "tags": [
-        "开源与开发"
       ],
       "summary": "",
       "tool": ""

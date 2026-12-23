@@ -5,13 +5,45 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 12:39:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 22:55:22 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Anthropic&#x27;s &quot;shadow company&quot; of AI agents</title>
+    <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
+    <guid isPermaLink="false">1c3b0f047656</guid>
+    <pubDate>Wed, 23 Dec 2026 20:58:30 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+    <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+    <guid isPermaLink="false">617ee0370bec</guid>
+    <pubDate>Wed, 23 Dec 2026 19:56:25 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
   <item>
     <title>Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？</title>
     <link>https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">bfbf917c0f90</guid>
     <pubDate>Wed, 23 Dec 2026 17:54:26 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+    <link>https://news.ycombinator.com/item?id=51027707</link>
+    <guid isPermaLink="false">adb590903310</guid>
+    <pubDate>Wed, 23 Dec 2026 19:26:21 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+    <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+    <guid isPermaLink="false">1687bec8b935</guid>
+    <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -24,12 +56,20 @@
     <category>AI</category>
   </item>
   <item>
-    <title>OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快</title>
-    <link>https://www.oschina.net/news/504503/blood-lang</link>
-    <guid isPermaLink="false">14b5855cd9c6</guid>
-    <pubDate>Wed, 23 Dec 2026 12:11:43 +0000</pubDate>
-    <description>工具与效率｜开源与开发｜AI：AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包</description>
-    <category>工具与效率</category>
+    <title>Inference engineering for decision models</title>
+    <link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link>
+    <guid isPermaLink="false">12db2b14a2c5</guid>
+    <pubDate>Wed, 23 Dec 2026 17:15:15 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Beating optimized CUDA with ordinary Rust</title>
+    <link>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+    <guid isPermaLink="false">d7b2a8416ffc</guid>
+    <pubDate>Wed, 23 Dec 2026 16:29:20 +0000</pubDate>
+    <description>开源与开发</description>
+    <category>开源与开发</category>
   </item>
   <item>
     <title>近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘</title>
@@ -48,12 +88,12 @@
     <category>AI</category>
   </item>
   <item>
-    <title>We found two security vulnerabilities in PewDiePie&#x27;s Odysseus AI workspace</title>
-    <link>https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</link>
-    <guid isPermaLink="false">fb5c6ba6ebff</guid>
-    <pubDate>Wed, 23 Dec 2026 11:41:05 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
+    <title>Is technological stagnation behind construction&#x27;s poor productivity?</title>
+    <link>https://www.construction-physics.com/p/is-technological-stagnation-behind</link>
+    <guid isPermaLink="false">883d8217b3f1</guid>
+    <pubDate>Wed, 23 Dec 2026 14:52:28 +0000</pubDate>
+    <description>工具与效率</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？</title>
@@ -64,12 +104,20 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>Ask HN: What is your experience with DeepSeek harness?</title>
-    <link>https://news.ycombinator.com/item?id=51021542</link>
-    <guid isPermaLink="false">7c6da404809e</guid>
-    <pubDate>Wed, 23 Dec 2026 11:29:39 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
+    <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+    <link>https://github.com/erfanzar/inferrex</link>
+    <guid isPermaLink="false">9864b7bb0c22</guid>
+    <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+    <description>开源与开发｜AI</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快</title>
+    <link>https://www.oschina.net/news/504503/blood-lang</link>
+    <guid isPermaLink="false">14b5855cd9c6</guid>
+    <pubDate>Wed, 23 Dec 2026 12:11:43 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命</title>
@@ -104,36 +152,12 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?</title>
-    <link>https://news.ycombinator.com/item?id=51020354</link>
-    <guid isPermaLink="false">5e9fc312fda6</guid>
-    <pubDate>Wed, 23 Dec 2026 08:57:45 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>Hidden Positives：代码检索基准低估了模型表现</title>
     <link>https://www.oschina.net/doc/851</link>
     <guid isPermaLink="false">aa16deb786eb</guid>
     <pubDate>Wed, 23 Dec 2026 08:50:09 +0000</pubDate>
     <description>开源与开发｜AI：用 Python 把字符串转成日期，输入可能是连续的八位数字，也可能是带连字符的年月日。两段代码都能解决搜索者的问题，代码检索基准却可能只给其中一段记分。Maria Ivanova 等人在论文第 4 页列出了这组来自 CoSQA 的例子，并从六个基准中抽查了 11,861 对查询</description>
     <category>开源与开发</category>
-  </item>
-  <item>
-    <title>7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条</title>
-    <link>https://www.oschina.net/doc/848</link>
-    <guid isPermaLink="false">fce0aac56fac</guid>
-    <pubDate>Wed, 23 Dec 2026 08:14:42 +0000</pubDate>
-    <description>开源与开发：如果一个 Python 服务每秒只写几条日志，专门为了省电更换日志库，可能很难看出效果。加拿大曼尼托巴大学的 Anusha Waseem 和 Shaiful Chowdhury 用硬件功率计测量整机耗电量，对比了 Python 标准库 logging、Picologging、Lo</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>Tell HN: Claude Is Stopping My Everything</title>
-    <link>https://news.ycombinator.com/item?id=51019938</link>
-    <guid isPermaLink="false">fd53467828ea</guid>
-    <pubDate>Wed, 23 Dec 2026 08:07:08 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
   </item>
   <item>
     <title>AIVA ME7：当周更的大模型，遇上急不得的造车</title>
@@ -144,20 +168,20 @@
     <category>AI</category>
   </item>
   <item>
+    <title>7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条</title>
+    <link>https://www.oschina.net/doc/848</link>
+    <guid isPermaLink="false">fce0aac56fac</guid>
+    <pubDate>Wed, 23 Dec 2026 08:14:42 +0000</pubDate>
+    <description>开源与开发：如果一个 Python 服务每秒只写几条日志，专门为了省电更换日志库，可能很难看出效果。加拿大曼尼托巴大学的 Anusha Waseem 和 Shaiful Chowdhury 用硬件功率计测量整机耗电量，对比了 Python 标准库 logging、Picologging、Lo</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
     <title>GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了</title>
     <link>https://www.ifanr.com/1704005?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
     <guid isPermaLink="false">4718e3ab35c9</guid>
     <pubDate>Wed, 23 Dec 2026 07:43:20 +0000</pubDate>
     <description>AI：此刻大概是 AI 平权最短暂、也最美好的一个阶段了。</description>
     <category>AI</category>
-  </item>
-  <item>
-    <title>Using GitHub from IPv6-only hosts</title>
-    <link>https://bitblueten.de/posts/2026-01-24-github-ipv6/</link>
-    <guid isPermaLink="false">d2bc9f58a485</guid>
-    <pubDate>Wed, 23 Dec 2026 07:02:00 +0000</pubDate>
-    <description>开源与开发</description>
-    <category>开源与开发</category>
   </item>
   <item>
     <title>MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源</title>
@@ -174,14 +198,6 @@
     <pubDate>Wed, 23 Dec 2026 06:49:49 +0000</pubDate>
     <description>工具与效率：从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文</description>
     <category>工具与效率</category>
-  </item>
-  <item>
-    <title>Targeted model compression leads to compute multipliers</title>
-    <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-    <guid isPermaLink="false">ecf4c030652d</guid>
-    <pubDate>Wed, 23 Dec 2026 06:36:28 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
   </item>
   <item>
     <title>Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来</title>
@@ -230,22 +246,6 @@
     <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
     <description>云与托管｜AI</description>
     <category>云与托管</category>
-  </item>
-  <item>
-    <title>派早报：《塞尔达传说》真人电影预告公布等</title>
-    <link>https://sspai.com/post/121293</link>
-    <guid isPermaLink="false">70641098f66f</guid>
-    <pubDate>Wed, 23 Dec 2026 00:18:43 +0000</pubDate>
-    <description>工具与效率：小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%</title>
-    <link>https://www.ifanr.com/1703760?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">b2deeebd2a20</guid>
-    <pubDate>Wed, 23 Dec 2026 00:16:34 +0000</pubDate>
-    <description>工具与效率｜AI：· Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 · 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 · REDMI Note 18 系列发布，国补价 1274.15 元起</description>
-    <category>工具与效率</category>
   </item>
 </channel>
 </rss>
