@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /go/
 
-Sitemap: https://USERNAME.github.io/qingzhan/sitemap.xml
+Sitemap: https://s1mon09.github.io/qingzhan/sitemap.xml

@@ -2,11 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>轻栈 · 建站与 AI 资讯</title>
-  <link>https://USERNAME.github.io/qingzhan/news/</link>
+  <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
   <lastBuildDate>Wed, 23 Dec 2026 11:09:44 +0000</lastBuildDate>
-  <atom:link href="https://USERNAME.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？</title>
     <link>https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&amp;utm_medium=article</link>

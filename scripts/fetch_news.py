@@ -23,7 +23,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE_URL = os.environ.get("SITE_URL", "https://USERNAME.github.io/qingzhan").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://s1mon09.github.io/qingzhan").rstrip("/")
 SINCE_DAYS = 21
 MAX_ITEMS = 40
 UA = "Mozilla/5.0 (compatible; QingzhanNewsfetch/1.0; +https://example.invalid)"

@@ -1,7 +1,7 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
   "generatedAt": "2026-12-23T11:09:44Z",
-  "site": "https://USERNAME.github.io/qingzhan",
+  "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
     {

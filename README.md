@@ -27,17 +27,15 @@ sitemap.xml / robots.txt
 404.html              独立内联样式（GitHub Pages 需要在任意路径下可用）
 ```
 
-## 上线 3 步
+## 上线地址
 
-1. 新建仓库（建议名 `qingzhan`），把本目录全部文件推到 `main` 分支。
-2. 仓库 Settings → Pages → Build and deployment 选 **Deploy from a branch**，分支 `main`、目录 `/ (root)`，保存。
-3. 2 分钟内可访问：`https://<你的用户名>.github.io/qingzhan/`。
+已部署：仓库 `s1mon09/qingzhan`（public）→ `https://s1mon09.github.io/qingzhan/`。
+Pages 用 `main` 分支根目录，仓库里已放 `.nojekyll`；改完 push 即自动重新发布。
 
-然后全局替换两处占位符：
+站点地址已经写进 `sitemap.xml`、`robots.txt`、7 个页面的 `<link rel="canonical">`、`og:image` 和 `404.html` 的绝对路径（`/qingzhan/...`）。
+换自定义域名时，全局搜 `s1mon09.github.io/qingzhan` 替换掉，并把 `404.html` 里的 `/qingzhan/` 改成 `/`。
 
-- `sitemap.xml`、`robots.txt`、各页 `<link rel="canonical">` 里的 `USERNAME.github.io/qingzhan` → 你的真实地址（绑定自定义域名后换成域名）。
-- `disclosure/index.html` 里的「你的邮箱（待填写）」→ 真实邮箱。
-- `404.html` 内两个 `href="/"`：项目页部署改成 `/qingzhan/`，自定义域名保持 `/`。
+还剩一个占位符：`disclosure/index.html` 里的「你的邮箱（待填写）」→ 真实邮箱。
 
 ## 接推广链接（赚钱的部分）
 
