@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T22:55:22Z",
+  "generatedAt": "2026-12-24T06:02:23Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
     {
-      "id": "1c3b0f047656",
-      "title": "Anthropic's \"shadow company\" of AI agents",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T20:58:30Z",
+      "id": "a6b0b9ad6b24",
+      "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
+      "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T13:00:00Z",
       "tags": [
         "AI"
       ],
@@ -17,12 +17,199 @@
       "tool": ""
     },
     {
-      "id": "617ee0370bec",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "id": "d5feee957fe5",
+      "title": "AI 开发中的伦理与监管差异",
+      "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T13:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "60fb0aeb0d02",
+      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T05:37:32Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "从一人公司到睡大觉的一年",
+      "tool": ""
+    },
+    {
+      "id": "301d9890b5cd",
+      "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+      "url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T11:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "18d1074774ea",
+      "title": "DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围",
+      "url": "https://www.infoq.cn/article/34C1LOR6xj1MOfB5b7Zo?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T10:00:00Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": "cloudflare"
+    },
+    {
+      "id": "64e51645d76f",
+      "title": "OpenAI just banned Codex from composing music through code",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-23T19:56:25Z",
+      "publishedAt": "2026-12-24T05:23:39Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "d4d773e3d1af",
+      "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+      "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T04:00:46Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "物理 AI 找到了第三个 Scaling 维度",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "bacd75e12145",
+      "title": "OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改",
+      "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T03:32:00Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "OpenAI 发布了一篇题为《Animating worlds》的文章，展示艺术家如何使用其模型做出可完整编辑的动画作品。开篇第一句是：「你即将看到的一切，都由人类使用我们的 Voyager 模型进行创作。」 全文展示了艺术家用自然语言描述意图、由模型写代码调用专业 3D 工具，",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "28ad0afc7ef0",
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "url": "https://sspai.com/post/121024",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T03:08:02Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "eb156e2ebdb0",
+      "title": "微软发布 LiteBox 0.2：重做分页管理、执行安全加固瞄准推测",
+      "url": "https://www.oschina.net/news/504509/microsoft-litebox-0-2",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T02:58:44Z",
+      "tags": [
+        "云与托管",
+        "开源与开发"
+      ],
+      "summary": "微软发布了 LiteBox 0.2，距 10 月的首次发布约两个月。这个项目定位是「以安全为核心的 library OS」，同时支持内核态与用户态执行。 它的基本做法是把暴露给宿主机的接口大幅削减，以此压缩攻击面。LiteBox 在「北向」提供一套 Rust 风格的 nix / ",
+      "tool": ""
+    },
+    {
+      "id": "21d8a4e21a9a",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:28Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "cb495137a739",
+      "title": "SPL智能人力资源管理系统开源 v0.2.2",
+      "url": "https://www.oschina.net/news/504506",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T01:18:59Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "SPL人力资源管理系统（以下简称 SPL）是一款面向企业人力资源全业务场景的一体化管理系统。 当前开源基线以绩效闭环为核心，已经具备组织权限、人事基础、流程表单、知识内容、AI 应用、搜索和系统管理等能力。未来，SPL 将持续扩展人力资源业务域，逐步形成覆盖员工全生命周期的一体化",
+      "tool": ""
+    },
+    {
+      "id": "c4d6f04fdd63",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "url": "https://sspai.com/post/121384",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T00:33:12Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "3d4b9c27e652",
+      "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+      "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T00:25:58Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿 · AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研",
+      "tool": "claude"
+    },
+    {
+      "id": "bd3818c4c92b",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T23:53:32Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "bdf1d24918d3",
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T23:06:06Z",
       "tags": [
         "AI"
       ],
@@ -43,17 +230,17 @@
       "tool": ""
     },
     {
-      "id": "adb590903310",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
+      "id": "617ee0370bec",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-23T19:26:21Z",
+      "publishedAt": "2026-12-23T19:56:25Z",
       "tags": [
         "AI"
       ],
       "summary": "",
-      "tool": "chatgpt"
+      "tool": ""
     },
     {
       "id": "1687bec8b935",
@@ -69,29 +256,17 @@
       "tool": ""
     },
     {
-      "id": "19ff76a67dcd",
-      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
-      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
+      "id": "b5b6b2fad4d5",
+      "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅",
+      "url": "https://www.oschina.net/news/504505",
+      "source": "开源中国",
       "lang": "zh",
-      "publishedAt": "2026-12-23T16:24:07Z",
+      "publishedAt": "2026-12-23T14:18:08Z",
       "tags": [
+        "开源与开发",
         "AI"
       ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "12db2b14a2c5",
-      "title": "Inference engineering for decision models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:15:15Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
+      "summary": "好久没来开源中国同步版本动态了，站内上一条记录还停在 2022 年的 v0.12.95。这几年 DooTask 一直在持续迭代（AGPL-3.0 协议，目前 GitHub 5.6k+ Star），技术栈也逐步升级到了 Laravel 13（Swoole / PHP 8.4）+ V",
       "tool": ""
     },
     {
@@ -103,73 +278,6 @@
       "publishedAt": "2026-12-23T16:29:20Z",
       "tags": [
         "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "75a3da5acaad",
-      "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
-      "url": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T16:00:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "16636c9d77ce",
-      "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
-      "url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T15:42:21Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "883d8217b3f1",
-      "title": "Is technological stagnation behind construction's poor productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T14:52:28Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "b40019e68326",
-      "title": "“用自己的猫对抗你们的神！”Mistral CEO 炮轰 Anthropic：当年靠开源学，如今搞限制？",
-      "url": "https://www.infoq.cn/article/pfm1zFMOuKRAK03BpgrG?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T14:44:22Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "9864b7bb0c22",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T13:43:24Z",
-      "tags": [
-        "开源与开发",
-        "AI"
       ],
       "summary": "",
       "tool": ""
@@ -188,19 +296,6 @@
       ],
       "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包",
       "tool": ""
-    },
-    {
-      "id": "e2edc4de4283",
-      "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-      "url": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T11:01:20Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "这个年末，AI 有话对你说",
-      "tool": "chatgpt"
     },
     {
       "id": "3721a9b72292",
@@ -259,16 +354,16 @@
       "tool": ""
     },
     {
-      "id": "9a08e45e51ea",
-      "title": "AIVA ME7：当周更的大模型，遇上急不得的造车",
-      "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "id": "d40663f88a9b",
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "url": "https://sspai.com/post/119597",
+      "source": "少数派",
       "lang": "zh",
-      "publishedAt": "2026-12-23T08:00:48Z",
+      "publishedAt": "2026-12-23T06:49:49Z",
       "tags": [
-        "AI"
+        "工具与效率"
       ],
-      "summary": "专为 AI 造的车，绝对不能是一台「速成车」。",
+      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
       "tool": ""
     },
     {
@@ -282,19 +377,6 @@
         "开源与开发"
       ],
       "summary": "如果一个 Python 服务每秒只写几条日志，专门为了省电更换日志库，可能很难看出效果。加拿大曼尼托巴大学的 Anusha Waseem 和 Shaiful Chowdhury 用硬件功率计测量整机耗电量，对比了 Python 标准库 logging、Picologging、Lo",
-      "tool": ""
-    },
-    {
-      "id": "4718e3ab35c9",
-      "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
-      "url": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T07:43:20Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "此刻大概是 AI 平权最短暂、也最美好的一个阶段了。",
       "tool": ""
     },
     {
@@ -313,46 +395,6 @@
       "tool": "claude"
     },
     {
-      "id": "d40663f88a9b",
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "url": "https://sspai.com/post/119597",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T06:49:49Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "8a49559bfa80",
-      "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
-      "url": "https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T06:26:19Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "12 月 22 日 Google 官方博客放出一篇问答，受访者是 Google DeepMind 负责 Gemini 后训练的副总裁 Melvin Johnson。开篇第一个问题问的是「Google 是怎么以这样的速度和质量回到前沿 AI 行列」，他的回答没有铺垫：一年前 Gem",
-      "tool": "gemini"
-    },
-    {
-      "id": "4caa00911880",
-      "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
-      "url": "https://www.oschina.net/news/504484/scaling-agents-at-anthropic",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T03:58:10Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "43,000 和 5,300。前者是 2026 年 10 月 Anthropic 最常用的内部 agent 平台上同时运行的 agent 数量，后者是同期员工人数。agent 已经是员工的八倍。 12 月 15 日，Anthropic Institute 发布了一份叫《Evide",
-      "tool": ""
-    },
-    {
       "id": "de615914c690",
       "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
       "url": "https://sspai.com/post/120623",
@@ -363,34 +405,6 @@
         "工具与效率"
       ],
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "d580c7c021f2",
-      "title": "qData 数据中台专业版 v3.0.3 发布：重构数据清洗体系，支持40+种内置规则，升级多源数据离线与实时接入能力",
-      "url": "https://www.oschina.net/news/504483",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T03:55:54Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "qData 数据中台专业版 v3.0.3 正式发布。 本次升级重点围绕数据清洗与数据集成展开，提供45种内置清洗规则，支持数据同步与清洗一体化处理；同时扩展 FTP、Kafka、ClickHouse 数据集成能力，并优化工作流、消息通知、系统安全及部署环境。 01 数据清洗能力全",
-      "tool": ""
-    },
-    {
-      "id": "67dc78faf8f4",
-      "title": "AI 编程工具 OpenCode 扔掉 Electron，启动速度最多快 100 倍",
-      "url": "https://www.oschina.net/news/504482/opencode-goodbye-electron",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T03:12:47Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "40MB 内存，90MB 显存。这是 OpenCode 2.6.0 在 Windows 任务管理器里的数字——启动时没有 Chromium，没有任何一个进程是浏览器内核。作为对比，基于 Electron 的同类应用通常要吃掉几百 MB。 12 月 17 日发布的这个版本，把整个桌",
       "tool": ""
     },
     {
@@ -435,14 +449,14 @@
       "tool": ""
     },
     {
-      "id": "6b2cc429e513",
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "url": "https://github.com/manurueda/dardo",
+      "id": "a2781aba67f5",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-22T18:44:32Z",
+      "publishedAt": "2026-12-22T17:40:08Z",
       "tags": [
-        "开源与开发"
+        "工具与效率"
       ],
       "summary": "",
       "tool": ""
@@ -474,19 +488,6 @@
       "tool": ""
     },
     {
-      "id": "0ed9dee75256",
-      "title": "Rust Tokio Mutex vs. Std Mutex",
-      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-22T05:37:13Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "249d643a2146",
       "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
       "url": "https://sspai.com/post/121051",
@@ -499,20 +500,6 @@
       ],
       "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
       "tool": ""
-    },
-    {
-      "id": "1d8fcd83e7b9",
-      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-      "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T00:12:36Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star · Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 · 汤臣倍健以 7000 万元认购月之暗面 F 轮股份",
-      "tool": "chatgpt"
     },
     {
       "id": "c6afdba11609",
@@ -534,6 +521,19 @@
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-19T15:58:33Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "f45ca0ebe08a",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-19T08:04:59Z",
       "tags": [
         "云与托管"
       ],
