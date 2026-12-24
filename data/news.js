@@ -1,16 +1,16 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-24T06:02:23Z",
+  "generatedAt": "2026-12-24T13:51:00Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
     {
-      "id": "a6b0b9ad6b24",
-      "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
-      "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
+      "id": "32892ce21a8b",
+      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+      "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-24T13:00:00Z",
+      "publishedAt": "2026-12-24T19:00:00Z",
       "tags": [
         "AI"
       ],
@@ -18,16 +18,218 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "d5feee957fe5",
-      "title": "AI 开发中的伦理与监管差异",
-      "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&utm_medium=article",
+      "id": "606ff0b80a57",
+      "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
+      "url": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-24T13:00:00Z",
+      "publishedAt": "2026-12-24T18:43:09Z",
       "tags": [
         "AI"
       ],
       "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "9e293e6ce3c0",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T12:47:51Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "d23f969e4427",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T18:13:11Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "ca5fd4139353",
+      "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
+      "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T17:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "970477074c57",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "16e3c33338cf",
+      "title": "所有 IoT 终端都值得被 AI 重做一遍",
+      "url": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T16:04:25Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "86e329b71f47",
+      "title": "Thinking Machines 发布实时交互平台“Inkling Interaction”",
+      "url": "https://www.oschina.net/news/504529/thinking-machines-inkling-interaction",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T11:09:42Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "Thinking Machines Lab 宣布开放 Inkling Interaction，这是今年 5 月那份交互模型研究预览的正式产品化。它的出发点是一句主张：交互性应该是模型自身的一部分，而不是外挂的脚手架。官方原话如下： Inkling Interaction 核心理念",
+      "tool": ""
+    },
+    {
+      "id": "6b513889af87",
+      "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+      "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T11:00:22Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "龙虾的一生，AI 的一年",
+      "tool": ""
+    },
+    {
+      "id": "bb5f216a19c0",
+      "title": "2026, Shipped！OSCHINA 年度盘点正式发布",
+      "url": "https://www.oschina.net/news/504528",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T10:51:04Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "年末将至，照惯例总要盘点什么，总结一年的经历与收获。 如果要找一个词作为今年的主题，我想用“Shipped” 来告别即将结束的 2026 ，不管好的坏的，都让我们在这年末“交付掉”，睡个好觉迎接即将到来的 2027 ，传说中的「10 倍 AI 之力」还在前方等着我们。 这一年，A",
+      "tool": ""
+    },
+    {
+      "id": "f311a6d3f809",
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless",
+      "url": "https://www.oschina.net/news/504527",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T10:44:50Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版动了三件比较根子上的事：系统提示词变成三档、由主模型来决定用哪一档；工",
+      "tool": ""
+    },
+    {
+      "id": "a2559228d679",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T08:12:25Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "f4f4d195d233",
+      "title": "6 万条对话只处理 192 条，Farsight 让数据库按需调用大模型",
+      "url": "https://www.oschina.net/doc/860",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T10:23:04Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "要列出 361,822 段航空服务对话中出现过的所有处理结果，需要让模型逐条读完吗？加州大学欧文分校的 Ashwin Gerard Colaco 等人在 AirDialogue 数据集上做了一次去重查询，系统处理了 192 条记录就得到了与全量计算相同的结果。这次查询能提前停止，",
+      "tool": ""
+    },
+    {
+      "id": "9d8330be41fb",
+      "title": "qData 数据中台开源版 v2.0.1 发布：完善元数据管理功能，优化整库离线同步目标表清单",
+      "url": "https://www.oschina.net/news/504523",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T10:00:17Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "qData 数据中台开源版 v2.0.1 正式发布。 本次更新重点完善元数据版本管理与变更追踪能力，新增历史版本对比、元数据定版及撤销定版功能，同时优化整库离线同步目标表筛选，并完善数据资产标签同步、来源系统查询等功能。 开源地址：https://gitee.com/qianto",
+      "tool": ""
+    },
+    {
+      "id": "807fbd4d4c55",
+      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T07:49:27Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI 越无所不能，越应该成全人的自由自在。",
+      "tool": ""
+    },
+    {
+      "id": "4a61e206298f",
+      "title": "腾讯旗下顶级 AI 部门“优图实验室”进行组织调整",
+      "url": "https://www.oschina.net/news/504522",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T09:49:56Z",
+      "tags": [
+        "工具与效率",
+        "AI"
+      ],
+      "summary": "12 月 24 日，根据多方媒体报道，腾讯决定调整优图实验室业务，撤销该组织，相关业务整合进腾讯云与智慧产业事业群（CSIG）的其他部门。 腾讯给记者的官方回应与「撤销」的说法有细微差别。原话是：「大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求，优图实验室将进行",
+      "tool": ""
+    },
+    {
+      "id": "1644df137318",
+      "title": "AI 会写代码，但它知道哪些代码该删吗？",
+      "url": "https://www.oschina.net/doc/855",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T09:01:50Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "让编程智能体清理一个 Python 代码仓库，只告诉它删掉过时的代码，不指定文件和函数，它会在哪里停手？新加坡国立大学的 Bowen Qin 和北京大学的 Yi Xie 从 128 个 Python 项目的历史提交中整理出 164 个清理任务，建立了 RepoDiet 评测。智能",
       "tool": ""
     },
     {
@@ -44,43 +246,30 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "301d9890b5cd",
-      "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
-      "url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
+      "id": "dc329fa66139",
+      "title": "Claude Code 负责人：我们正在步入“软件奇点”时代",
+      "url": "https://www.oschina.net/news/504519/boris-cherny-software-singularity",
+      "source": "开源中国",
       "lang": "zh",
-      "publishedAt": "2026-12-24T11:00:00Z",
+      "publishedAt": "2026-12-24T07:50:43Z",
       "tags": [
         "AI"
       ],
-      "summary": "",
+      "summary": "Claude Code 负责人 Boris Cherny 近日发表文章《We are entering the software singularity》（我们正在步入软件奇点时代），分享他对当下所处的软件时代的思考。 对于软件奇点，Cherny 的定义为：开发软件速度超过规划软",
+      "tool": "claude"
+    },
+    {
+      "id": "334dbed22da5",
+      "title": "小猫开源-在线考试系统发布 v6.6.0 版本",
+      "url": "https://www.oschina.net/news/504517",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T07:45:09Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "演示视频：https://www.bilibili.com/video/BV1JvSWz3E64/ 新增功能： PK对战上线，支持个人/团队双模式，适配团建、年会等场景，以赛促学强化知识吸收 新增功能： 支持用户组管理，可跨机构批量选择人员，适用于练习、课程及考试场景（如不同部门",
       "tool": ""
-    },
-    {
-      "id": "18d1074774ea",
-      "title": "DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围",
-      "url": "https://www.infoq.cn/article/34C1LOR6xj1MOfB5b7Zo?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": "cloudflare"
-    },
-    {
-      "id": "64e51645d76f",
-      "title": "OpenAI just banned Codex from composing music through code",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T05:23:39Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "chatgpt"
     },
     {
       "id": "d4d773e3d1af",
@@ -96,19 +285,18 @@ window.QZ_NEWS = {
       "tool": "chatgpt"
     },
     {
-      "id": "bacd75e12145",
-      "title": "OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改",
-      "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds",
+      "id": "b983601f9fda",
+      "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+      "url": "https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash",
       "source": "开源中国",
       "lang": "zh",
-      "publishedAt": "2026-12-24T03:32:00Z",
+      "publishedAt": "2026-12-24T06:37:22Z",
       "tags": [
-        "工具与效率",
         "开源与开发",
         "AI"
       ],
-      "summary": "OpenAI 发布了一篇题为《Animating worlds》的文章，展示艺术家如何使用其模型做出可完整编辑的动画作品。开篇第一句是：「你即将看到的一切，都由人类使用我们的 Voyager 模型进行创作。」 全文展示了艺术家用自然语言描述意图、由模型写代码调用专业 3D 工具，",
-      "tool": "chatgpt"
+      "summary": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类任务上实现了显著改进，同时维持了上一代 Hy4 flash 的定价，Hy4 的价格也没有变。同一批发布里还有 Hy4.1 flash-INT4 量化版。 根据官",
+      "tool": ""
     },
     {
       "id": "28ad0afc7ef0",
@@ -124,20 +312,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "eb156e2ebdb0",
-      "title": "微软发布 LiteBox 0.2：重做分页管理、执行安全加固瞄准推测",
-      "url": "https://www.oschina.net/news/504509/microsoft-litebox-0-2",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T02:58:44Z",
-      "tags": [
-        "云与托管",
-        "开源与开发"
-      ],
-      "summary": "微软发布了 LiteBox 0.2，距 10 月的首次发布约两个月。这个项目定位是「以安全为核心的 library OS」，同时支持内核态与用户态执行。 它的基本做法是把暴露给宿主机的接口大幅削减，以此压缩攻击面。LiteBox 在「北向」提供一套 Rust 风格的 nix / ",
-      "tool": ""
-    },
-    {
       "id": "21d8a4e21a9a",
       "title": "Warn HN: Vultr server down for 3 days, support unreachable",
       "url": "https://news.ycombinator.com/item?id=51031812",
@@ -148,20 +322,6 @@ window.QZ_NEWS = {
         "云与托管"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "cb495137a739",
-      "title": "SPL智能人力资源管理系统开源 v0.2.2",
-      "url": "https://www.oschina.net/news/504506",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T01:18:59Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "SPL人力资源管理系统（以下简称 SPL）是一款面向企业人力资源全业务场景的一体化管理系统。 当前开源基线以绩效闭环为核心，已经具备组织权限、人事基础、流程表单、知识内容、AI 应用、搜索和系统管理等能力。未来，SPL 将持续扩展人力资源业务域，逐步形成覆盖员工全生命周期的一体化",
       "tool": ""
     },
     {
@@ -179,98 +339,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "3d4b9c27e652",
-      "title": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
-      "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T00:25:58Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "· 三星预测 2027 年 HBM 出货份额将反超 SK 海力士，升至 40% · 我国网民规模达 11.34 亿，生成式 AI 用户 7.11 亿 · AI 科研公司 Antinuous 停用 Claude，指责 Anthropic 限制 AI 科研",
-      "tool": "claude"
-    },
-    {
-      "id": "bd3818c4c92b",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T23:53:32Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "bdf1d24918d3",
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T23:06:06Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "bfbf917c0f90",
-      "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
-      "url": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T17:54:26Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "617ee0370bec",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T19:56:25Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "1687bec8b935",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T17:46:50Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "b5b6b2fad4d5",
-      "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅",
-      "url": "https://www.oschina.net/news/504505",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T14:18:08Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "好久没来开源中国同步版本动态了，站内上一条记录还停在 2022 年的 v0.12.95。这几年 DooTask 一直在持续迭代（AGPL-3.0 协议，目前 GitHub 5.6k+ Star），技术栈也逐步升级到了 Laravel 13（Swoole / PHP 8.4）+ V",
-      "tool": ""
-    },
-    {
       "id": "d7b2a8416ffc",
       "title": "Beating optimized CUDA with ordinary Rust",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
@@ -284,36 +352,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "14b5855cd9c6",
-      "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
-      "url": "https://www.oschina.net/news/504503/blood-lang",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T12:11:43Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood，其代码量据官方说法达 360 万行，编译器本身用 Blood 编写并自举。 Blood 定位是「为构建任何东西而生的极快速编程语言」，编译目标为原生代码和 WebAssembly，主要包",
-      "tool": ""
-    },
-    {
-      "id": "3721a9b72292",
-      "title": "开发者为什么对 Claude Code 点“拒绝”？",
-      "url": "https://www.oschina.net/doc/850",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T10:34:16Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "先更新分支再改代码，这次提交别带上某个文件，或者把刚才选的库换掉。开发者在 Claude Code 里按下“拒绝”时，常常还想告诉智能体下一步该怎么做。史蒂文斯理工学院和马萨诸塞大学波士顿分校的研究人员分析了 88,787 个任务和超过 114 万次工具调用，追踪开发者在哪些环节",
-      "tool": "claude"
-    },
-    {
       "id": "047df49eb8d5",
       "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
       "url": "https://sspai.com/post/120381",
@@ -324,34 +362,6 @@ window.QZ_NEWS = {
         "工具与效率"
       ],
       "summary": "目标就是用来实现的。计划就是用来完成的。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "e4a46ee249d5",
-      "title": "Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0",
-      "url": "https://www.oschina.net/news/504499",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T09:07:41Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发"
-      ],
-      "summary": "开源的 Semantic Storage（语义存储）项目 Cortrix 发布 v1.0.0-rc.2，这是预发布版本，用于本地评测和集成测试。 许可证：RC2 中 Cortrix 自己写的内容改用 Apache License 2.0，基准测试的运行器、测试和工具代码同样如此。",
-      "tool": ""
-    },
-    {
-      "id": "aa16deb786eb",
-      "title": "Hidden Positives：代码检索基准低估了模型表现",
-      "url": "https://www.oschina.net/doc/851",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T08:50:09Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "用 Python 把字符串转成日期，输入可能是连续的八位数字，也可能是带连字符的年月日。两段代码都能解决搜索者的问题，代码检索基准却可能只给其中一段记分。Maria Ivanova 等人在论文第 4 页列出了这组来自 CoSQA 的例子，并从六个基准中抽查了 11,861 对查询",
       "tool": ""
     },
     {
@@ -368,32 +378,18 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "fce0aac56fac",
-      "title": "7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条",
-      "url": "https://www.oschina.net/doc/848",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T08:14:42Z",
+      "id": "e8bda1f18eff",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:28:03Z",
       "tags": [
-        "开源与开发"
-      ],
-      "summary": "如果一个 Python 服务每秒只写几条日志，专门为了省电更换日志库，可能很难看出效果。加拿大曼尼托巴大学的 Anusha Waseem 和 Shaiful Chowdhury 用硬件功率计测量整机耗电量，对比了 Python 标准库 logging、Picologging、Lo",
-      "tool": ""
-    },
-    {
-      "id": "03bcd6cac838",
-      "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
-      "url": "https://www.oschina.net/news/504489",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T06:56:02Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
+        "云与托管",
         "AI"
       ],
-      "summary": "电脑上同时装了 Claude Code、Codex、Kimi Code、Gemini CLI、Aider 的人，大概率都遇到过同一堆烦心事： 切工具就要切终端、切配置，上下文各跑各的； 没买某家官方订阅，CLI 根本没法直接连本地 Ollama 或自己的 Key； 往云端发公司代",
-      "tool": "claude"
+      "summary": "",
+      "tool": "cloudflare"
     },
     {
       "id": "de615914c690",
@@ -407,20 +403,6 @@ window.QZ_NEWS = {
       ],
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
       "tool": ""
-    },
-    {
-      "id": "e8bda1f18eff",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T00:28:03Z",
-      "tags": [
-        "云与托管",
-        "AI"
-      ],
-      "summary": "",
-      "tool": "cloudflare"
     },
     {
       "id": "70641098f66f",
@@ -476,30 +458,43 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "aadfbb68b4d1",
-      "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
-      "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "id": "207a12be2f7b",
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "url": "https://sspai.com/post/120416",
+      "source": "少数派",
       "lang": "zh",
-      "publishedAt": "2026-12-22T12:13:36Z",
+      "publishedAt": "2026-12-22T06:31:23Z",
       "tags": [
-        "工具与效率"
+        "工具与效率",
+        "AI"
+      ],
+      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "0ed9dee75256",
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-22T05:37:13Z",
+      "tags": [
+        "开源与开发"
       ],
       "summary": "",
       "tool": ""
     },
     {
-      "id": "249d643a2146",
-      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "url": "https://sspai.com/post/121051",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T03:04:09Z",
+      "id": "45e87e573878",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-21T00:22:16Z",
       "tags": [
-        "开源与开发",
-        "AI"
+        "工具与效率"
       ],
-      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+      "summary": "",
       "tool": ""
     },
     {
@@ -516,25 +511,25 @@ window.QZ_NEWS = {
       "tool": "cloudflare"
     },
     {
+      "id": "090a5198b0ae",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-20T09:50:06Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
       "id": "4f9cd049d392",
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-19T15:58:33Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "f45ca0ebe08a",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-19T08:04:59Z",
       "tags": [
         "云与托管"
       ],
