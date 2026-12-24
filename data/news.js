@@ -1,9 +1,35 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-24T13:51:00Z",
+  "generatedAt": "2026-12-24T22:52:09Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
+    {
+      "id": "a1537c6e8472",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T22:16:21Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "43fc07ddaf84",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T20:02:13Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
     {
       "id": "32892ce21a8b",
       "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
@@ -31,17 +57,17 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "9e293e6ce3c0",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "id": "8ccf54dbfff1",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-24T12:47:51Z",
+      "publishedAt": "2026-12-24T18:29:22Z",
       "tags": [
-        "AI"
+        "开源与开发"
       ],
       "summary": "",
-      "tool": "chatgpt"
+      "tool": ""
     },
     {
       "id": "d23f969e4427",
@@ -71,12 +97,12 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "970477074c57",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "id": "b75f5242de41",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-24T11:33:09Z",
+      "publishedAt": "2026-12-24T15:58:39Z",
       "tags": [
         "AI"
       ],
@@ -90,6 +116,19 @@ window.QZ_NEWS = {
       "source": "InfoQ 中文",
       "lang": "zh",
       "publishedAt": "2026-12-24T16:04:25Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "970477074c57",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T11:33:09Z",
       "tags": [
         "AI"
       ],
@@ -152,16 +191,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "a2559228d679",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T08:12:25Z",
+      "id": "807fbd4d4c55",
+      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T07:49:27Z",
       "tags": [
-        "开源与开发"
+        "AI"
       ],
-      "summary": "",
+      "summary": "AI 越无所不能，越应该成全人的自由自在。",
       "tool": ""
     },
     {
@@ -192,16 +231,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "807fbd4d4c55",
-      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
-      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "id": "60fb0aeb0d02",
+      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "lang": "zh",
-      "publishedAt": "2026-12-24T07:49:27Z",
+      "publishedAt": "2026-12-24T05:37:32Z",
       "tags": [
         "AI"
       ],
-      "summary": "AI 越无所不能，越应该成全人的自由自在。",
+      "summary": "从一人公司到睡大觉的一年",
       "tool": ""
     },
     {
@@ -233,16 +272,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "60fb0aeb0d02",
-      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
-      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T05:37:32Z",
+      "id": "21d8a4e21a9a",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:28Z",
       "tags": [
-        "AI"
+        "云与托管"
       ],
-      "summary": "从一人公司到睡大觉的一年",
+      "summary": "",
       "tool": ""
     },
     {
@@ -272,17 +311,18 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "d4d773e3d1af",
-      "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
-      "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "id": "c4d6f04fdd63",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "url": "https://sspai.com/post/121384",
+      "source": "少数派",
       "lang": "zh",
-      "publishedAt": "2026-12-24T04:00:46Z",
+      "publishedAt": "2026-12-24T00:33:12Z",
       "tags": [
+        "开源与开发",
         "AI"
       ],
-      "summary": "物理 AI 找到了第三个 Scaling 维度",
-      "tool": "chatgpt"
+      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
+      "tool": ""
     },
     {
       "id": "b983601f9fda",
@@ -299,54 +339,15 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "28ad0afc7ef0",
-      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-      "url": "https://sspai.com/post/121024",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T03:08:02Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "21d8a4e21a9a",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
+      "id": "4d1113ab7d8e",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-24T01:38:28Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "c4d6f04fdd63",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T00:33:12Z",
+      "publishedAt": "2026-12-23T19:17:45Z",
       "tags": [
         "开源与开发",
         "AI"
-      ],
-      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "d7b2a8416ffc",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T16:29:20Z",
-      "tags": [
-        "开源与开发"
       ],
       "summary": "",
       "tool": ""
@@ -365,6 +366,19 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
+      "id": "d2bc9f58a485",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T07:02:00Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
       "id": "d40663f88a9b",
       "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
       "url": "https://sspai.com/post/119597",
@@ -375,6 +389,19 @@ window.QZ_NEWS = {
         "工具与效率"
       ],
       "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "de615914c690",
+      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+      "url": "https://sspai.com/post/120623",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T03:01:19Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
       "tool": ""
     },
     {
@@ -392,19 +419,6 @@ window.QZ_NEWS = {
       "tool": "cloudflare"
     },
     {
-      "id": "de615914c690",
-      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "url": "https://sspai.com/post/120623",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T03:01:19Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "tool": ""
-    },
-    {
       "id": "70641098f66f",
       "title": "派早报：《塞尔达传说》真人电影预告公布等",
       "url": "https://sspai.com/post/121293",
@@ -415,33 +429,6 @@ window.QZ_NEWS = {
         "工具与效率"
       ],
       "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "b2deeebd2a20",
-      "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
-      "url": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T00:16:34Z",
-      "tags": [
-        "工具与效率",
-        "AI"
-      ],
-      "summary": "· Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 · 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 · REDMI Note 18 系列发布，国补价 1274.15 元起",
-      "tool": ""
-    },
-    {
-      "id": "a2781aba67f5",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-22T17:40:08Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -530,6 +517,19 @@ window.QZ_NEWS = {
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-19T15:58:33Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "f45ca0ebe08a",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-19T08:04:59Z",
       "tags": [
         "云与托管"
       ],
