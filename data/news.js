@@ -1,16 +1,42 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-25T05:57:48Z",
+  "generatedAt": "2026-12-25T13:44:31Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 40,
   "items": [
     {
-      "id": "ed3846de21c5",
-      "title": "使用 Maestro 和 MCP 构建移动测试自动化框架",
-      "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB?utm_source=rss&utm_medium=article",
+      "id": "04f8146a8670",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-25T13:00:00Z",
+      "publishedAt": "2026-12-25T18:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "edfb8c5a85ab",
+      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T17:24:47Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "765d055beac2",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T11:34:31Z",
       "tags": [
         "开源与开发"
       ],
@@ -18,16 +44,178 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "7cc6f596af5c",
-      "title": "学 AI 的和干业务的各忙各的，先用四步把真场景找出来 | 从一句业务想法到跑通一个工作台",
-      "url": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
+      "id": "47d4f9e74f4e",
+      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-25T13:00:00Z",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "tags": [
+        "工具与效率",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "0cecb8c63cd5",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T16:46:57Z",
       "tags": [
         "AI"
       ],
       "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "c4c044120c3f",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T11:12:12Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "5f84ee9dd299",
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T16:13:46Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "bfb6d59a0ab6",
+      "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+      "url": "https://www.oschina.net/doc/866",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T10:11:08Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 B",
+      "tool": ""
+    },
+    {
+      "id": "61e4d4ba2b68",
+      "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
+      "url": "https://www.oschina.net/news/504556",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T09:01:37Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上。新版还首次对接了 Veeam 和 Commvault 两款第",
+      "tool": ""
+    },
+    {
+      "id": "be9354d794ba",
+      "title": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T08:54:45Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）",
+      "tool": ""
+    },
+    {
+      "id": "f8c509ca1121",
+      "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+      "url": "https://www.oschina.net/news/504555",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T08:43:53Z",
+      "tags": [
+        "云与托管",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。 研究者统计到 36 ",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "83a8b9909615",
+      "title": "Go Learning & Documentation Translations 简体中文版 v2 正式上线",
+      "url": "https://www.oschina.net/news/504553",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T08:22:49Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "Go Learning & Documentation Translations（Go 学习与文档多语言本地化项目）于 2026 年 12 月 17 日正式上线简体中文 Site v2 版本。 该项目是一个社区维护的非官方开源本地化项目，旨在降低语言带来的学习门槛，帮助全球开发者",
+      "tool": ""
+    },
+    {
+      "id": "cd2faf6bfc7a",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T06:44:12Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "10d7802191e9",
+      "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
+      "url": "https://www.oschina.net/news/504550",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T07:08:40Z",
+      "tags": [
+        "云与托管",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 40+ 种协议与 50 余种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.3 最重要的更新：",
+      "tool": ""
+    },
+    {
+      "id": "00afe5491f70",
+      "title": "qData 主数据平台（qData-mdm）开源版 v1.1.0 发布：新增流程管理与任务管理，提升主数据审批与协同效率",
+      "url": "https://www.oschina.net/news/504549",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T06:58:20Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发"
+      ],
+      "summary": "qData 主数据平台开源版 v1.1.0 正式发布。 本次版本新增内嵌工作流引擎、可视化流程设计、审批配置及任务管理等核心能力，并打通站内实时消息通知机制，帮助企业灵活配置主数据审批流程，实现业务申请、审批处理与进度跟踪的一体化管理。 开源地址：https://gitee.co",
+      "tool": ""
+    },
+    {
+      "id": "45c73a8fcbd1",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T06:03:30Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。",
       "tool": ""
     },
     {
@@ -46,33 +234,6 @@ window.QZ_NEWS = {
       "tool": "chatgpt"
     },
     {
-      "id": "a7c27e2857ec",
-      "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
-      "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T11:44:37Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "085bd21e8d1e",
-      "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
-      "url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T11:00:00Z",
-      "tags": [
-        "工具与效率",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "3cbc8ec21f9e",
       "title": "主数据平台1.9.0发布，专注解决单点登录和开放平台",
       "url": "https://www.oschina.net/news/504542",
@@ -84,32 +245,6 @@ window.QZ_NEWS = {
         "开源与开发"
       ],
       "summary": "MDP 主数据平台 V1.9.0 升级日志 更新周期：2026-11-23 ~ 2026-12-24，后端 20 次提交、前端 22 次提交、移动端 2 次提交 1. 新增统一事件机制与可切换的消息队列 在 mdp-base 下新增 md-event 模块组，业务代码只依赖 md",
-      "tool": ""
-    },
-    {
-      "id": "9eacd6078b4b",
-      "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
-      "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T10:10:44Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "03ad8c14282f",
-      "title": "AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段",
-      "url": "https://www.oschina.net/news/504541",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T01:47:41Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant ",
       "tool": ""
     },
     {
@@ -125,6 +260,19 @@ window.QZ_NEWS = {
       ],
       "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
       "tool": "chatgpt"
+    },
+    {
+      "id": "03ad8c14282f",
+      "title": "AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段",
+      "url": "https://www.oschina.net/news/504541",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T01:47:41Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant ",
+      "tool": ""
     },
     {
       "id": "7e890e9903a3",
@@ -153,19 +301,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "805ca32058f1",
-      "title": "The App Store and the end of software scarcity",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T17:56:56Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "b75f5242de41",
       "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
       "url": "https://news.ycombinator.com/item?id=51039208",
@@ -176,61 +311,6 @@ window.QZ_NEWS = {
         "AI"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "7951dcd45365",
-      "title": "JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘",
-      "url": "https://www.oschina.net/news/504539",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T14:34:48Z",
-      "tags": [
-        "工具与效率",
-        "AI"
-      ],
-      "summary": "项目介绍 真正的 AI 大屏来了，一句话描述需求，AI 自动生成数据大屏与仪表盘，支持对话式修改优化 :sparkles: 积木报表是一款免费的数据可视化报表工具，像搭积木一样完全在线设计。分三大模块：JimuReport 主攻复杂报表与打印，JimuBI 专注数据大屏与仪表盘可",
-      "tool": ""
-    },
-    {
-      "id": "8f5510cb3a65",
-      "title": "JimuReport v2.6.0 发布，新增树形报表与分栏打印，支持中英日三语",
-      "url": "https://www.oschina.net/news/504538",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T14:34:40Z",
-      "tags": [
-        "工具与效率",
-        "AI"
-      ],
-      "summary": "项目介绍 真正的 AI 报表来了，一句话描述需求，AI 自动生成报表与数据大屏，支持对话式修改报表；同时提供类 Excel 拖拽设计器，兼容 30 余种数据源，轻松应对各类复杂报表场景 :sparkles: 积木报表是一款免费的数据可视化报表工具，集报表、打印、大屏、仪表盘于一体",
-      "tool": ""
-    },
-    {
-      "id": "970477074c57",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T11:33:09Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "86e329b71f47",
-      "title": "Thinking Machines 发布实时交互平台“Inkling Interaction”",
-      "url": "https://www.oschina.net/news/504529/thinking-machines-inkling-interaction",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T11:09:42Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "Thinking Machines Lab 宣布开放 Inkling Interaction，这是今年 5 月那份交互模型研究预览的正式产品化。它的出发点是一句主张：交互性应该是模型自身的一部分，而不是外挂的脚手架。官方原话如下： Inkling Interaction 核心理念",
       "tool": ""
     },
     {
@@ -247,34 +327,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "bb5f216a19c0",
-      "title": "2026, Shipped！OSCHINA 年度盘点正式发布",
-      "url": "https://www.oschina.net/news/504528",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T10:51:04Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "年末将至，照惯例总要盘点什么，总结一年的经历与收获。 如果要找一个词作为今年的主题，我想用“Shipped” 来告别即将结束的 2026 ，不管好的坏的，都让我们在这年末“交付掉”，睡个好觉迎接即将到来的 2027 ，传说中的「10 倍 AI 之力」还在前方等着我们。 这一年，A",
-      "tool": ""
-    },
-    {
-      "id": "f311a6d3f809",
-      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless",
-      "url": "https://www.oschina.net/news/504527",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T10:44:50Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版动了三件比较根子上的事：系统提示词变成三档、由主模型来决定用哪一档；工",
-      "tool": ""
-    },
-    {
       "id": "807fbd4d4c55",
       "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
       "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -288,17 +340,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "f4f4d195d233",
-      "title": "6 万条对话只处理 192 条，Farsight 让数据库按需调用大模型",
-      "url": "https://www.oschina.net/doc/860",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T10:23:04Z",
+      "id": "21d8a4e21a9a",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:28Z",
       "tags": [
-        "开源与开发",
-        "AI"
+        "云与托管"
       ],
-      "summary": "要列出 361,822 段航空服务对话中出现过的所有处理结果，需要让模型逐条读完吗？加州大学欧文分校的 Ashwin Gerard Colaco 等人在 AirDialogue 数据集上做了一次去重查询，系统处理了 192 条记录就得到了与全量计算相同的结果。这次查询能提前停止，",
+      "summary": "",
       "tool": ""
     },
     {
@@ -326,32 +377,6 @@ window.QZ_NEWS = {
       ],
       "summary": "物理 AI 找到了第三个 Scaling 维度",
       "tool": "chatgpt"
-    },
-    {
-      "id": "28ad0afc7ef0",
-      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-      "url": "https://sspai.com/post/121024",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T03:08:02Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "21d8a4e21a9a",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T01:38:28Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
     },
     {
       "id": "c4d6f04fdd63",
@@ -421,19 +446,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "de615914c690",
-      "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-      "url": "https://sspai.com/post/120623",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T03:01:19Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "tool": ""
-    },
-    {
       "id": "e8bda1f18eff",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",
@@ -500,38 +512,25 @@ window.QZ_NEWS = {
       "tool": "cloudflare"
     },
     {
+      "id": "090a5198b0ae",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-20T09:50:06Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
       "id": "4f9cd049d392",
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-19T15:58:33Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "f45ca0ebe08a",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-19T08:04:59Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "ea2500f0fc18",
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-13T14:28:14Z",
       "tags": [
         "云与托管"
       ],
