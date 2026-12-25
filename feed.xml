@@ -5,13 +5,45 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:44:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:52:51 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>/visualize (open-source skill to visualize anything)</title>
+    <link>https://aaryan1524.github.io/Visualize/</link>
+    <guid isPermaLink="false">31fde42b5251</guid>
+    <pubDate>Fri, 25 Dec 2026 21:11:10 +0000</pubDate>
+    <description>开源与开发</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>Anthropic employee confirms Opus 5.6&#x27;s paranoia about rules and guardrails</title>
+    <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+    <guid isPermaLink="false">3ed2d579055c</guid>
+    <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
   <item>
     <title>当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化</title>
     <link>https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">04f8146a8670</guid>
     <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
+    <link>https://github.com/italianconcerto/roguelm</link>
+    <guid isPermaLink="false">d4be1f645f7d</guid>
+    <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>How Google builds a data center supply chain AI platform with ADK and MCP</title>
+    <link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</link>
+    <guid isPermaLink="false">19c10bcb0369</guid>
+    <pubDate>Fri, 25 Dec 2026 17:35:19 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -24,20 +56,20 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Show HN: Open-source Pixel Art games harness</title>
-    <link>https://pixelart.studio/</link>
-    <guid isPermaLink="false">765d055beac2</guid>
-    <pubDate>Fri, 25 Dec 2026 11:34:31 +0000</pubDate>
-    <description>开源与开发</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
     <title>效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践</title>
     <link>https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">47d4f9e74f4e</guid>
     <pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
     <description>工具与效率｜AI</description>
     <category>工具与效率</category>
+  </item>
+  <item>
+    <title>Inference Cooperative</title>
+    <link>https://docs.inference.coop/</link>
+    <guid isPermaLink="false">e3529078d4cc</guid>
+    <pubDate>Fri, 25 Dec 2026 15:49:54 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
   </item>
   <item>
     <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
@@ -48,18 +80,18 @@
     <category>AI</category>
   </item>
   <item>
-    <title>KFC Japan breach exposes up to 17.45M app accounts</title>
-    <link>https://japan.kfc.co.jp/news_release/8208</link>
-    <guid isPermaLink="false">c4c044120c3f</guid>
-    <pubDate>Fri, 25 Dec 2026 11:12:12 +0000</pubDate>
-    <description>工具与效率</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
     <title>帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada</title>
     <link>https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">5f84ee9dd299</guid>
     <pubDate>Fri, 25 Dec 2026 16:13:46 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+    <link>https://news.ycombinator.com/item?id=51050528</link>
+    <guid isPermaLink="false">5559aabe3bc2</guid>
+    <pubDate>Fri, 25 Dec 2026 15:34:21 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -104,12 +136,12 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux</title>
-    <link>https://regolith-desktop.com/</link>
-    <guid isPermaLink="false">cd2faf6bfc7a</guid>
-    <pubDate>Fri, 25 Dec 2026 06:44:12 +0000</pubDate>
-    <description>工具与效率</description>
-    <category>工具与效率</category>
+    <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
+    <link>https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">45c73a8fcbd1</guid>
+    <pubDate>Fri, 25 Dec 2026 06:03:30 +0000</pubDate>
+    <description>AI：中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。</description>
+    <category>AI</category>
   </item>
   <item>
     <title>协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话</title>
@@ -128,12 +160,12 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>中国智能硬件出海，过去要说服消费者，现在还要说服 AI</title>
-    <link>https://www.ifanr.com/1704530?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">45c73a8fcbd1</guid>
-    <pubDate>Fri, 25 Dec 2026 06:03:30 +0000</pubDate>
-    <description>AI：中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。</description>
-    <category>AI</category>
+    <title>A proposal for a new KDE design system</title>
+    <link>https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</link>
+    <guid isPermaLink="false">fb046bf94fda</guid>
+    <pubDate>Fri, 25 Dec 2026 04:38:21 +0000</pubDate>
+    <description>工具与效率</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>🔥ApiGo 接口发布平台 v5.6.3 发布</title>
@@ -184,28 +216,12 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?</title>
-    <link>https://news.ycombinator.com/item?id=51039208</link>
-    <guid isPermaLink="false">b75f5242de41</guid>
-    <pubDate>Thu, 24 Dec 2026 15:58:39 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>我不再养虾了，因为所有 AI 都越来越像龙虾了</title>
-    <link>https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">6b513889af87</guid>
-    <pubDate>Thu, 24 Dec 2026 11:00:22 +0000</pubDate>
-    <description>AI：龙虾的一生，AI 的一年</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>今年最让我心动的 AI 手机，没有应用商店，连电话都打不了</title>
-    <link>https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">807fbd4d4c55</guid>
-    <pubDate>Thu, 24 Dec 2026 07:49:27 +0000</pubDate>
-    <description>AI：AI 越无所不能，越应该成全人的自由自在。</description>
-    <category>AI</category>
+    <title>Ombrine – a web browser written from scratch in Go</title>
+    <link>https://github.com/ombrine/ombrine</link>
+    <guid isPermaLink="false">45fd0df9ea22</guid>
+    <pubDate>Thu, 24 Dec 2026 22:37:23 +0000</pubDate>
+    <description>工具与效率</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>Warn HN: Vultr server down for 3 days, support unreachable</title>
@@ -216,22 +232,6 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？</title>
-    <link>https://www.ifanr.com/1704211?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">60fb0aeb0d02</guid>
-    <pubDate>Thu, 24 Dec 2026 05:37:32 +0000</pubDate>
-    <description>AI：从一人公司到睡大觉的一年</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍</title>
-    <link>https://www.ifanr.com/1704177?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">d4d773e3d1af</guid>
-    <pubDate>Thu, 24 Dec 2026 04:00:46 +0000</pubDate>
-    <description>AI：物理 AI 找到了第三个 Scaling 维度</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</title>
     <link>https://sspai.com/post/121384</link>
     <guid isPermaLink="false">c4d6f04fdd63</guid>
@@ -240,12 +240,12 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>Open-source AI backers are organizing for a Washington fight</title>
-    <link>https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight</link>
-    <guid isPermaLink="false">4d1113ab7d8e</guid>
-    <pubDate>Wed, 23 Dec 2026 19:17:45 +0000</pubDate>
-    <description>开源与开发｜AI</description>
-    <category>开源与开发</category>
+    <title>从习惯养成的视角，重新设计 2027 年的「年度计划」</title>
+    <link>https://sspai.com/post/120381</link>
+    <guid isPermaLink="false">047df49eb8d5</guid>
+    <pubDate>Wed, 23 Dec 2026 09:31:30 +0000</pubDate>
+    <description>工具与效率：目标就是用来实现的。计划就是用来完成的。 查看全文</description>
+    <category>工具与效率</category>
   </item>
 </channel>
 </rss>

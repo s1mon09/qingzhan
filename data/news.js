@@ -1,9 +1,35 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-25T13:44:31Z",
+  "generatedAt": "2026-12-25T22:52:51Z",
   "site": "https://s1mon09.github.io/qingzhan",
-  "count": 40,
+  "count": 38,
   "items": [
+    {
+      "id": "31fde42b5251",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T21:11:10Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "3ed2d579055c",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:58:31Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
     {
       "id": "04f8146a8670",
       "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
@@ -11,6 +37,32 @@ window.QZ_NEWS = {
       "source": "InfoQ 中文",
       "lang": "zh",
       "publishedAt": "2026-12-25T18:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "d4be1f645f7d",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:48:18Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "19c10bcb0369",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T17:35:19Z",
       "tags": [
         "AI"
       ],
@@ -31,19 +83,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "765d055beac2",
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T11:34:31Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "47d4f9e74f4e",
       "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
       "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
@@ -52,6 +91,19 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-25T17:00:00Z",
       "tags": [
         "工具与效率",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "e3529078d4cc",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T15:49:54Z",
+      "tags": [
         "AI"
       ],
       "summary": "",
@@ -71,19 +123,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "c4c044120c3f",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T11:12:12Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "5f84ee9dd299",
       "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
       "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
@@ -95,6 +134,19 @@ window.QZ_NEWS = {
       ],
       "summary": "",
       "tool": "chatgpt"
+    },
+    {
+      "id": "5559aabe3bc2",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "claude"
     },
     {
       "id": "bfb6d59a0ab6",
@@ -164,16 +216,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "cd2faf6bfc7a",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T06:44:12Z",
+      "id": "45c73a8fcbd1",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T06:03:30Z",
       "tags": [
-        "工具与效率"
+        "AI"
       ],
-      "summary": "",
+      "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。",
       "tool": ""
     },
     {
@@ -206,16 +258,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "45c73a8fcbd1",
-      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-      "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T06:03:30Z",
+      "id": "fb046bf94fda",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T04:38:21Z",
       "tags": [
-        "AI"
+        "工具与效率"
       ],
-      "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。",
+      "summary": "",
       "tool": ""
     },
     {
@@ -301,42 +353,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "b75f5242de41",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
+      "id": "45fd0df9ea22",
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "url": "https://github.com/ombrine/ombrine",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-24T15:58:39Z",
+      "publishedAt": "2026-12-24T22:37:23Z",
       "tags": [
-        "AI"
+        "工具与效率"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "6b513889af87",
-      "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-      "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T11:00:22Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "龙虾的一生，AI 的一年",
-      "tool": ""
-    },
-    {
-      "id": "807fbd4d4c55",
-      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
-      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T07:49:27Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "AI 越无所不能，越应该成全人的自由自在。",
       "tool": ""
     },
     {
@@ -353,32 +379,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "60fb0aeb0d02",
-      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
-      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T05:37:32Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "从一人公司到睡大觉的一年",
-      "tool": ""
-    },
-    {
-      "id": "d4d773e3d1af",
-      "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
-      "url": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T04:00:46Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "物理 AI 找到了第三个 Scaling 维度",
-      "tool": "chatgpt"
-    },
-    {
       "id": "c4d6f04fdd63",
       "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
       "url": "https://sspai.com/post/121384",
@@ -390,20 +390,6 @@ window.QZ_NEWS = {
         "AI"
       ],
       "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "4d1113ab7d8e",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T19:17:45Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -520,19 +506,6 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-20T09:50:06Z",
       "tags": [
         "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "4f9cd049d392",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-19T15:58:33Z",
-      "tags": [
-        "云与托管"
       ],
       "summary": "",
       "tool": ""
