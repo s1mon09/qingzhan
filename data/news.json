@@ -1,8 +1,48 @@
 {
-  "generatedAt": "2026-12-26T05:51:09Z",
+  "generatedAt": "2026-12-26T12:59:27Z",
   "site": "https://s1mon09.github.io/qingzhan",
-  "count": 38,
+  "count": 40,
   "items": [
+    {
+      "id": "aa7f39cf5f53",
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T17:54:43Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "539bd5da70d7",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T15:42:31Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "4871c4a52f80",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-26T01:53:14Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
     {
       "id": "35a47797b008",
       "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
@@ -31,34 +71,6 @@
       "tool": ""
     },
     {
-      "id": "4871c4a52f80",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T01:53:14Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "494aee6df5b7",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-26T10:00:00Z",
-      "tags": [
-        "云与托管",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "4516300f332f",
       "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
       "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -72,52 +84,15 @@
       "tool": ""
     },
     {
-      "id": "3ed2d579055c",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T19:58:31Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "04f8146a8670",
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+      "id": "494aee6df5b7",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-25T18:00:00Z",
+      "publishedAt": "2026-12-26T10:00:00Z",
       "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "19c10bcb0369",
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:35:19Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "edfb8c5a85ab",
-      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
-      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T17:24:47Z",
-      "tags": [
+        "云与托管",
+        "开源与开发",
         "AI"
       ],
       "summary": "",
@@ -380,6 +355,58 @@
       "tool": ""
     },
     {
+      "id": "6b513889af87",
+      "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+      "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T11:00:22Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "龙虾的一生，AI 的一年",
+      "tool": ""
+    },
+    {
+      "id": "807fbd4d4c55",
+      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
+      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T07:49:27Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI 越无所不能，越应该成全人的自由自在。",
+      "tool": ""
+    },
+    {
+      "id": "21d8a4e21a9a",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:28Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "60fb0aeb0d02",
+      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T05:37:32Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "从一人公司到睡大觉的一年",
+      "tool": ""
+    },
+    {
       "id": "c4d6f04fdd63",
       "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
       "url": "https://sspai.com/post/121384",
@@ -394,14 +421,15 @@
       "tool": ""
     },
     {
-      "id": "21d8a4e21a9a",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
+      "id": "4d1113ab7d8e",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-24T01:38:28Z",
+      "publishedAt": "2026-12-23T19:17:45Z",
       "tags": [
-        "云与托管"
+        "开源与开发",
+        "AI"
       ],
       "summary": "",
       "tool": ""
