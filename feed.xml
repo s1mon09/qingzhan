@@ -5,15 +5,47 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 22:52:51 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:51:09 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>/visualize (open-source skill to visualize anything)</title>
-    <link>https://aaryan1524.github.io/Visualize/</link>
-    <guid isPermaLink="false">31fde42b5251</guid>
-    <pubDate>Fri, 25 Dec 2026 21:11:10 +0000</pubDate>
-    <description>开源与开发</description>
-    <category>开源与开发</category>
+    <title>Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包</title>
+    <link>https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">35a47797b008</guid>
+    <pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
+    <description>工具与效率｜开源与开发</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践</title>
+    <link>https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">58c4ea34b52a</guid>
+    <pubDate>Sat, 26 Dec 2026 10:01:14 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>In-browser STM32 bare metal Arduino-like IDE</title>
+    <link>https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</link>
+    <guid isPermaLink="false">4871c4a52f80</guid>
+    <pubDate>Sat, 26 Dec 2026 01:53:14 +0000</pubDate>
+    <description>工具与效率</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>GitHub 推出用于跨设备 AI 代理会话的代理主机协议</title>
+    <link>https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">494aee6df5b7</guid>
+    <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+    <description>云与托管｜开源与开发｜AI</description>
+    <category>云与托管</category>
+  </item>
+  <item>
+    <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
+    <link>https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">4516300f332f</guid>
+    <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+    <description>AI：· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用</description>
+    <category>AI</category>
   </item>
   <item>
     <title>Anthropic employee confirms Opus 5.6&#x27;s paranoia about rules and guardrails</title>
@@ -28,14 +60,6 @@
     <link>https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">04f8146a8670</guid>
     <pubDate>Fri, 25 Dec 2026 18:00:00 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
-    <link>https://github.com/italianconcerto/roguelm</link>
-    <guid isPermaLink="false">d4be1f645f7d</guid>
-    <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -56,34 +80,10 @@
     <category>AI</category>
   </item>
   <item>
-    <title>效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践</title>
-    <link>https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">47d4f9e74f4e</guid>
-    <pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
-    <description>工具与效率｜AI</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
     <title>Inference Cooperative</title>
     <link>https://docs.inference.coop/</link>
     <guid isPermaLink="false">e3529078d4cc</guid>
     <pubDate>Fri, 25 Dec 2026 15:49:54 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</title>
-    <link>https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">0cecb8c63cd5</guid>
-    <pubDate>Fri, 25 Dec 2026 16:46:57 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada</title>
-    <link>https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">5f84ee9dd299</guid>
-    <pubDate>Fri, 25 Dec 2026 16:13:46 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -224,12 +224,12 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>Warn HN: Vultr server down for 3 days, support unreachable</title>
-    <link>https://news.ycombinator.com/item?id=51031812</link>
-    <guid isPermaLink="false">21d8a4e21a9a</guid>
-    <pubDate>Thu, 24 Dec 2026 01:38:28 +0000</pubDate>
-    <description>云与托管</description>
-    <category>云与托管</category>
+    <title>Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?</title>
+    <link>https://news.ycombinator.com/item?id=51039208</link>
+    <guid isPermaLink="false">b75f5242de41</guid>
+    <pubDate>Thu, 24 Dec 2026 15:58:39 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
   </item>
   <item>
     <title>派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等</title>
@@ -240,12 +240,12 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>从习惯养成的视角，重新设计 2027 年的「年度计划」</title>
-    <link>https://sspai.com/post/120381</link>
-    <guid isPermaLink="false">047df49eb8d5</guid>
-    <pubDate>Wed, 23 Dec 2026 09:31:30 +0000</pubDate>
-    <description>工具与效率：目标就是用来实现的。计划就是用来完成的。 查看全文</description>
-    <category>工具与效率</category>
+    <title>Warn HN: Vultr server down for 3 days, support unreachable</title>
+    <link>https://news.ycombinator.com/item?id=51031812</link>
+    <guid isPermaLink="false">21d8a4e21a9a</guid>
+    <pubDate>Thu, 24 Dec 2026 01:38:28 +0000</pubDate>
+    <description>云与托管</description>
+    <category>云与托管</category>
   </item>
 </channel>
 </rss>

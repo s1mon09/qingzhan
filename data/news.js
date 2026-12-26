@@ -1,20 +1,75 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-25T22:52:51Z",
+  "generatedAt": "2026-12-26T05:51:09Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 38,
   "items": [
     {
-      "id": "31fde42b5251",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T21:11:10Z",
+      "id": "35a47797b008",
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T11:00:00Z",
       "tags": [
+        "工具与效率",
         "开源与开发"
       ],
       "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "58c4ea34b52a",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T10:01:14Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "4871c4a52f80",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-26T01:53:14Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "494aee6df5b7",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T10:00:00Z",
+      "tags": [
+        "云与托管",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "4516300f332f",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T01:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用",
       "tool": ""
     },
     {
@@ -37,19 +92,6 @@ window.QZ_NEWS = {
       "source": "InfoQ 中文",
       "lang": "zh",
       "publishedAt": "2026-12-25T18:00:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "d4be1f645f7d",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T17:48:18Z",
       "tags": [
         "AI"
       ],
@@ -83,20 +125,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "47d4f9e74f4e",
-      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
-      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T17:00:00Z",
-      "tags": [
-        "工具与效率",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "e3529078d4cc",
       "title": "Inference Cooperative",
       "url": "https://docs.inference.coop/",
@@ -108,32 +136,6 @@ window.QZ_NEWS = {
       ],
       "summary": "",
       "tool": ""
-    },
-    {
-      "id": "0cecb8c63cd5",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T16:46:57Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "5f84ee9dd299",
-      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
-      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T16:13:46Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "chatgpt"
     },
     {
       "id": "5559aabe3bc2",
@@ -366,14 +368,14 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "21d8a4e21a9a",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
+      "id": "b75f5242de41",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-24T01:38:28Z",
+      "publishedAt": "2026-12-24T15:58:39Z",
       "tags": [
-        "云与托管"
+        "AI"
       ],
       "summary": "",
       "tool": ""
@@ -390,6 +392,19 @@ window.QZ_NEWS = {
         "AI"
       ],
       "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "21d8a4e21a9a",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:28Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
       "tool": ""
     },
     {
@@ -416,19 +431,6 @@ window.QZ_NEWS = {
         "开源与开发"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "d40663f88a9b",
-      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
-      "url": "https://sspai.com/post/119597",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T06:49:49Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
       "tool": ""
     },
     {
