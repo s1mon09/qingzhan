@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:13:53Z",
+  "generatedAt": "2026-12-27T22:14:58Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 38,
   "items": [
@@ -31,17 +31,72 @@
       "tool": "chatgpt"
     },
     {
-      "id": "7535a2731ac3",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "id": "b3f7e94dff8f",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-27T09:16:39Z",
+      "publishedAt": "2026-12-27T19:28:49Z",
       "tags": [
         "AI"
       ],
       "summary": "",
       "tool": ""
+    },
+    {
+      "id": "3f2aa4d2e1eb",
+      "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
+      "url": "https://www.oschina.net/news/504567",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T17:02:59Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux。新版 v0.31.0-beta.2 为测试版，默认正式版仍是 v0.30.0。 0.31 系列新增功能 全局工作中心。按 Ctrl+Shift+K，集中查看各",
+      "tool": ""
+    },
+    {
+      "id": "66b377be47ce",
+      "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "url": "https://www.oschina.net/news/504566",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T16:46:02Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-de",
+      "tool": ""
+    },
+    {
+      "id": "7e3110aaa71e",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T15:05:27Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "5de0ad4cef87",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T15:01:07Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "gemini"
     },
     {
       "id": "02284cff822a",
@@ -50,6 +105,19 @@
       "source": "InfoQ 中文",
       "lang": "zh",
       "publishedAt": "2026-12-27T11:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "02c38fd5448e",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T13:29:24Z",
       "tags": [
         "AI"
       ],
@@ -71,6 +139,19 @@
       "tool": ""
     },
     {
+      "id": "7535a2731ac3",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T09:16:39Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
       "id": "5995b4a5f852",
       "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
       "url": "https://sspai.com/post/121442",
@@ -84,32 +165,6 @@
       "tool": ""
     },
     {
-      "id": "bd167ae47a10",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-27T04:46:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "22e529c3d447",
-      "title": "State of Obsidian 2026",
-      "url": "https://obsidian.md/2026/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T21:54:54Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": "obsidian"
-    },
-    {
       "id": "aa7f39cf5f53",
       "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
       "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
@@ -119,19 +174,6 @@
       "tags": [
         "开源与开发",
         "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "9ea9d5971679",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T17:35:31Z",
-      "tags": [
-        "云与托管"
       ],
       "summary": "",
       "tool": ""
@@ -163,19 +205,6 @@
       "tool": ""
     },
     {
-      "id": "cf53333a6b8b",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T16:19:19Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "31fde42b5251",
       "title": "/visualize (open-source skill to visualize anything)",
       "url": "https://aaryan1524.github.io/Visualize/",
@@ -184,6 +213,19 @@
       "publishedAt": "2026-12-25T21:11:10Z",
       "tags": [
         "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "005f21eee102",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:23:56Z",
+      "tags": [
+        "云与托管"
       ],
       "summary": "",
       "tool": ""
@@ -199,19 +241,6 @@
         "开源与开发"
       ],
       "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 B",
-      "tool": ""
-    },
-    {
-      "id": "005f21eee102",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T19:23:56Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -367,32 +396,6 @@
       "tool": "chatgpt"
     },
     {
-      "id": "03ad8c14282f",
-      "title": "AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段",
-      "url": "https://www.oschina.net/news/504541",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T01:47:41Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant ",
-      "tool": ""
-    },
-    {
-      "id": "126849be57a4",
-      "title": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复",
-      "url": "https://www.oschina.net/news/504540",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T23:30:34Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题。",
-      "tool": ""
-    },
-    {
       "id": "45fd0df9ea22",
       "title": "Ombrine – a web browser written from scratch in Go",
       "url": "https://github.com/ombrine/ombrine",
@@ -403,33 +406,6 @@
         "工具与效率"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "b75f5242de41",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:58:39Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "c4d6f04fdd63",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T00:33:12Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
       "tool": ""
     },
     {
@@ -446,16 +422,17 @@
       "tool": ""
     },
     {
-      "id": "a8d66542499e",
-      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
-      "url": "https://github.com/yuvadm/shrincs",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-23T18:42:58Z",
+      "id": "c4d6f04fdd63",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "url": "https://sspai.com/post/121384",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T00:33:12Z",
       "tags": [
-        "开源与开发"
+        "开源与开发",
+        "AI"
       ],
-      "summary": "",
+      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
       "tool": ""
     },
     {
@@ -510,6 +487,32 @@
       ],
       "summary": "",
       "tool": ""
+    },
+    {
+      "id": "45e87e573878",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-21T00:22:16Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "c6afdba11609",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-20T11:13:15Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": "cloudflare"
     }
   ]
 }

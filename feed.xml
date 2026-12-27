@@ -5,7 +5,7 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:13:53 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 22:14:58 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手</title>
@@ -24,10 +24,42 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</title>
-    <link>https://www.nippon.com/en/articles/-/58275</link>
-    <guid isPermaLink="false">7535a2731ac3</guid>
-    <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
+    <title>AI debt insurance cost surges to record level</title>
+    <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+    <guid isPermaLink="false">b3f7e94dff8f</guid>
+    <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付</title>
+    <link>https://www.oschina.net/news/504567</link>
+    <guid isPermaLink="false">3f2aa4d2e1eb</guid>
+    <pubDate>Sun, 27 Dec 2026 17:02:59 +0000</pubDate>
+    <description>开源与开发｜AI：Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux。新版 v0.31.0-beta.2 为测试版，默认正式版仍是 v0.30.0。 0.31 系列新增功能 全局工作中心。按 Ctrl+Shift+K，集中查看各</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>XXL-AI v2.1.1 发布｜AI应用开发平台</title>
+    <link>https://www.oschina.net/news/504566</link>
+    <guid isPermaLink="false">66b377be47ce</guid>
+    <pubDate>Sun, 27 Dec 2026 16:46:02 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-de</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>Model_Citizens: 40th Chaos Communication Congress</title>
+    <link>https://events.ccc.de/congress/2026/infos/startpage.html</link>
+    <guid isPermaLink="false">7e3110aaa71e</guid>
+    <pubDate>Sun, 27 Dec 2026 15:05:27 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Dedicated Cryptanalysis Safeguards for Gemini</title>
+    <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+    <guid isPermaLink="false">5de0ad4cef87</guid>
+    <pubDate>Sun, 27 Dec 2026 15:01:07 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -40,12 +72,28 @@
     <category>AI</category>
   </item>
   <item>
+    <title>Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+    <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+    <guid isPermaLink="false">02c38fd5448e</guid>
+    <pubDate>Sun, 27 Dec 2026 13:29:24 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
     <title>AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险</title>
     <link>https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">97fec8f95ec7</guid>
     <pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
     <description>云与托管｜AI</description>
     <category>云与托管</category>
+  </item>
+  <item>
+    <title>Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</title>
+    <link>https://www.nippon.com/en/articles/-/58275</link>
+    <guid isPermaLink="false">7535a2731ac3</guid>
+    <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
   </item>
   <item>
     <title>都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？</title>
@@ -56,36 +104,12 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
-    <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
-    <guid isPermaLink="false">bd167ae47a10</guid>
-    <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>State of Obsidian 2026</title>
-    <link>https://obsidian.md/2026/</link>
-    <guid isPermaLink="false">22e529c3d447</guid>
-    <pubDate>Sat, 26 Dec 2026 21:54:54 +0000</pubDate>
-    <description>工具与效率</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
     <title>复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash</title>
     <link>https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">aa7f39cf5f53</guid>
     <pubDate>Sat, 26 Dec 2026 17:54:43 +0000</pubDate>
     <description>开源与开发｜AI</description>
     <category>开源与开发</category>
-  </item>
-  <item>
-    <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
-    <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-    <guid isPermaLink="false">9ea9d5971679</guid>
-    <pubDate>Sat, 26 Dec 2026 17:35:31 +0000</pubDate>
-    <description>云与托管</description>
-    <category>云与托管</category>
   </item>
   <item>
     <title>Ask HN: How are you hoping to build a business in the AI era?</title>
@@ -104,27 +128,11 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
-    <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-    <guid isPermaLink="false">cf53333a6b8b</guid>
-    <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>/visualize (open-source skill to visualize anything)</title>
     <link>https://aaryan1524.github.io/Visualize/</link>
     <guid isPermaLink="false">31fde42b5251</guid>
     <pubDate>Fri, 25 Dec 2026 21:11:10 +0000</pubDate>
     <description>开源与开发</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>开源 Python 库 Badgers 用因果图模拟数据质量问题</title>
-    <link>https://www.oschina.net/doc/866</link>
-    <guid isPermaLink="false">bfb6d59a0ab6</guid>
-    <pubDate>Fri, 25 Dec 2026 10:11:08 +0000</pubDate>
-    <description>开源与开发：温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 B</description>
     <category>开源与开发</category>
   </item>
   <item>
@@ -134,6 +142,14 @@
     <pubDate>Fri, 25 Dec 2026 19:23:56 +0000</pubDate>
     <description>云与托管</description>
     <category>云与托管</category>
+  </item>
+  <item>
+    <title>开源 Python 库 Badgers 用因果图模拟数据质量问题</title>
+    <link>https://www.oschina.net/doc/866</link>
+    <guid isPermaLink="false">bfb6d59a0ab6</guid>
+    <pubDate>Fri, 25 Dec 2026 10:11:08 +0000</pubDate>
+    <description>开源与开发：温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 B</description>
+    <category>开源与开发</category>
   </item>
   <item>
     <title>ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级</title>
@@ -221,22 +237,6 @@
     <guid isPermaLink="false">7e890e9903a3</guid>
     <pubDate>Fri, 25 Dec 2026 00:38:11 +0000</pubDate>
     <description>AI：· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段</title>
-    <link>https://www.oschina.net/news/504541</link>
-    <guid isPermaLink="false">03ad8c14282f</guid>
-    <pubDate>Fri, 25 Dec 2026 01:47:41 +0000</pubDate>
-    <description>工具与效率：2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。从这个版本开始，我们推荐在生产项目中使用 AtomUI。 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant </description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复</title>
-    <link>https://www.oschina.net/news/504540</link>
-    <guid isPermaLink="false">126849be57a4</guid>
-    <pubDate>Thu, 24 Dec 2026 23:30:34 +0000</pubDate>
-    <description>AI：Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题。</description>
     <category>AI</category>
   </item>
   <item>
