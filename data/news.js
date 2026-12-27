@@ -1,9 +1,49 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-27T05:42:34Z",
+  "generatedAt": "2026-12-27T13:13:53Z",
   "site": "https://s1mon09.github.io/qingzhan",
   "count": 38,
   "items": [
+    {
+      "id": "b749e08f5e69",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T20:26:01Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "8e418fa6b656",
+      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T20:21:43Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "7535a2731ac3",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T09:16:39Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
     {
       "id": "02284cff822a",
       "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
@@ -32,12 +72,25 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "792968a8e8e0",
-      "title": "New Model Decay",
-      "url": "https://jeremycai.com/writing/new-model-decay",
+      "id": "5995b4a5f852",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "url": "https://sspai.com/post/121442",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T07:30:07Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "bd167ae47a10",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-27T04:25:33Z",
+      "publishedAt": "2026-12-27T04:46:00Z",
       "tags": [
         "AI"
       ],
@@ -45,17 +98,17 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "a753ce7c6845",
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "url": "https://osaidefense.org/",
+      "id": "22e529c3d447",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-27T04:16:32Z",
+      "publishedAt": "2026-12-26T21:54:54Z",
       "tags": [
-        "AI"
+        "工具与效率"
       ],
       "summary": "",
-      "tool": ""
+      "tool": "obsidian"
     },
     {
       "id": "aa7f39cf5f53",
@@ -66,19 +119,6 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-26T17:54:43Z",
       "tags": [
         "开源与开发",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "a2a98e742391",
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-27T02:48:26Z",
-      "tags": [
         "AI"
       ],
       "summary": "",
@@ -98,19 +138,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "539bd5da70d7",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-26T15:42:31Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "776d033d8668",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
@@ -119,33 +146,6 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-26T17:23:59Z",
       "tags": [
         "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "cf53333a6b8b",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T16:19:19Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "35a47797b008",
-      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
-      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-26T11:00:00Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发"
       ],
       "summary": "",
       "tool": ""
@@ -164,6 +164,19 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
+      "id": "cf53333a6b8b",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-26T16:19:19Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
       "id": "31fde42b5251",
       "title": "/visualize (open-source skill to visualize anything)",
       "url": "https://aaryan1524.github.io/Visualize/",
@@ -172,19 +185,6 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-25T21:11:10Z",
       "tags": [
         "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "005f21eee102",
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-25T19:23:56Z",
-      "tags": [
-        "云与托管"
       ],
       "summary": "",
       "tool": ""
@@ -203,14 +203,14 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "f43f64893a4c",
-      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "id": "005f21eee102",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-25T19:02:26Z",
+      "publishedAt": "2026-12-25T19:23:56Z",
       "tags": [
-        "开源与开发"
+        "云与托管"
       ],
       "summary": "",
       "tool": ""
@@ -447,16 +447,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "047df49eb8d5",
-      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
-      "url": "https://sspai.com/post/120381",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-23T09:31:30Z",
+      "id": "a8d66542499e",
+      "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+      "url": "https://github.com/yuvadm/shrincs",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-23T18:42:58Z",
       "tags": [
-        "工具与效率"
+        "开源与开发"
       ],
-      "summary": "目标就是用来实现的。计划就是用来完成的。 查看全文",
+      "summary": "",
       "tool": ""
     },
     {

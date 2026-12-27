@@ -5,8 +5,32 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 05:42:34 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:13:53 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手</title>
+    <link>https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">b749e08f5e69</guid>
+    <pubDate>Sun, 27 Dec 2026 20:26:01 +0000</pubDate>
+    <description>开源与开发｜AI</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告</title>
+    <link>https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">8e418fa6b656</guid>
+    <pubDate>Sun, 27 Dec 2026 20:21:43 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</title>
+    <link>https://www.nippon.com/en/articles/-/58275</link>
+    <guid isPermaLink="false">7535a2731ac3</guid>
+    <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
   <item>
     <title>Cloudsmith 发布面向智能体技能治理的 AI 技能注册表</title>
     <link>https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article</link>
@@ -24,20 +48,28 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>New Model Decay</title>
-    <link>https://jeremycai.com/writing/new-model-decay</link>
-    <guid isPermaLink="false">792968a8e8e0</guid>
-    <pubDate>Sun, 27 Dec 2026 04:25:33 +0000</pubDate>
+    <title>都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？</title>
+    <link>https://sspai.com/post/121442</link>
+    <guid isPermaLink="false">5995b4a5f852</guid>
+    <pubDate>Sun, 27 Dec 2026 07:30:07 +0000</pubDate>
+    <description>AI：AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Intel GPU D270: Software Ready for Evolving AI Models</title>
+    <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+    <guid isPermaLink="false">bd167ae47a10</guid>
+    <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>OSAI Defense: AI You Control, Not AI That Controls You</title>
-    <link>https://osaidefense.org/</link>
-    <guid isPermaLink="false">a753ce7c6845</guid>
-    <pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
+    <title>State of Obsidian 2026</title>
+    <link>https://obsidian.md/2026/</link>
+    <guid isPermaLink="false">22e529c3d447</guid>
+    <pubDate>Sat, 26 Dec 2026 21:54:54 +0000</pubDate>
+    <description>工具与效率</description>
+    <category>工具与效率</category>
   </item>
   <item>
     <title>复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash</title>
@@ -48,14 +80,6 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>Ask HN: How Would AI Smell?</title>
-    <link>https://news.ycombinator.com/item?id=51069669</link>
-    <guid isPermaLink="false">a2a98e742391</guid>
-    <pubDate>Sun, 27 Dec 2026 02:48:26 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
     <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
     <guid isPermaLink="false">9ea9d5971679</guid>
@@ -64,19 +88,19 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>AI 搜索的基础设施之争，元宝搜索做到了什么水平？</title>
-    <link>https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">539bd5da70d7</guid>
-    <pubDate>Sat, 26 Dec 2026 15:42:31 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>Ask HN: How are you hoping to build a business in the AI era?</title>
     <link>https://news.ycombinator.com/item?id=51063812</link>
     <guid isPermaLink="false">776d033d8668</guid>
     <pubDate>Sat, 26 Dec 2026 17:23:59 +0000</pubDate>
     <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
+    <link>https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">4516300f332f</guid>
+    <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+    <description>AI：· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用</description>
     <category>AI</category>
   </item>
   <item>
@@ -88,36 +112,12 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包</title>
-    <link>https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">35a47797b008</guid>
-    <pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
-    <description>工具与效率｜开源与开发</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
-    <link>https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">4516300f332f</guid>
-    <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
-    <description>AI：· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>/visualize (open-source skill to visualize anything)</title>
     <link>https://aaryan1524.github.io/Visualize/</link>
     <guid isPermaLink="false">31fde42b5251</guid>
     <pubDate>Fri, 25 Dec 2026 21:11:10 +0000</pubDate>
     <description>开源与开发</description>
     <category>开源与开发</category>
-  </item>
-  <item>
-    <title>CosyAI: Cooperative Self-Hosting</title>
-    <link>https://cosyai.org/cooperative-self-hosting/</link>
-    <guid isPermaLink="false">005f21eee102</guid>
-    <pubDate>Fri, 25 Dec 2026 19:23:56 +0000</pubDate>
-    <description>云与托管</description>
-    <category>云与托管</category>
   </item>
   <item>
     <title>开源 Python 库 Badgers 用因果图模拟数据质量问题</title>
@@ -128,12 +128,12 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>Project Skymetal: Incrementally Porting Bazel from Java to Rust</title>
-    <link>https://github.com/bazelbuild/bazel/issues/32824</link>
-    <guid isPermaLink="false">f43f64893a4c</guid>
-    <pubDate>Fri, 25 Dec 2026 19:02:26 +0000</pubDate>
-    <description>开源与开发</description>
-    <category>开源与开发</category>
+    <title>CosyAI: Cooperative Self-Hosting</title>
+    <link>https://cosyai.org/cooperative-self-hosting/</link>
+    <guid isPermaLink="false">005f21eee102</guid>
+    <pubDate>Fri, 25 Dec 2026 19:23:56 +0000</pubDate>
+    <description>云与托管</description>
+    <category>云与托管</category>
   </item>
   <item>
     <title>ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级</title>
