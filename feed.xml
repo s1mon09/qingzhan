@@ -5,8 +5,40 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 26 Dec 2026 21:48:05 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 05:42:34 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Cloudsmith 发布面向智能体技能治理的 AI 技能注册表</title>
+    <link>https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">02284cff822a</guid>
+    <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险</title>
+    <link>https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">97fec8f95ec7</guid>
+    <pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
+    <description>云与托管｜AI</description>
+    <category>云与托管</category>
+  </item>
+  <item>
+    <title>New Model Decay</title>
+    <link>https://jeremycai.com/writing/new-model-decay</link>
+    <guid isPermaLink="false">792968a8e8e0</guid>
+    <pubDate>Sun, 27 Dec 2026 04:25:33 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>OSAI Defense: AI You Control, Not AI That Controls You</title>
+    <link>https://osaidefense.org/</link>
+    <guid isPermaLink="false">a753ce7c6845</guid>
+    <pubDate>Sun, 27 Dec 2026 04:16:32 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
   <item>
     <title>复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash</title>
     <link>https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&amp;utm_medium=article</link>
@@ -14,6 +46,14 @@
     <pubDate>Sat, 26 Dec 2026 17:54:43 +0000</pubDate>
     <description>开源与开发｜AI</description>
     <category>开源与开发</category>
+  </item>
+  <item>
+    <title>Ask HN: How Would AI Smell?</title>
+    <link>https://news.ycombinator.com/item?id=51069669</link>
+    <guid isPermaLink="false">a2a98e742391</guid>
+    <pubDate>Sun, 27 Dec 2026 02:48:26 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
   </item>
   <item>
     <title>Proxmox VE flaw lets container console users run commands as root on the host</title>
@@ -24,18 +64,18 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>Ask HN: How are you hoping to build a business in the AI era?</title>
-    <link>https://news.ycombinator.com/item?id=51063812</link>
-    <guid isPermaLink="false">776d033d8668</guid>
-    <pubDate>Sat, 26 Dec 2026 17:23:59 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>AI 搜索的基础设施之争，元宝搜索做到了什么水平？</title>
     <link>https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&amp;utm_medium=article</link>
     <guid isPermaLink="false">539bd5da70d7</guid>
     <pubDate>Sat, 26 Dec 2026 15:42:31 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Ask HN: How are you hoping to build a business in the AI era?</title>
+    <link>https://news.ycombinator.com/item?id=51063812</link>
+    <guid isPermaLink="false">776d033d8668</guid>
+    <pubDate>Sat, 26 Dec 2026 17:23:59 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -56,28 +96,12 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践</title>
-    <link>https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">58c4ea34b52a</guid>
-    <pubDate>Sat, 26 Dec 2026 10:01:14 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
     <link>https://www.ifanr.com/1704652?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
     <guid isPermaLink="false">4516300f332f</guid>
     <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
     <description>AI：· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用</description>
     <category>AI</category>
-  </item>
-  <item>
-    <title>GitHub 推出用于跨设备 AI 代理会话的代理主机协议</title>
-    <link>https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">494aee6df5b7</guid>
-    <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
-    <description>云与托管｜开源与开发｜AI</description>
-    <category>云与托管</category>
   </item>
   <item>
     <title>/visualize (open-source skill to visualize anything)</title>
@@ -222,30 +246,6 @@
     <pubDate>Thu, 24 Dec 2026 22:37:23 +0000</pubDate>
     <description>工具与效率</description>
     <category>工具与效率</category>
-  </item>
-  <item>
-    <title>Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?</title>
-    <link>https://news.ycombinator.com/item?id=51039208</link>
-    <guid isPermaLink="false">b75f5242de41</guid>
-    <pubDate>Thu, 24 Dec 2026 15:58:39 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>我不再养虾了，因为所有 AI 都越来越像龙虾了</title>
-    <link>https://www.ifanr.com/1704413?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">6b513889af87</guid>
-    <pubDate>Thu, 24 Dec 2026 11:00:22 +0000</pubDate>
-    <description>AI：龙虾的一生，AI 的一年</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>今年最让我心动的 AI 手机，没有应用商店，连电话都打不了</title>
-    <link>https://www.ifanr.com/1704327?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">807fbd4d4c55</guid>
-    <pubDate>Thu, 24 Dec 2026 07:49:27 +0000</pubDate>
-    <description>AI：AI 越无所不能，越应该成全人的自由自在。</description>
-    <category>AI</category>
   </item>
 </channel>
 </rss>

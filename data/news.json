@@ -1,8 +1,61 @@
 {
-  "generatedAt": "2026-12-26T21:48:05Z",
+  "generatedAt": "2026-12-27T05:42:34Z",
   "site": "https://s1mon09.github.io/qingzhan",
-  "count": 40,
+  "count": 38,
   "items": [
+    {
+      "id": "02284cff822a",
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T11:00:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "97fec8f95ec7",
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T10:00:00Z",
+      "tags": [
+        "云与托管",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "792968a8e8e0",
+      "title": "New Model Decay",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T04:25:33Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "a753ce7c6845",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T04:16:32Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
     {
       "id": "aa7f39cf5f53",
       "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
@@ -12,6 +65,19 @@
       "publishedAt": "2026-12-26T17:54:43Z",
       "tags": [
         "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "a2a98e742391",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-27T02:48:26Z",
+      "tags": [
         "AI"
       ],
       "summary": "",
@@ -31,12 +97,12 @@
       "tool": ""
     },
     {
-      "id": "776d033d8668",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-26T17:23:59Z",
+      "id": "539bd5da70d7",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T15:42:31Z",
       "tags": [
         "AI"
       ],
@@ -44,12 +110,12 @@
       "tool": ""
     },
     {
-      "id": "539bd5da70d7",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-26T15:42:31Z",
+      "id": "776d033d8668",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-26T17:23:59Z",
       "tags": [
         "AI"
       ],
@@ -84,19 +150,6 @@
       "tool": ""
     },
     {
-      "id": "58c4ea34b52a",
-      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-26T10:01:14Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
       "id": "4516300f332f",
       "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
       "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -107,21 +160,6 @@
         "AI"
       ],
       "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用",
-      "tool": ""
-    },
-    {
-      "id": "494aee6df5b7",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-26T10:00:00Z",
-      "tags": [
-        "云与托管",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -381,29 +419,17 @@
       "tool": ""
     },
     {
-      "id": "6b513889af87",
-      "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-      "url": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "id": "c4d6f04fdd63",
+      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+      "url": "https://sspai.com/post/121384",
+      "source": "少数派",
       "lang": "zh",
-      "publishedAt": "2026-12-24T11:00:22Z",
+      "publishedAt": "2026-12-24T00:33:12Z",
       "tags": [
+        "开源与开发",
         "AI"
       ],
-      "summary": "龙虾的一生，AI 的一年",
-      "tool": ""
-    },
-    {
-      "id": "807fbd4d4c55",
-      "title": "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
-      "url": "https://www.ifanr.com/1704327?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T07:49:27Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "AI 越无所不能，越应该成全人的自由自在。",
+      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
       "tool": ""
     },
     {
@@ -417,33 +443,6 @@
         "云与托管"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "60fb0aeb0d02",
-      "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
-      "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T05:37:32Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "从一人公司到睡大觉的一年",
-      "tool": ""
-    },
-    {
-      "id": "c4d6f04fdd63",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-24T00:33:12Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
       "tool": ""
     },
     {
@@ -511,32 +510,6 @@
       ],
       "summary": "",
       "tool": ""
-    },
-    {
-      "id": "45e87e573878",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-21T00:22:16Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "c6afdba11609",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-20T11:13:15Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": "cloudflare"
     }
   ]
 }
