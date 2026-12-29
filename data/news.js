@@ -1,42 +1,16 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-28T22:26:31Z",
+  "generatedAt": "2026-12-29T07:04:45Z",
   "site": "https://s1mon09.github.io/qingzhan",
-  "count": 36,
+  "count": 38,
   "items": [
     {
-      "id": "66adcf092713",
-      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-      "url": "https://news.ycombinator.com/item?id=51095001",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T21:52:42Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "36704264d174",
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T20:39:57Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "86fe2df4a534",
-      "title": "2026企业级Agent实战案例精选",
-      "url": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
+      "id": "542633a07040",
+      "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+      "url": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-28T17:26:04Z",
+      "publishedAt": "2026-12-29T13:08:01Z",
       "tags": [
         "AI"
       ],
@@ -44,17 +18,287 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "8560bb7bb9f9",
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "id": "f267f03f9d39",
+      "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
+      "url": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T13:00:00Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "ceb80060195a",
+      "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
+      "url": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T06:54:45Z",
+      "tags": [
+        "云与托管",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、",
+      "tool": ""
+    },
+    {
+      "id": "0ee74b387088",
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "tags": [
+        "云与托管",
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "6ac3c2582d9c",
+      "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+      "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T11:57:44Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "b79670d77e53",
+      "title": "AI Is Making Everything Sound the Same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-28T20:36:56Z",
+      "publishedAt": "2026-12-29T05:47:47Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "dd3a4c3c804d",
+      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+      "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T11:47:47Z",
+      "tags": [
+        "工具与效率",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "921a9d76d810",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-29T04:13:21Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "a3fc85ccb50e",
+      "title": "日本词典出版社宣布 2026 年度词“Gyurareru”，意为被 AI 抢走工作",
+      "url": "https://www.oschina.net/news/504608",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T04:03:25Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "日本词典出版社三省堂（Sanseidō）把 2026 年的年度词颁给了「gyurareru（ギュられる）」。这是一个网络用词，意思是「被不断进步的 AI 超越、取代、淘汰」。 它的构造很直白：取「奇点」shingyuraritī 第二个音节里的 gyu，接上日语被动后缀 -rar",
+      "tool": ""
+    },
+    {
+      "id": "0c8b63fbf21c",
+      "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+      "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T04:00:51Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "全球密码体系加速迁移，移动终端该如何应对？",
+      "tool": ""
+    },
+    {
+      "id": "9e5a3bf2a3ef",
+      "title": "DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”",
+      "url": "https://www.oschina.net/news/504607",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T03:49:50Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "12 月 27 日晚，DeepSeek 算子研究员刘胜与发布了他的 2026 年终总结长文。距他 9 月那篇爆文《我不得不把才华埋葬在昨天》三个多月。这一篇回顾了同一件事的下半段：他正在亲手训练模型，接手自己最擅长的工作。 上半年，他的算子编写水平接近顶峰。他负责 DeepSee",
+      "tool": "deepseek"
+    },
+    {
+      "id": "da0fc5d5940b",
+      "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
+      "url": "https://www.oschina.net/news/504604",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T02:41:02Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "DevForge 0.2.0 正式发布：新增 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，并大幅扩充 AI Agent、Git、数据库与中间件能力。Ultimate 许可证可免费申请 1 年。 大家好，DevForge 0.2.0 正式发布。 这次更新不仅新增了",
+      "tool": ""
+    },
+    {
+      "id": "dfeb725ca60c",
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "url": "https://sspai.com/post/120982",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T02:39:23Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+      "tool": ""
+    },
+    {
+      "id": "426bfc437b33",
+      "title": "开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包",
+      "url": "https://www.oschina.net/news/504603",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T02:27:02Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发"
+      ],
+      "summary": "跨平台 Markdown 编辑器 FinchMark 近日发布，支持 Windows、macOS 与 Linux，采用 MIT 开源协议，定位介于记事本与 Word 之间，致力于让 Markdown 更容易编辑。 在 Typora、MarkText、Obsidian、Notion",
+      "tool": "notion"
+    },
+    {
+      "id": "08cb78947d6a",
+      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T02:07:36Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "谁允许你偷偷检查我电脑了？？",
+      "tool": "claude"
+    },
+    {
+      "id": "6353e74fedc4",
+      "title": "JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑",
+      "url": "https://www.oschina.net/news/504601",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T01:45:28Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "AI 智能 新增 AI IDE AGENTS.md 前端和后端辅助开发规则 新增 AI 对话列表 和 消息列表 分页显示，滚动到底部 和 滚动到顶部 自动加载 优化 AI 智能体 切换模型时仅更新模型字段，不牵动工具、MCP、向量库等关联表 优化 AI 智能体 去掉一些重复的权限",
+      "tool": ""
+    },
+    {
+      "id": "ac4c6a30e932",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-29T01:30:04Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "c88c4bf7345a",
+      "title": "ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架",
+      "url": "https://www.oschina.net/news/504600",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T01:27:07Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "ObjectStack 是一个基于 TypeScript 的开源协议与运行时框架，主打“可执行业务本体（Executable Business Ontology）”理念。该项目旨在解决 AI 编程时代企业级应用开发中的代码碎片化与运行时静默故障问题：开发者或 Coding Age",
+      "tool": ""
+    },
+    {
+      "id": "98ac1aee068c",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-29T01:18:53Z",
       "tags": [
         "AI"
       ],
       "summary": "",
       "tool": "claude"
+    },
+    {
+      "id": "20049b588672",
+      "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T00:41:46Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输",
+      "tool": ""
+    },
+    {
+      "id": "46c71b09701b",
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "url": "https://sspai.com/post/121835",
+      "source": "少数派",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T00:26:12Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+      "tool": "claude"
+    },
+    {
+      "id": "e3592499c05d",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-29T00:18:46Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
     },
     {
       "id": "426cb135a57a",
@@ -68,137 +312,6 @@ window.QZ_NEWS = {
       ],
       "summary": "",
       "tool": ""
-    },
-    {
-      "id": "281290c926a3",
-      "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
-      "url": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T15:00:00Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "19b64bec9b25",
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T20:15:36Z",
-      "tags": [
-        "工具与效率",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "f5251a2c4dcc",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T19:51:59Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "deepseek"
-    },
-    {
-      "id": "5e21491b18fb",
-      "title": "AI 时代技术团队独有的人类优势",
-      "url": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T14:00:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "d3dae9fb6754",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T19:39:32Z",
-      "tags": [
-        "云与托管"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "dd3cde54b9c9",
-      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
-      "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T13:00:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "d1369d6ffca7",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T12:36:17Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "bab7a53196c0",
-      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
-      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "07aad649fd21",
-      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
-      "url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T11:50:33Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。",
-      "tool": "claude"
-    },
-    {
-      "id": "cd4e47344df6",
-      "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
-      "url": "https://www.oschina.net/news/504599",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T11:25:59Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。开篇写的是：「我在 2024 年创建了 Claude Code。此后团队打造了很多新功能，模型也强了很多。距上次分享我的用法之后变了很多，现在的我用法和一年前",
-      "tool": "claude"
     },
     {
       "id": "46b19eebe0fd",
@@ -216,16 +329,16 @@ window.QZ_NEWS = {
       "tool": "chatgpt"
     },
     {
-      "id": "fad6b9eb483f",
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/121804",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T10:03:12Z",
+      "id": "d3dae9fb6754",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-28T19:39:32Z",
       "tags": [
-        "工具与效率"
+        "云与托管"
       ],
-      "summary": "下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "summary": "",
       "tool": ""
     },
     {
@@ -242,30 +355,17 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "6af7ac920e3e",
-      "title": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
-      "url": "https://my.oschina.net/u/4518156/blog/19864384",
-      "source": "开源中国",
+      "id": "fad6b9eb483f",
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121804",
+      "source": "少数派",
       "lang": "zh",
-      "publishedAt": "2026-12-28T10:00:41Z",
+      "publishedAt": "2026-12-28T10:03:12Z",
       "tags": [
-        "AI"
+        "工具与效率"
       ],
-      "summary": "腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制手段。",
+      "summary": "下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
       "tool": ""
-    },
-    {
-      "id": "53ca08d849fb",
-      "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
-      "url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T08:18:22Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "chatgpt"
     },
     {
       "id": "d862db90331d",
@@ -282,20 +382,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "cfa6e5bfd40f",
-      "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
-      "url": "https://www.oschina.net/news/504594/esr-osai-defense",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T09:36:23Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。他在帖子里说，自己之所以重新出山，是因为“任何对开源的足够严重的威胁，都会把我从替补",
-      "tool": ""
-    },
-    {
       "id": "cc4b1afa6f03",
       "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
       "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -307,74 +393,6 @@ window.QZ_NEWS = {
         "AI"
       ],
       "summary": "Ling-3.3-flash拿下开源flash模型最高分41分",
-      "tool": ""
-    },
-    {
-      "id": "c1f1e0441989",
-      "title": "酷瓜云课堂（网校开源版）v2.0.4 发布，修复验证登录CRC32碰撞问题",
-      "url": "https://www.oschina.net/news/504593",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T09:31:49Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "更新内容 【优化】origin_password -> current_password 【优化】composer.json中repositories配置 【优化】.gitignore忽略条目 【优化】xunsearch重建索引 【优化】限制xunsearch搜索最大长度为100",
-      "tool": ""
-    },
-    {
-      "id": "02de0e37b775",
-      "title": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
-      "url": "https://www.oschina.net/doc/867",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T09:12:41Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？继续检查用户已经撤销的规则，会让正确的改动被判为错误。可用户没再提起的旧功能，也可能已经悄悄失效。香港中文大学、耶鲁大学、南京大学等机构的研究者为此搭建了 3DGameAgentBench，把 65 款浏览器 3D 游戏的开发",
-      "tool": ""
-    },
-    {
-      "id": "1246803ee50e",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-28T02:32:15Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "claude"
-    },
-    {
-      "id": "deaa4464c369",
-      "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
-      "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T08:51:14Z",
-      "tags": [
-        "云与托管",
-        "AI"
-      ],
-      "summary": "12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 Op",
-      "tool": "chatgpt"
-    },
-    {
-      "id": "d0e775a11db8",
-      "title": "AtomUI OSS 语义化版本与公开 API 兼容性规范",
-      "url": "https://www.oschina.net/news/504590",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-28T08:01:02Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "AtomUI OSS 的版本发布与公开 API 变更严格遵循语义化版本规范 2.0.0（Semantic Versioning，简称 SemVer）。 语义化版本是一套用版本号说明软件变更性质的规则。项目先明确对外提供的 API，再根据变更对这些 API 的影响确定版本号。开发团",
       "tool": ""
     },
     {
@@ -404,20 +422,6 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "08eabf0d74a0",
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "url": "https://sspai.com/post/121513",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-25T00:49:03Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
-      "tool": "chatgpt"
-    },
-    {
       "id": "45fd0df9ea22",
       "title": "Ombrine – a web browser written from scratch in Go",
       "url": "https://github.com/ombrine/ombrine",
@@ -426,6 +430,19 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-24T22:37:23Z",
       "tags": [
         "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "f1bd90649fb4",
+      "title": "French court forces public DNS providers to censor data visualization site [pdf]",
+      "url": "https://mafrance.app/jugementOVMF.pdf",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-24T12:13:57Z",
+      "tags": [
+        "云与托管"
       ],
       "summary": "",
       "tool": ""
@@ -479,6 +496,19 @@ window.QZ_NEWS = {
       "publishedAt": "2026-12-22T15:53:08Z",
       "tags": [
         "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "0ed9dee75256",
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-22T05:37:13Z",
+      "tags": [
+        "开源与开发"
       ],
       "summary": "",
       "tool": ""

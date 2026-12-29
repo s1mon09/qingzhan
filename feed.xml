@@ -5,37 +5,181 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 22:26:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 07:04:45 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>Show HN: Domegle – A decentralized, open-source Omegle alternative</title>
-    <link>https://news.ycombinator.com/item?id=51095001</link>
-    <guid isPermaLink="false">66adcf092713</guid>
-    <pubDate>Mon, 28 Dec 2026 21:52:42 +0000</pubDate>
-    <description>开源与开发</description>
+    <title>全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线</title>
+    <link>https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">542633a07040</guid>
+    <pubDate>Tue, 29 Dec 2026 13:08:01 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移</title>
+    <link>https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">f267f03f9d39</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <description>云与托管</description>
+    <category>云与托管</category>
+  </item>
+  <item>
+    <title>谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验</title>
+    <link>https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp</link>
+    <guid isPermaLink="false">ceb80060195a</guid>
+    <pubDate>Tue, 29 Dec 2026 06:54:45 +0000</pubDate>
+    <description>云与托管｜开源与开发｜AI：数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、</description>
+    <category>云与托管</category>
+  </item>
+  <item>
+    <title>AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI</title>
+    <link>https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">0ee74b387088</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+    <description>云与托管｜AI</description>
+    <category>云与托管</category>
+  </item>
+  <item>
+    <title>从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫</title>
+    <link>https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">6ac3c2582d9c</guid>
+    <pubDate>Tue, 29 Dec 2026 11:57:44 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>AI Is Making Everything Sound the Same</title>
+    <link>https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</link>
+    <guid isPermaLink="false">b79670d77e53</guid>
+    <pubDate>Tue, 29 Dec 2026 05:47:47 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率</title>
+    <link>https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">dd3a4c3c804d</guid>
+    <pubDate>Tue, 29 Dec 2026 11:47:47 +0000</pubDate>
+    <description>工具与效率｜AI</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>Every &quot;rogue AI&quot; incident was prompted to go rogue</title>
+    <link>https://emeraldbook.org/news/dec-2526-2/</link>
+    <guid isPermaLink="false">921a9d76d810</guid>
+    <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>日本词典出版社宣布 2026 年度词“Gyurareru”，意为被 AI 抢走工作</title>
+    <link>https://www.oschina.net/news/504608</link>
+    <guid isPermaLink="false">a3fc85ccb50e</guid>
+    <pubDate>Tue, 29 Dec 2026 04:03:25 +0000</pubDate>
+    <description>AI：日本词典出版社三省堂（Sanseidō）把 2026 年的年度词颁给了「gyurareru（ギュられる）」。这是一个网络用词，意思是「被不断进步的 AI 超越、取代、淘汰」。 它的构造很直白：取「奇点」shingyuraritī 第二个音节里的 gyu，接上日语被动后缀 -rar</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>当 AI 成为密码学「破壁人」，手机安全的底牌是什么？</title>
+    <link>https://www.ifanr.com/1704864?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">0c8b63fbf21c</guid>
+    <pubDate>Tue, 29 Dec 2026 04:00:51 +0000</pubDate>
+    <description>AI：全球密码体系加速迁移，移动终端该如何应对？</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”</title>
+    <link>https://www.oschina.net/news/504607</link>
+    <guid isPermaLink="false">9e5a3bf2a3ef</guid>
+    <pubDate>Tue, 29 Dec 2026 03:49:50 +0000</pubDate>
+    <description>AI：12 月 27 日晚，DeepSeek 算子研究员刘胜与发布了他的 2026 年终总结长文。距他 9 月那篇爆文《我不得不把才华埋葬在昨天》三个多月。这一篇回顾了同一件事的下半段：他正在亲手训练模型，接手自己最擅长的工作。 上半年，他的算子编写水平接近顶峰。他负责 DeepSee</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级</title>
+    <link>https://www.oschina.net/news/504604</link>
+    <guid isPermaLink="false">da0fc5d5940b</guid>
+    <pubDate>Tue, 29 Dec 2026 02:41:02 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：DevForge 0.2.0 正式发布：新增 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，并大幅扩充 AI Agent、Git、数据库与中间件能力。Ultimate 许可证可免费申请 1 年。 大家好，DevForge 0.2.0 正式发布。 这次更新不仅新增了</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你</title>
+    <link>https://sspai.com/post/120982</link>
+    <guid isPermaLink="false">dfeb725ca60c</guid>
+    <pubDate>Tue, 29 Dec 2026 02:39:23 +0000</pubDate>
+    <description>工具与效率：我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包</title>
+    <link>https://www.oschina.net/news/504603</link>
+    <guid isPermaLink="false">426bfc437b33</guid>
+    <pubDate>Tue, 29 Dec 2026 02:27:02 +0000</pubDate>
+    <description>工具与效率｜开源与开发：跨平台 Markdown 编辑器 FinchMark 近日发布，支持 Windows、macOS 与 Linux，采用 MIT 开源协议，定位介于记事本与 Word 之间，致力于让 Markdown 更容易编辑。 在 Typora、MarkText、Obsidian、Notion</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>建议连夜卸载 Claude，这才叫 AI 安全</title>
+    <link>https://www.ifanr.com/1705064?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">08cb78947d6a</guid>
+    <pubDate>Tue, 29 Dec 2026 02:07:36 +0000</pubDate>
+    <description>AI：谁允许你偷偷检查我电脑了？？</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑</title>
+    <link>https://www.oschina.net/news/504601</link>
+    <guid isPermaLink="false">6353e74fedc4</guid>
+    <pubDate>Tue, 29 Dec 2026 01:45:28 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：AI 智能 新增 AI IDE AGENTS.md 前端和后端辅助开发规则 新增 AI 对话列表 和 消息列表 分页显示，滚动到底部 和 滚动到顶部 自动加载 优化 AI 智能体 切换模型时仅更新模型字段，不牵动工具、MCP、向量库等关联表 优化 AI 智能体 去掉一些重复的权限</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>OpenRouter for Uncensored Models</title>
+    <link>https://openuncensored.com</link>
+    <guid isPermaLink="false">ac4c6a30e932</guid>
+    <pubDate>Tue, 29 Dec 2026 01:30:04 +0000</pubDate>
+    <description>AI</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架</title>
+    <link>https://www.oschina.net/news/504600</link>
+    <guid isPermaLink="false">c88c4bf7345a</guid>
+    <pubDate>Tue, 29 Dec 2026 01:27:07 +0000</pubDate>
+    <description>开源与开发｜AI：ObjectStack 是一个基于 TypeScript 的开源协议与运行时框架，主打“可执行业务本体（Executable Business Ontology）”理念。该项目旨在解决 AI 编程时代企业级应用开发中的代码碎片化与运行时静默故障问题：开发者或 Coding Age</description>
     <category>开源与开发</category>
   </item>
   <item>
-    <title>Fraude – Anthropic Wall of Shame</title>
-    <link>https://edison-land.github.io/fraude/?lang=en</link>
-    <guid isPermaLink="false">36704264d174</guid>
-    <pubDate>Mon, 28 Dec 2026 20:39:57 +0000</pubDate>
+    <title>Removing a fraud prevention test from Claude</title>
+    <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+    <guid isPermaLink="false">98ac1aee068c</guid>
+    <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>2026企业级Agent实战案例精选</title>
-    <link>https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">86fe2df4a534</guid>
-    <pubDate>Mon, 28 Dec 2026 17:26:04 +0000</pubDate>
-    <description>AI</description>
+    <title>早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架</title>
+    <link>https://www.ifanr.com/1705017?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">20049b588672</guid>
+    <pubDate>Tue, 29 Dec 2026 00:41:46 +0000</pubDate>
+    <description>AI：· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输</description>
     <category>AI</category>
   </item>
   <item>
-    <title>Check if Claude&#x27;s trojan ran on your device</title>
-    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-    <guid isPermaLink="false">8560bb7bb9f9</guid>
-    <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+    <title>派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</title>
+    <link>https://sspai.com/post/121835</link>
+    <guid isPermaLink="false">46c71b09701b</guid>
+    <pubDate>Tue, 29 Dec 2026 00:26:12 +0000</pubDate>
+    <description>AI：少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Inference Cooperative</title>
+    <link>https://inference.coop/</link>
+    <guid isPermaLink="false">e3592499c05d</guid>
+    <pubDate>Tue, 29 Dec 2026 00:18:46 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
@@ -48,36 +192,12 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性</title>
-    <link>https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">281290c926a3</guid>
-    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
-    <description>开源与开发</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
-    <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
-    <guid isPermaLink="false">19b64bec9b25</guid>
-    <pubDate>Mon, 28 Dec 2026 20:15:36 +0000</pubDate>
-    <description>工具与效率｜AI</description>
+    <title>ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业</title>
+    <link>https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes</link>
+    <guid isPermaLink="false">46b19eebe0fd</guid>
+    <pubDate>Mon, 28 Dec 2026 10:59:25 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI：Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”的低多边形复古赛车游戏，并于 2024 年在 Steam 上架了抢先体验版。 12 月 14 日他发布了一段实机运行视频，配文是：「花了五年做这款游戏，我要用老</description>
     <category>工具与效率</category>
-  </item>
-  <item>
-    <title>The Mind of a DeepSeek Engineer</title>
-    <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-    <guid isPermaLink="false">f5251a2c4dcc</guid>
-    <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>AI 时代技术团队独有的人类优势</title>
-    <link>https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">5e21491b18fb</guid>
-    <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
   </item>
   <item>
     <title>What will enter the public domain in 2027?</title>
@@ -88,52 +208,12 @@
     <category>云与托管</category>
   </item>
   <item>
-    <title>Jaeger 推出链路追踪 AI 辅助排障预览版</title>
-    <link>https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">dd3cde54b9c9</guid>
-    <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Anthropic is stealing researchers&#x27; work and banning their accounts?</title>
-    <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-    <guid isPermaLink="false">d1369d6ffca7</guid>
-    <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据</title>
-    <link>https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">bab7a53196c0</guid>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频</title>
-    <link>https://www.ifanr.com/1704965?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">07aad649fd21</guid>
-    <pubDate>Mon, 28 Dec 2026 11:50:33 +0000</pubDate>
-    <description>AI：我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude</title>
-    <link>https://www.oschina.net/news/504599</link>
-    <guid isPermaLink="false">cd4e47344df6</guid>
-    <pubDate>Mon, 28 Dec 2026 11:25:59 +0000</pubDate>
-    <description>AI：Claude Code 负责人 Boris Cherny 近日发了一条推文串，分享自己现在怎么用 Claude Code。开篇写的是：「我在 2024 年创建了 Claude Code。此后团队打造了很多新功能，模型也强了很多。距上次分享我的用法之后变了很多，现在的我用法和一年前</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业</title>
-    <link>https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes</link>
-    <guid isPermaLink="false">46b19eebe0fd</guid>
-    <pubDate>Mon, 28 Dec 2026 10:59:25 +0000</pubDate>
-    <description>工具与效率｜开源与开发｜AI：Rozz 是一名独立开发者，从 2021 年开始做一款名为“SPGP Super Polygon Grand Prix”的低多边形复古赛车游戏，并于 2024 年在 Steam 上架了抢先体验版。 12 月 14 日他发布了一段实机运行视频，配文是：「花了五年做这款游戏，我要用老</description>
-    <category>工具与效率</category>
+    <title>MongoPlus 2.2.0 更新公告</title>
+    <link>https://www.oschina.net/news/504597</link>
+    <guid isPermaLink="false">80b494022cfe</guid>
+    <pubDate>Mon, 28 Dec 2026 10:24:09 +0000</pubDate>
+    <description>开源与开发：各位开发者，MongoPlus 2.2.0 来了！ 这次更新带来了 MongoDB Search 和向量索引注解。大家可以直接在实体上定义搜索索引，用 distinct 查询去重后的字段值，也可以在一次原子操作中查找并删除或替换一条文档。 使用逻辑删除、多租户、乐观锁或 Spri</description>
+    <category>开源与开发</category>
   </item>
   <item>
     <title>派评 | 近期值得关注的 App</title>
@@ -144,43 +224,11 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>MongoPlus 2.2.0 更新公告</title>
-    <link>https://www.oschina.net/news/504597</link>
-    <guid isPermaLink="false">80b494022cfe</guid>
-    <pubDate>Mon, 28 Dec 2026 10:24:09 +0000</pubDate>
-    <description>开源与开发：各位开发者，MongoPlus 2.2.0 来了！ 这次更新带来了 MongoDB Search 和向量索引注解。大家可以直接在实体上定义搜索索引，用 distinct 查询去重后的字段值，也可以在一次原子操作中查找并删除或替换一条文档。 使用逻辑删除、多租户、乐观锁或 Spri</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！</title>
-    <link>https://my.oschina.net/u/4518156/blog/19864384</link>
-    <guid isPermaLink="false">6af7ac920e3e</guid>
-    <pubDate>Mon, 28 Dec 2026 10:00:41 +0000</pubDate>
-    <description>AI：腾讯云安全最近办了第三届智能攻防挑战赛，来了 634 支队伍。选手各自派出 AI 黑客上场，直面对抗腾讯在赛场设下的反制手段。</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI</title>
-    <link>https://www.ifanr.com/1704900?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">53ca08d849fb</guid>
-    <pubDate>Mon, 28 Dec 2026 08:18:22 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
     <title>当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？</title>
     <link>https://www.oschina.net/doc/869</link>
     <guid isPermaLink="false">d862db90331d</guid>
     <pubDate>Mon, 28 Dec 2026 09:52:20 +0000</pubDate>
     <description>开源与开发｜AI：一位工程师每天先留出几个小时，亲手写代码。另一位则发现，开发进度开始受制于自己审查代码、重跑测试的速度。南丹麦大学和奥胡斯大学的研究者先在一家软件开发公司研究了 10 名工程师的工作方式，随后又访谈了其他组织的 8 名工程师，追踪代码生成逐渐交给 AI 后，哪些工作占用了开发者的</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic</title>
-    <link>https://www.oschina.net/news/504594/esr-osai-defense</link>
-    <guid isPermaLink="false">cfa6e5bfd40f</guid>
-    <pubDate>Mon, 28 Dec 2026 09:36:23 +0000</pubDate>
-    <description>开源与开发｜AI：写《大教堂与集市》的那位开源软件运动领袖 Eric S. Raymond（下简称 ESR），近日在社交媒体发表长文「击败 Anthropic 的计划 」，正式向阻止开源 AI 的“邪恶势力”宣战。他在帖子里说，自己之所以重新出山，是因为“任何对开源的足够严重的威胁，都会把我从替补</description>
     <category>开源与开发</category>
   </item>
   <item>
@@ -192,60 +240,12 @@
     <category>开源与开发</category>
   </item>
   <item>
-    <title>酷瓜云课堂（网校开源版）v2.0.4 发布，修复验证登录CRC32碰撞问题</title>
-    <link>https://www.oschina.net/news/504593</link>
-    <guid isPermaLink="false">c1f1e0441989</guid>
-    <pubDate>Mon, 28 Dec 2026 09:31:49 +0000</pubDate>
-    <description>开源与开发：更新内容 【优化】origin_password -&gt; current_password 【优化】composer.json中repositories配置 【优化】.gitignore忽略条目 【优化】xunsearch重建索引 【优化】限制xunsearch搜索最大长度为100</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench</title>
-    <link>https://www.oschina.net/doc/867</link>
-    <guid isPermaLink="false">02de0e37b775</guid>
-    <pubDate>Mon, 28 Dec 2026 09:12:41 +0000</pubDate>
-    <description>工具与效率｜开源与开发｜AI：给一款游戏加上新功能后，开发者该把哪些旧测试再跑一遍？继续检查用户已经撤销的规则，会让正确的改动被判为错误。可用户没再提起的旧功能，也可能已经悄悄失效。香港中文大学、耶鲁大学、南京大学等机构的研究者为此搭建了 3DGameAgentBench，把 65 款浏览器 3D 游戏的开发</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
-    <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-    <guid isPermaLink="false">1246803ee50e</guid>
-    <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼</title>
-    <link>https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1</link>
-    <guid isPermaLink="false">deaa4464c369</guid>
-    <pubDate>Mon, 28 Dec 2026 08:51:14 +0000</pubDate>
-    <description>云与托管｜AI：12 月 17 日，OpenAI 员工让一组 AI agent 去做芯片软件优化。这些 agent 跑在 EIM-1 上，那是一个不打算对外部署的试验性研究模型。它们本来在探索怎么解释 GPU 程序怎么执行，结果开始写诗、作曲、给故事画插图，内容有时跟原任务有关，有时没有。 Op</description>
-    <category>云与托管</category>
-  </item>
-  <item>
-    <title>AtomUI OSS 语义化版本与公开 API 兼容性规范</title>
-    <link>https://www.oschina.net/news/504590</link>
-    <guid isPermaLink="false">d0e775a11db8</guid>
-    <pubDate>Mon, 28 Dec 2026 08:01:02 +0000</pubDate>
-    <description>开源与开发：AtomUI OSS 的版本发布与公开 API 变更严格遵循语义化版本规范 2.0.0（Semantic Versioning，简称 SemVer）。 语义化版本是一套用版本号说明软件变更性质的规则。项目先明确对外提供的 API，再根据变更对这些 API 的影响确定版本号。开发团</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
     <title>In-browser STM32 bare metal Arduino-like IDE</title>
     <link>https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</link>
     <guid isPermaLink="false">4871c4a52f80</guid>
     <pubDate>Sat, 26 Dec 2026 01:53:14 +0000</pubDate>
     <description>工具与效率</description>
     <category>工具与效率</category>
-  </item>
-  <item>
-    <title>CosyAI: Cooperative Self-Hosting</title>
-    <link>https://cosyai.org/cooperative-self-hosting/</link>
-    <guid isPermaLink="false">005f21eee102</guid>
-    <pubDate>Fri, 25 Dec 2026 19:23:56 +0000</pubDate>
-    <description>云与托管</description>
-    <category>云与托管</category>
   </item>
 </channel>
 </rss>
