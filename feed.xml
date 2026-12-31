@@ -5,70 +5,142 @@
   <link>https://s1mon09.github.io/qingzhan/news/</link>
   <description>从 Hacker News 与中文科技媒体里筛出的建站、云服务、AI 与开发工具资讯。</description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 30 Dec 2026 19:29:52 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:18:11 +0000</lastBuildDate>
   <atom:link href="https://s1mon09.github.io/qingzhan/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训</title>
-    <link>https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">38756d78a3d3</guid>
-    <pubDate>Wed, 30 Dec 2026 20:30:14 +0000</pubDate>
+    <title>Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二</title>
+    <link>https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">0ac8ab6cfd5b</guid>
+    <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+    <description>开源与开发｜AI</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能</title>
+    <link>https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">2637cb048e90</guid>
+    <pubDate>Thu, 31 Dec 2026 13:00:00 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>Claude 5.6 now bans genealogical research</title>
-    <link>https://imgur.com/a/3YQon9a</link>
-    <guid isPermaLink="false">f8e2f5080cbb</guid>
-    <pubDate>Wed, 30 Dec 2026 19:13:52 +0000</pubDate>
+    <title>开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份</title>
+    <link>https://www.oschina.net/news/504678</link>
+    <guid isPermaLink="false">1ec728caaa85</guid>
+    <pubDate>Thu, 31 Dec 2026 05:56:59 +0000</pubDate>
+    <description>工具与效率｜开源与开发：CloudDM 是一款免费且开源的团队化数据库管理工具，提供统一 Web 数据库访问、权限控制、数据脱敏、SQL 审核、流程协同和数据库 CI/CD 等能力。 GitHub：https://github.com/ClouGence/open-cdm Gitee：https://g</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB</title>
+    <link>https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">5cb0ca2014af</guid>
+    <pubDate>Thu, 31 Dec 2026 11:22:11 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？</title>
-    <link>https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">6ef4826d45b4</guid>
-    <pubDate>Wed, 30 Dec 2026 18:31:13 +0000</pubDate>
+    <title>Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI</title>
+    <link>https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">a08f7c5dee23</guid>
+    <pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
+    <description>工具与效率｜开源与开发｜AI</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>Anthropic Claude Desktop Privacy Class Action Complaint</title>
+    <link>https://www.hallattorneys.com/dockets/anthropic</link>
+    <guid isPermaLink="false">ebd13d862ceb</guid>
+    <pubDate>Thu, 31 Dec 2026 05:56:02 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战</title>
-    <link>https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">10c14782d9ed</guid>
-    <pubDate>Wed, 30 Dec 2026 18:15:58 +0000</pubDate>
+    <title>谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！</title>
+    <link>https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&amp;utm_medium=article</link>
+    <guid isPermaLink="false">873536607f8c</guid>
+    <pubDate>Thu, 31 Dec 2026 10:40:21 +0000</pubDate>
+    <description>开源与开发｜AI</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>qData 开源主数据平台（qData-mdm） v1.1.1 发布：升级全流程审批管理，完善主数据治理体系</title>
+    <link>https://www.oschina.net/news/504677</link>
+    <guid isPermaLink="false">002c70599357</guid>
+    <pubDate>Thu, 31 Dec 2026 05:40:22 +0000</pubDate>
+    <description>开源与开发｜AI：qData 主数据平台开源版 v1.1.1 正式发布。 本次更新将审批流程融入主数据维护、主数据建模、多源融合和数据质量四大业务场景，实现数据变更、模型调整、数据合并及质量整改的审批管理，让关键数据操作经过审核后再生效。 开源地址：https://gitee.com/qianto</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台</title>
+    <link>https://www.oschina.net/news/504676</link>
+    <guid isPermaLink="false">284fafd285d0</guid>
+    <pubDate>Thu, 31 Dec 2026 05:05:49 +0000</pubDate>
+    <description>云与托管｜开源与开发｜AI：青禾学院是一款开源、支持私有化部署的企业培训与在线考试平台，集课程学习、在线练习、题库管理、在线考试、证书颁发及 AI 辅助教学于一体，适用于新员工入职培训、岗位技能培训、企业内部考核、职业资格认证等场景。 企业可以将平台部署在自己的服务器上，自主管理培训资料、题库和员工学习数据</description>
+    <category>云与托管</category>
+  </item>
+  <item>
+    <title>Request Your Claude Data</title>
+    <link>https://declauding.org/</link>
+    <guid isPermaLink="false">9ae6da1f89d0</guid>
+    <pubDate>Thu, 31 Dec 2026 04:22:03 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>SpaceX covertly used Anthropic AI to train Grok</title>
-    <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
-    <guid isPermaLink="false">3056c215df0a</guid>
-    <pubDate>Wed, 30 Dec 2026 18:09:34 +0000</pubDate>
+    <title>SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」</title>
+    <link>https://www.oschina.net/news/504675</link>
+    <guid isPermaLink="false">3fd3cc1fd077</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:47 +0000</pubDate>
+    <description>AI：《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthrop</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产</title>
+    <link>https://www.oschina.net/news/504672</link>
+    <guid isPermaLink="false">db1c7911f6aa</guid>
+    <pubDate>Thu, 31 Dec 2026 02:57:41 +0000</pubDate>
+    <description>AI：在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 &quot;如何把 Agent 从演示带向生产&quot; 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。 亚马逊云科技 CEO</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>Anthropic replaced the spyware Umber Finch with another: Glistening Summit</title>
+    <link>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</link>
+    <guid isPermaLink="false">4df35450a268</guid>
+    <pubDate>Thu, 31 Dec 2026 01:14:32 +0000</pubDate>
     <description>AI</description>
     <category>AI</category>
   </item>
   <item>
-    <title>Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失</title>
-    <link>https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">0c1f6bd224fa</guid>
-    <pubDate>Wed, 30 Dec 2026 18:07:40 +0000</pubDate>
-    <description>AI</description>
+    <title>派早报：阿里巴巴推出 Qwen 系列新款模型等</title>
+    <link>https://sspai.com/post/121983</link>
+    <guid isPermaLink="false">dd64270b3348</guid>
+    <pubDate>Thu, 31 Dec 2026 00:41:56 +0000</pubDate>
+    <description>AI：deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文</description>
     <category>AI</category>
   </item>
   <item>
-    <title>AI 说“做完了”，客户凭什么付钱？</title>
-    <link>https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&amp;utm_medium=article</link>
-    <guid isPermaLink="false">9199fe2dfbb4</guid>
-    <pubDate>Wed, 30 Dec 2026 17:16:40 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
+    <title>早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可</title>
+    <link>https://www.ifanr.com/1705509?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">63ea19bd06d4</guid>
+    <pubDate>Thu, 31 Dec 2026 00:13:44 +0000</pubDate>
+    <description>开源与开发｜AI：· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%</description>
+    <category>开源与开发</category>
   </item>
   <item>
-    <title>Show HN: Much Faster Rust Compiles</title>
-    <link>https://github.com/eisbaw/rustc-brr</link>
-    <guid isPermaLink="false">f097ab954aa8</guid>
-    <pubDate>Wed, 30 Dec 2026 17:09:31 +0000</pubDate>
-    <description>开源与开发</description>
+    <title>CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞</title>
+    <link>https://www.oschina.net/news/504669</link>
+    <guid isPermaLink="false">20e5630fa201</guid>
+    <pubDate>Wed, 30 Dec 2026 23:44:15 +0000</pubDate>
+    <description>工具与效率｜开源与开发：CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。 从 V5.4.1</description>
+    <category>工具与效率</category>
+  </item>
+  <item>
+    <title>Hikyuu 3.0.5 发布，超高速开源量化交易框架</title>
+    <link>https://www.oschina.net/news/504668</link>
+    <guid isPermaLink="false">b54046297a57</guid>
+    <pubDate>Wed, 30 Dec 2026 19:22:51 +0000</pubDate>
+    <description>开源与开发：Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎。内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」却不成立的策略，被当成结论。 3.0.5</description>
     <category>开源与开发</category>
   </item>
   <item>
@@ -112,14 +184,6 @@
     <category>AI</category>
   </item>
   <item>
-    <title>Goodlink 全新传输协议，叠加 BBR 拥塞控制算法与丢包补偿</title>
-    <link>https://www.oschina.net/news/504663</link>
-    <guid isPermaLink="false">84a2d4704885</guid>
-    <pubDate>Wed, 30 Dec 2026 10:45:39 +0000</pubDate>
-    <description>工具与效率：外出办公, 对比市面上的远程工具, 无论画质、软件适配, 都不如 windows 自带的远程桌面, 但外出如何使用 windows远程桌面？ 是否可以无需远程桌面, 直接访问公司的内网 WEB, GIT, SSH 等？ 全新传输协议，叠加BBR拥塞控制算法与丢包补偿，丢包链路也能</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
     <title>抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道</title>
     <link>https://sspai.com/post/121517</link>
     <guid isPermaLink="false">a9e242e72cce</guid>
@@ -128,59 +192,11 @@
     <category>工具与效率</category>
   </item>
   <item>
-    <title>数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC</title>
-    <link>https://www.oschina.net/news/504649</link>
-    <guid isPermaLink="false">6bafaf3453f5</guid>
-    <pubDate>Wed, 30 Dec 2026 08:27:43 +0000</pubDate>
-    <description>工具与效率｜开源与开发：CloudCanal 免费社区版 是 ClouGence 公司推出的一款全自研、可视化、自动化数据迁移同步工具，具备 结构迁移、数据迁移、数据同步、数据校验、数据订正 等功能，支持 60+ 款流行关系型数据库、实时数仓、消息中间件、缓存数据库和搜索引擎之间数据互通，其中包含国产数</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%</title>
-    <link>https://www.oschina.net/doc/879</link>
-    <guid isPermaLink="false">008950c9d2a8</guid>
-    <pubDate>Wed, 30 Dec 2026 07:57:24 +0000</pubDate>
-    <description>AI：模型已经算出了正确答案，却在结尾重新开始解题。直接回退到上一个训练检查点可以消除这种现象，但也会丢掉刚学会的解法。浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重。团队在 Qwen3.5 系列模型上安排</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
-    <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
-    <guid isPermaLink="false">3159da1f7c03</guid>
-    <pubDate>Wed, 30 Dec 2026 04:39:27 +0000</pubDate>
-    <description>AI</description>
-    <category>AI</category>
-  </item>
-  <item>
-    <title>Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断</title>
-    <link>https://www.oschina.net/news/504645</link>
-    <guid isPermaLink="false">6659b0f9a073</guid>
-    <pubDate>Wed, 30 Dec 2026 07:56:07 +0000</pubDate>
-    <description>云与托管｜开源与开发｜AI：2026 年 12 月 28 日，开源项目 Orcsy 发布 v0.46.2。Orcsy 是一个基于 Python 的自托管多 Agent 任务编排系统，可将 Markdown 任务文件或 GitHub / Gitee / GitLab / Gitea 等平台上的 Issue，交</description>
-    <category>云与托管</category>
-  </item>
-  <item>
-    <title>GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台</title>
-    <link>https://www.oschina.net/news/504643</link>
-    <guid isPermaLink="false">127e75a86c98</guid>
-    <pubDate>Wed, 30 Dec 2026 02:40:05 +0000</pubDate>
-    <description>开源与开发｜AI：一、平台概览 GFlow 极风工作流平台开箱即用，把审批工作流、智能体、自动化融在一套平台里；底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL）。 平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
     <title>App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标</title>
     <link>https://sspai.com/post/121562</link>
     <guid isPermaLink="false">123a03906c83</guid>
     <pubDate>Wed, 30 Dec 2026 02:13:39 +0000</pubDate>
     <description>工具与效率：你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。 查看全文</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>deepin 27 前瞻：把操作系统，做成所有 Agent 的安全底座</title>
-    <link>https://www.oschina.net/news/504642</link>
-    <guid isPermaLink="false">02fe1e949099</guid>
-    <pubDate>Wed, 30 Dec 2026 01:43:14 +0000</pubDate>
-    <description>工具与效率｜AI：小U同学从 1.0 一路走来，不断成长：1.0 能问答，把 AI 请进桌面，但只出主意、不动手；2.0 能写文档、调应用，开始替人办事；3.0 能规划并执行，复杂任务自己拆解、串成工作流。 可越能干，越绕不开四个问题： 看得全吗？ 窗口、文件、剪贴板、当前任务分散在不同地方，你不</description>
     <category>工具与效率</category>
   </item>
   <item>
@@ -192,11 +208,27 @@
     <category>AI</category>
   </item>
   <item>
-    <title>开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板</title>
-    <link>https://www.oschina.net/news/504635</link>
-    <guid isPermaLink="false">97ad937ccfaa</guid>
-    <pubDate>Tue, 29 Dec 2026 14:02:53 +0000</pubDate>
-    <description>工具与效率｜开源与开发｜AI：先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态； 挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 </description>
+    <title>早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体</title>
+    <link>https://www.ifanr.com/1705285?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
+    <guid isPermaLink="false">a44564a59271</guid>
+    <pubDate>Wed, 30 Dec 2026 00:14:00 +0000</pubDate>
+    <description>AI：· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA</description>
+    <category>AI</category>
+  </item>
+  <item>
+    <title>A lightweight and fast UDP to TCP obfuscator in Rust</title>
+    <link>https://github.com/dndx/phantun</link>
+    <guid isPermaLink="false">1c329676f326</guid>
+    <pubDate>Tue, 29 Dec 2026 14:27:01 +0000</pubDate>
+    <description>开源与开发</description>
+    <category>开源与开发</category>
+  </item>
+  <item>
+    <title>Omnifixo: A Different Design Approach to &quot;Helping Hands&quot; for Soldering</title>
+    <link>https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</link>
+    <guid isPermaLink="false">c8b7ec02de10</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:09 +0000</pubDate>
+    <description>工具与效率</description>
     <category>工具与效率</category>
   </item>
   <item>
@@ -214,38 +246,6 @@
     <pubDate>Tue, 29 Dec 2026 02:39:23 +0000</pubDate>
     <description>工具与效率：我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文</description>
     <category>工具与效率</category>
-  </item>
-  <item>
-    <title>Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp</title>
-    <link>https://github.com/jjba23/anansi</link>
-    <guid isPermaLink="false">f148525f0d81</guid>
-    <pubDate>Mon, 28 Dec 2026 23:45:55 +0000</pubDate>
-    <description>工具与效率</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>派评 | 近期值得关注的 App</title>
-    <link>https://sspai.com/post/121804</link>
-    <guid isPermaLink="false">fad6b9eb483f</guid>
-    <pubDate>Mon, 28 Dec 2026 10:03:12 +0000</pubDate>
-    <description>工具与效率：下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰&gt;实用、好用的正版软件，少数派为你呈现🚀 查看全文</description>
-    <category>工具与效率</category>
-  </item>
-  <item>
-    <title>花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德</title>
-    <link>https://www.ifanr.com/1704735?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign</link>
-    <guid isPermaLink="false">cc4b1afa6f03</guid>
-    <pubDate>Mon, 28 Dec 2026 04:02:15 +0000</pubDate>
-    <description>开源与开发｜AI：Ling-3.3-flash拿下开源flash模型最高分41分</description>
-    <category>开源与开发</category>
-  </item>
-  <item>
-    <title>CosyAI: Cooperative Self-Hosting</title>
-    <link>https://cosyai.org/cooperative-self-hosting/</link>
-    <guid isPermaLink="false">005f21eee102</guid>
-    <pubDate>Fri, 25 Dec 2026 19:23:56 +0000</pubDate>
-    <description>云与托管</description>
-    <category>云与托管</category>
   </item>
 </channel>
 </rss>
