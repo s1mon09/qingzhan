@@ -1,15 +1,96 @@
 {
-  "generatedAt": "2026-12-31T06:18:11Z",
+  "generatedAt": "2026-12-31T19:49:29Z",
   "site": "https://s1mon09.github.io/qingzhan",
-  "count": 40,
+  "count": 39,
   "items": [
     {
-      "id": "0ac8ab6cfd5b",
-      "title": "Anthropic 利用基于结果的策略进行代码审核，将回滚数量减少了三分之二",
-      "url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+      "id": "423c0148bb2f",
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文",
       "lang": "zh",
-      "publishedAt": "2026-12-31T14:00:00Z",
+      "publishedAt": "2026-12-31T22:53:46Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": "claude"
+    },
+    {
+      "id": "2c3694fceb3c",
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T19:18:43Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "claude"
+    },
+    {
+      "id": "e543200b4236",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T19:00:34Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "67d4a1803f3d",
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T19:18:24Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "c8d658e71ea3",
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T19:04:31Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": "claude"
+    },
+    {
+      "id": "bb234a031287",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T18:35:42Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "e02fa11b627a",
+      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+      "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T18:16:37Z",
       "tags": [
         "开源与开发",
         "AI"
@@ -18,16 +99,269 @@
       "tool": ""
     },
     {
-      "id": "2637cb048e90",
-      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
-      "url": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T13:00:00Z",
+      "id": "f846567c4eff",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T16:22:24Z",
       "tags": [
         "AI"
       ],
       "summary": "",
+      "tool": "claude"
+    },
+    {
+      "id": "e3d01bbf75f2",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T15:09:24Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "67eef2b00403",
+      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T11:20:30Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "563c814f5637",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T15:01:25Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "chatgpt"
+    },
+    {
+      "id": "e8fa3793c770",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T14:04:36Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "9fa5f368a699",
+      "title": "荷兰拒绝 AI 眼镜",
+      "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T11:10:08Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在",
+      "tool": ""
+    },
+    {
+      "id": "84283f511916",
+      "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "url": "https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T11:05:04Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "用 iPhone，给 iPhone 写 App",
+      "tool": ""
+    },
+    {
+      "id": "e0a07ef8a11c",
+      "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+      "url": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:35:31Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发"
+      ],
+      "summary": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。项目方在官网列出三条定位：引擎独立、只做浏览器不做其他产品、不做默认搜索集成等形式的用户变现。 Ladybird 的首个 alph",
+      "tool": ""
+    },
+    {
+      "id": "1075dfb7241f",
+      "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
+      "url": "https://www.oschina.net/news/504693/vlc-santa-hat",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:06:55Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "每年 12 月，VLC 的橙色圆锥图标会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录他翻 VLC 源码找这个彩蛋的过程，也挖出了几个没被注意过的东西。 根据 Priyavrat Misra 的发现，VLC 圣诞帽的触发条件写在一个常量里：QT_XMAS_J",
+      "tool": ""
+    },
+    {
+      "id": "b9d608ed0963",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T09:16:33Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "f245ababf5a7",
+      "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+      "url": "https://www.oschina.net/doc/888",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T09:03:29Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "PyTorch 和 TensorFlow 都能转置张量，但指定维度的方式有所不同。如果用户要求沿用熟悉的调用方式，又限定必须换到另一个库，编程助手会指出条件冲突，还是写出一个看似合理却无法调用的接口？悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究者在 Imposs",
+      "tool": ""
+    },
+    {
+      "id": "ab3c6016057f",
+      "title": "qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集",
+      "url": "https://www.oschina.net/news/504690",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T08:55:21Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "qData 数据中台开源版 v2.0.2 正式发布。 本次更新重点完善自定义 SQL 解析与动态参数处理，优化离线、实时脚本执行策略，同时升级 Oracle 数据连接与元数据采集能力，并对平台基础功能进行细节完善。 产品入口： https://gitee.com/qiantong",
+      "tool": ""
+    },
+    {
+      "id": "e2a794b0ae0e",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T07:49:12Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "18548a47b9cc",
+      "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
+      "url": "https://www.oschina.net/doc/887",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T08:30:57Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture）团队在 VisionCoder 中把这些问题转化为编程任务。模型先观察物体静止时的多角度画面，再查看可动部件受力和释放的过程，随后生成一份可在 MuJoCo ",
+      "tool": ""
+    },
+    {
+      "id": "353c9a6d0a2f",
+      "title": "AMH 7.4 发布，安全稳定轻量纯净的主机面板",
+      "url": "https://www.oschina.net/news/504686",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T08:20:44Z",
+      "tags": [
+        "云与托管",
+        "开源与开发"
+      ],
+      "summary": "AMH7.4已按计划上线发布，新版本更新优化30余项， 此版本是AMH7改进版本，新版本面板商店增加开发平台，支持在线开发软件与测试，可直接发布提交至商店，与增强软件开发控制，便捷开发一键安装程序等各方面优化。 AMH是国内首款开源的主机面板，目前已持续不中断更新15年。安心建站",
+      "tool": ""
+    },
+    {
+      "id": "d77241901d3c",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T06:27:24Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉",
+      "tool": ""
+    },
+    {
+      "id": "ad5c9d74a3e5",
+      "title": "“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能",
+      "url": "https://www.oschina.net/news/504684",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T07:48:39Z",
+      "tags": [
+        "工具与效率",
+        "开源与开发"
+      ],
+      "summary": "iDroid 是国内知名开源开发者“weishu”发起的项目，支持在 Android 手机上运行未修改的 iOS 系统，不需要刷机、不需要 root，也没有 CPU 模拟，打开 App 就是 iOS。它在 Google 的 arm64 设备上直接执行苹果的二进制代码，代价是只替换",
+      "tool": ""
+    },
+    {
+      "id": "99c8d9ab763a",
+      "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
+      "url": "https://my.oschina.net/IDP/blog/19873395",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T06:38:07Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技术突破将成为核心驱动力，彻底拉开指数型参与者与线性参与者的发展差距。 技术的浪潮从不以多数人的认知节奏前行。这篇预判既是对行业趋势的系统梳理，也是一次关于 \"如",
+      "tool": ""
+    },
+    {
+      "id": "c5d7a1e8477c",
+      "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+      "url": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T02:22:32Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。",
+      "tool": ""
+    },
+    {
+      "id": "904fbf358c01",
+      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+      "url": "https://my.oschina.net/u/5783135/blog/19844775",
+      "source": "开源中国",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T06:37:29Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
       "tool": ""
     },
     {
@@ -45,155 +379,6 @@
       "tool": ""
     },
     {
-      "id": "5cb0ca2014af",
-      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
-      "url": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T11:22:11Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "a08f7c5dee23",
-      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
-      "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T11:00:00Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "ebd13d862ceb",
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "url": "https://www.hallattorneys.com/dockets/anthropic",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T05:56:02Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "claude"
-    },
-    {
-      "id": "873536607f8c",
-      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
-      "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T10:40:21Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
-      "tool": "gemini"
-    },
-    {
-      "id": "002c70599357",
-      "title": "qData 开源主数据平台（qData-mdm） v1.1.1 发布：升级全流程审批管理，完善主数据治理体系",
-      "url": "https://www.oschina.net/news/504677",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T05:40:22Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "qData 主数据平台开源版 v1.1.1 正式发布。 本次更新将审批流程融入主数据维护、主数据建模、多源融合和数据质量四大业务场景，实现数据变更、模型调整、数据合并及质量整改的审批管理，让关键数据操作经过审核后再生效。 开源地址：https://gitee.com/qianto",
-      "tool": ""
-    },
-    {
-      "id": "284fafd285d0",
-      "title": "青禾培训与考试平台 1.0.0 正式发布，开源的企业培训与在线考试平台",
-      "url": "https://www.oschina.net/news/504676",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T05:05:49Z",
-      "tags": [
-        "云与托管",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "青禾学院是一款开源、支持私有化部署的企业培训与在线考试平台，集课程学习、在线练习、题库管理、在线考试、证书颁发及 AI 辅助教学于一体，适用于新员工入职培训、岗位技能培训、企业内部考核、职业资格认证等场景。 企业可以将平台部署在自己的服务器上，自主管理培训资料、题库和员工学习数据",
-      "tool": ""
-    },
-    {
-      "id": "9ae6da1f89d0",
-      "title": "Request Your Claude Data",
-      "url": "https://declauding.org/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T04:22:03Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "claude"
-    },
-    {
-      "id": "3fd3cc1fd077",
-      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
-      "url": "https://www.oschina.net/news/504675",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T04:08:47Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthrop",
-      "tool": "claude"
-    },
-    {
-      "id": "db1c7911f6aa",
-      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
-      "url": "https://www.oschina.net/news/504672",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T02:57:41Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。 亚马逊云科技 CEO",
-      "tool": ""
-    },
-    {
-      "id": "4df35450a268",
-      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T01:14:32Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "dd64270b3348",
-      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-      "url": "https://sspai.com/post/121983",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T00:41:56Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
-      "tool": ""
-    },
-    {
       "id": "63ea19bd06d4",
       "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
       "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
@@ -206,101 +391,6 @@
       ],
       "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%",
       "tool": "claude"
-    },
-    {
-      "id": "20e5630fa201",
-      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
-      "url": "https://www.oschina.net/news/504669",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T23:44:15Z",
-      "tags": [
-        "工具与效率",
-        "开源与开发"
-      ],
-      "summary": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。 从 V5.4.1",
-      "tool": ""
-    },
-    {
-      "id": "b54046297a57",
-      "title": "Hikyuu 3.0.5 发布，超高速开源量化交易框架",
-      "url": "https://www.oschina.net/news/504668",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T19:22:51Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎。内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」却不成立的策略，被当成结论。 3.0.5",
-      "tool": ""
-    },
-    {
-      "id": "a4e436dd09b9",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-30T16:34:35Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "fcbc47cb4811",
-      "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
-      "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T11:22:10Z",
-      "tags": [
-        "云与托管",
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。 公告由 Google 安全工",
-      "tool": "gemini"
-    },
-    {
-      "id": "8aecf7ff3cbe",
-      "title": "英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景",
-      "url": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T11:03:55Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "英伟达LongAI团队研究员陈玉康（Yukang Chen）近日在社交平台上宣布Agent框架“nano-code2video”正式开源，这是一个能通过代码生成可编辑3D场景的智能体。 据介绍，nano-code2video源自英伟达的研究性项目nanolize。nanolize",
-      "tool": ""
-    },
-    {
-      "id": "033d91aed5c1",
-      "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-      "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T09:41:53Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "国产实时交互 AI 又进化了",
-      "tool": ""
-    },
-    {
-      "id": "25157833a1c2",
-      "title": "Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶",
-      "url": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
-      "source": "开源中国",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T10:55:49Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "INFINI Easysearch 3.0.0 正式发布。作为 Easysearch 的重要大版本，本次升级围绕搜索内核、AI 向量检索、数据生命周期管理及集群性能等方面进行了全面增强。新版本基于 Apache Lucene 10.5.2 构建，进一步完善原生向量检索能力，新增 ",
-      "tool": ""
     },
     {
       "id": "a9e242e72cce",
@@ -329,81 +419,16 @@
       "tool": ""
     },
     {
-      "id": "8401f6e2101e",
-      "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
-      "url": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T01:04:43Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "gemini"
-    },
-    {
-      "id": "a44564a59271",
-      "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
-      "url": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-30T00:14:00Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "· 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 · Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 · 比亚迪拿到时速 120 公里 L3 测试牌照，现有车型无法 OTA",
-      "tool": "claude"
-    },
-    {
-      "id": "1c329676f326",
-      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-      "url": "https://github.com/dndx/phantun",
+      "id": "d88ac6aafe82",
+      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-29T14:27:01Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "c8b7ec02de10",
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-29T13:00:09Z",
+      "publishedAt": "2026-12-29T12:20:07Z",
       "tags": [
         "工具与效率"
       ],
       "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "af5c86a3f64d",
-      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-      "url": "https://sspai.com/post/121807",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-29T06:23:05Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "dfeb725ca60c",
-      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-      "url": "https://sspai.com/post/120982",
-      "source": "少数派",
-      "lang": "zh",
-      "publishedAt": "2026-12-29T02:39:23Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
       "tool": ""
     },
     {
@@ -413,19 +438,6 @@
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-28T23:45:55Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "168fa351270f",
-      "title": "Thirteen Waters: Tasting Notes from a Sommelier",
-      "url": "https://www.theparisreview.org/blog/2026/01/06/thirteen-waters-tasting-notes-from-a-sommelier/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-27T15:50:30Z",
       "tags": [
         "工具与效率"
       ],
@@ -505,32 +517,6 @@
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-22T15:53:08Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "0ed9dee75256",
-      "title": "Rust Tokio Mutex vs. Std Mutex",
-      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-22T05:37:13Z",
-      "tags": [
-        "开源与开发"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "45e87e573878",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-21T00:22:16Z",
       "tags": [
         "工具与效率"
       ],
