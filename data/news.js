@@ -1,9 +1,89 @@
 /* 由 scripts/fetch_news.py 自动生成，不要手改 */
 window.QZ_NEWS = {
-  "generatedAt": "2026-12-31T19:49:29Z",
+  "generatedAt": "2027-01-01T06:51:19Z",
   "site": "https://s1mon09.github.io/qingzhan",
-  "count": 39,
+  "count": 40,
   "items": [
+    {
+      "id": "4f1cba2aa96c",
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "tags": [
+        "云与托管"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "5791dd714485",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T11:00:00Z",
+      "tags": [
+        "开源与开发",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "522dd6f92c6b",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T22:05:10Z",
+      "tags": [
+        "云与托管",
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "f240fc877fc0",
+      "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+      "url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T10:00:00Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "a73e7686c8c0",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T00:12:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "3539eed5bc05",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-31T22:05:00Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "",
+      "tool": "claude"
+    },
     {
       "id": "423c0148bb2f",
       "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
@@ -19,54 +99,13 @@ window.QZ_NEWS = {
       "tool": "claude"
     },
     {
-      "id": "2c3694fceb3c",
-      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
-      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T19:18:43Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "claude"
-    },
-    {
-      "id": "e543200b4236",
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "id": "eaf3c07f71b2",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "Hacker News",
       "lang": "en",
-      "publishedAt": "2026-12-31T19:00:34Z",
+      "publishedAt": "2026-12-31T22:05:00Z",
       "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "67d4a1803f3d",
-      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T19:18:24Z",
-      "tags": [
-        "开源与开发",
-        "AI"
-      ],
-      "summary": "",
-      "tool": "chatgpt"
-    },
-    {
-      "id": "c8d658e71ea3",
-      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
-      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T19:04:31Z",
-      "tags": [
-        "开源与开发",
         "AI"
       ],
       "summary": "",
@@ -86,14 +125,13 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "e02fa11b627a",
-      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
-      "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
+      "id": "67eef2b00403",
+      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
       "lang": "zh",
-      "publishedAt": "2026-12-31T18:16:37Z",
+      "publishedAt": "2026-12-31T11:20:30Z",
       "tags": [
-        "开源与开发",
         "AI"
       ],
       "summary": "",
@@ -111,58 +149,6 @@ window.QZ_NEWS = {
       ],
       "summary": "",
       "tool": "claude"
-    },
-    {
-      "id": "e3d01bbf75f2",
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T15:09:24Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "chatgpt"
-    },
-    {
-      "id": "67eef2b00403",
-      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
-      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "lang": "zh",
-      "publishedAt": "2026-12-31T11:20:30Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
-    },
-    {
-      "id": "563c814f5637",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T15:01:25Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": "chatgpt"
-    },
-    {
-      "id": "e8fa3793c770",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T14:04:36Z",
-      "tags": [
-        "AI"
-      ],
-      "summary": "",
-      "tool": ""
     },
     {
       "id": "9fa5f368a699",
@@ -218,16 +204,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "b9d608ed0963",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T09:16:33Z",
+      "id": "d77241901d3c",
+      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T06:27:24Z",
       "tags": [
         "AI"
       ],
-      "summary": "",
+      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉",
       "tool": ""
     },
     {
@@ -258,17 +244,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "e2a794b0ae0e",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-31T07:49:12Z",
+      "id": "c5d7a1e8477c",
+      "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
+      "url": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T02:22:32Z",
       "tags": [
-        "工具与效率",
         "开源与开发"
       ],
-      "summary": "",
+      "summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。",
       "tool": ""
     },
     {
@@ -300,16 +285,16 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "d77241901d3c",
-      "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
-      "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
+      "id": "dd64270b3348",
+      "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+      "url": "https://sspai.com/post/121983",
+      "source": "少数派",
       "lang": "zh",
-      "publishedAt": "2026-12-31T06:27:24Z",
+      "publishedAt": "2026-12-31T00:41:56Z",
       "tags": [
         "AI"
       ],
-      "summary": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉",
+      "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
       "tool": ""
     },
     {
@@ -340,17 +325,18 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "c5d7a1e8477c",
-      "title": "匿名上传 1800 万行代码，数学界等了 60 年的「大一统」，要来了？",
-      "url": "https://www.ifanr.com/1705713?utm_source=rss&utm_medium=rss&utm_campaign",
+      "id": "63ea19bd06d4",
+      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+      "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "lang": "zh",
-      "publishedAt": "2026-12-31T02:22:32Z",
+      "publishedAt": "2026-12-31T00:13:44Z",
       "tags": [
-        "开源与开发"
+        "开源与开发",
+        "AI"
       ],
-      "summary": "回顾今年，关于数学的一切，显得既令人困惑，又无比震撼——又或者，其实并没有那么震撼。",
-      "tool": ""
+      "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%",
+      "tool": "claude"
     },
     {
       "id": "904fbf358c01",
@@ -380,18 +366,17 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
-      "id": "63ea19bd06d4",
-      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
-      "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+      "id": "033d91aed5c1",
+      "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
       "source": "爱范儿",
       "lang": "zh",
-      "publishedAt": "2026-12-31T00:13:44Z",
+      "publishedAt": "2026-12-30T09:41:53Z",
       "tags": [
-        "开源与开发",
         "AI"
       ],
-      "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%",
-      "tool": "claude"
+      "summary": "国产实时交互 AI 又进化了",
+      "tool": ""
     },
     {
       "id": "a9e242e72cce",
@@ -407,6 +392,19 @@ window.QZ_NEWS = {
       "tool": ""
     },
     {
+      "id": "30d86cb01fb1",
+      "title": "AI 学术打假时代来了，连诺奖得主都被公开处刑",
+      "url": "https://www.ifanr.com/1705723?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "lang": "zh",
+      "publishedAt": "2026-12-30T07:32:19Z",
+      "tags": [
+        "AI"
+      ],
+      "summary": "「AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。」",
+      "tool": ""
+    },
+    {
       "id": "123a03906c83",
       "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
       "url": "https://sspai.com/post/121562",
@@ -417,19 +415,6 @@ window.QZ_NEWS = {
         "工具与效率"
       ],
       "summary": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。 查看全文",
-      "tool": ""
-    },
-    {
-      "id": "d88ac6aafe82",
-      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
-      "source": "Hacker News",
-      "lang": "en",
-      "publishedAt": "2026-12-29T12:20:07Z",
-      "tags": [
-        "工具与效率"
-      ],
-      "summary": "",
       "tool": ""
     },
     {
@@ -518,6 +503,32 @@ window.QZ_NEWS = {
       "source": "Hacker News",
       "lang": "en",
       "publishedAt": "2026-12-22T15:53:08Z",
+      "tags": [
+        "工具与效率"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "0ed9dee75256",
+      "title": "Rust Tokio Mutex vs. Std Mutex",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-22T05:37:13Z",
+      "tags": [
+        "开源与开发"
+      ],
+      "summary": "",
+      "tool": ""
+    },
+    {
+      "id": "45e87e573878",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "Hacker News",
+      "lang": "en",
+      "publishedAt": "2026-12-21T00:22:16Z",
       "tags": [
         "工具与效率"
       ],
